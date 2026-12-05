@@ -1,7 +1,7 @@
 import { byId, catalog, levels, topics } from './catalog.js'
 import { icon } from './icons.js'
 import { bindReaderTools } from './reader-tools.js'
-import { articleMarkup, levelDot, readingLink, enhanceProse } from './article-view.js'
+import { articleMarkup, directoryMarkup, levelDot, readingLink } from './article-view.js'
 import { bindQuiz } from './quiz.js'
 import { createReadingState } from './reading-state.js'
 
@@ -23,7 +23,8 @@ let last = lastRead()
 let current = ''
 let routeNumber = 0
 let readingReady = false
-let disposeTools
+let mountedId
+let readerTools
 let saveTimer
 let showNotes = false
 let focusMode = false
@@ -88,20 +89,9 @@ get('exit-focus').addEventListener('click', () => toggleFocus(false))
 const compactReader = matchMedia('(max-width: 49.99rem), (max-width: 64rem) and (orientation: portrait) and (pointer: coarse)')
 
 function renderDirectory(container) {
-  if (!container.firstElementChild) {
-    const isDialog = container === directory
-    const heading = isDialog
-      ? `<h2 class="sidebar-label" id="directory-dialog-title">文章目录</h2><button class="icon-button" id="directory-close" type="button" aria-label="关闭文章目录">${icon('close')}</button>`
-      : `<h2 class="sidebar-label">文章目录</h2><span class="sidebar-count">${catalog.length} 篇</span>`
-    container.innerHTML = `<div class="sidebar-heading${isDialog ? ' directory-heading' : ''}">${heading}</div>
-      <nav class="directory-list" aria-label="文章列表">
-        ${catalog.map(item => `<a class="directory-link" href="${readingLink(item.id)}" data-article="${item.id}">
-          <span class="directory-title" lang="en">${item.title}</span>
-          <span class="directory-meta">${levelDot(item.level)}${item.level}<span class="meta-dot" aria-hidden="true">·</span>${item.topic}</span>
-        </a>`).join('')}
-      </nav>
-      <div class="sidebar-footer"><a href="#library">${icon('book')} 浏览文库</a></div>`
-    if (isDialog) get('directory-close').onclick = () => directory.close()
+  if (container === directory && !container.firstElementChild) {
+    container.innerHTML = directoryMarkup(current, { dialog: true })
+    get('directory-close').onclick = () => directory.close()
   }
   container.querySelector('[aria-current="page"]')?.removeAttribute('aria-current')
   container.querySelector(`[data-article="${current}"]`)?.setAttribute('aria-current', 'page')
@@ -216,6 +206,12 @@ function restorePosition(position, afterRestore) {
   })
 }
 
+function preserveReadingPosition(update) {
+  const anchor = capturePosition()
+  update()
+  if (anchor) restorePosition(anchor)
+}
+
 window.addEventListener('scroll', () => {
   if (!readingReady) return
   clearTimeout(saveTimer)
@@ -305,13 +301,11 @@ function wireReaderControls(item) {
     notes.disabled = false
     notes.setAttribute('aria-pressed', String(showNotes))
     article.classList.toggle('show-notes', showNotes)
-    notes.onclick = () => {
-      const anchor = capturePosition()
+    notes.onclick = () => preserveReadingPosition(() => {
       showNotes = !showNotes
       notes.setAttribute('aria-pressed', String(showNotes))
       article.classList.toggle('show-notes', showNotes)
-      if (anchor) restorePosition(anchor)
-    }
+    })
   }
 
   const settingsToggle = get('settings-toggle')
@@ -327,15 +321,14 @@ function wireReaderControls(item) {
 function renderArticle(item, data) {
   if (article.dataset.rendered !== item.id) {
     article.innerHTML = articleMarkup(item, data)
+    article.dataset.rendered = item.id
   }
-  delete article.dataset.rendered
   if (!data.exam) {
-    const content = get('reader-text')
-    enhanceProse(content, data)
-    disposeTools = bindReaderTools(content, data)
+    readerTools = bindReaderTools(get('reader-text'), data, preserveReadingPosition)
   }
   bindQuiz(get('reading-quiz'), data)
   wireReaderControls(item)
+  mountedId = item.id
 }
 
 function renderLibrary() {
@@ -357,7 +350,7 @@ function renderLibrary() {
   const list = get('library-list')
   list.innerHTML = catalog.map(item => `<li class="library-row">
     <a class="library-item" href="${readingLink(item.id)}">
-      <span class="library-row-meta">${levelDot(item.level)}${item.level}<span aria-hidden="true">·</span>${item.topic}<span aria-hidden="true">·</span>${item.minutes} 分钟</span>
+      <span class="library-row-meta">${levelDot(item.level)}${item.level}<span aria-hidden="true">·</span>${item.topic}${item.minutes ? `<span aria-hidden="true">·</span>约 ${item.minutes} 分钟` : ''}</span>
       <strong lang="en">${item.title}</strong>
       <span class="library-description">${item.description}</span>
     </a>
@@ -435,13 +428,13 @@ function loadArticle(id) {
 
 async function route({ moveFocus = false } = {}) {
   const hash = location.hash
-  const inLibrary = hash === '#library'
+  const inLibrary = hash === '#sidebar' || hash === '#library'
   const file = location.pathname.split('/').pop()
-  const requested = /^#read\/([a-z-]+)$/.exec(hash)?.[1] ??
-    (hash === '#read' ? last : /^([a-z-]+)\.html$/.exec(file)?.[1])
-  const id = byId.has(requested) ? requested : byId.has(last) ? last : catalog[0].id
-  if (!inLibrary && (hash || file !== readingLink(id))) {
-    history.replaceState(null, '', readingLink(id))
+  const legacyRead = /^#read(?:\/([a-z-]+))?$/.exec(hash)
+  const requested = legacyRead ? legacyRead[1] ?? last : /^([a-z-]+)\.html$/.exec(file)?.[1]
+  const id = byId.has(requested) ? requested : last
+  if (!inLibrary && (legacyRead || file !== readingLink(id))) {
+    history.replaceState(null, '', readingLink(id) + (legacyRead ? '' : hash))
   }
   if (!inLibrary && current === id && readingReady) return
 
@@ -450,12 +443,10 @@ async function route({ moveFocus = false } = {}) {
   readingReady = false
   focusEntry = undefined
   ++scrollGeneration
-  disposeTools?.()
-  disposeTools = undefined
+  readerTools?.close()
 
   const ticket = ++routeNumber
   current = inLibrary ? '' : id
-  delete root.dataset.pendingRoute
   reader.hidden = inLibrary
   library.hidden = !inLibrary
   get('mobile-directory').hidden = inLibrary
@@ -475,32 +466,36 @@ async function route({ moveFocus = false } = {}) {
     return
   }
 
-  if (article.dataset.rendered !== id) {
+  const alreadyReadable = !moveFocus && article.dataset.rendered === id && window.scrollY > 0
+  if (mountedId && mountedId !== id) {
+    readerTools?.dispose()
+    readerTools = undefined
+    mountedId = undefined
+  }
+  if (article.dataset.rendered !== id && !cache.has(id)) {
     delete article.dataset.rendered
     article.innerHTML = '<p class="load-message" role="status">正在打开文章…</p>'
   }
-  article.hidden = false
   article.setAttribute('aria-busy', 'true')
   const item = byId.get(id)
   try {
-    const initial = get('initial-tools')
-    const alreadyReadable = initial && article.dataset.rendered === id
-    if (initial) {
-      cache.set(root.dataset.page, Promise.resolve(JSON.parse(initial.textContent)))
-      initial.remove()
-    }
     const data = await loadArticle(id)
     if (ticket !== routeNumber) return
-    renderArticle(item, data)
+    if (mountedId !== id) renderArticle(item, data)
+    else updateBookmark(get('article-bookmark'), id)
     last = id
     saved.setLast(last)
+    for (const link of document.querySelectorAll('[data-view="read"]')) link.href = readingLink(id)
     document.title = item.title + ' · Stillread'
     if (moveFocus) get('article-title').focus({ preventScroll: true })
-    if (alreadyReadable && window.scrollY > 0) readingReady = true
+    if (alreadyReadable) readingReady = true
     else restorePosition(saved.position(id) ?? { y: 0 }, () => { readingReady = true })
   } catch (error) {
     if (ticket !== routeNumber) return
     console.error(error)
+    readerTools?.dispose()
+    readerTools = undefined
+    mountedId = undefined
     delete article.dataset.rendered
     article.innerHTML = '<p role="alert">暂时无法打开这篇文章。</p><button type="button" class="secondary-button" id="retry-article">重新加载</button>'
     get('retry-article').onclick = () => route({ moveFocus: true })
@@ -511,11 +506,13 @@ async function route({ moveFocus = false } = {}) {
 
 document.addEventListener('click', event => {
   if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
-  const href = event.target.closest('a')?.getAttribute('href')
+  const link = event.target.closest('a')
+  const href = link?.getAttribute('href')
   const linkedId = /^([a-z-]+)\.html$/.exec(href)?.[1]
-  if (href !== '#read' && href !== '#library' && !byId.has(linkedId)) return
+  const resume = link?.dataset.view === 'read'
+  if (!resume && link?.dataset.view !== 'library' && !byId.has(linkedId)) return
   event.preventDefault()
-  const destination = href === '#read' ? readingLink(current || last) : href
+  const destination = resume ? readingLink(current || last) : href
   if (new URL(destination, location.href).href === location.href) return
   history.pushState(null, '', destination)
   route({ moveFocus: true })
@@ -528,4 +525,10 @@ document.querySelector('.skip-link').addEventListener('click', event => {
 })
 window.addEventListener('popstate', () => route({ moveFocus: true }))
 for (const button of document.querySelectorAll('.top-actions button, #sidebar-toggle')) button.disabled = false
+const initial = get('initial-tools')
+if (initial) {
+  cache.set(root.dataset.page, Promise.resolve(JSON.parse(initial.textContent)))
+  initial.remove()
+}
+root.setAttribute('data-app-ready', '')
 route()

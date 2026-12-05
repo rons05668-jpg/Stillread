@@ -9,6 +9,20 @@ export function escapeHtml(value) {
     .replaceAll('"', '&quot;').replaceAll("'", '&#39;')
 }
 
+export function directoryMarkup(activeId, { dialog = false } = {}) {
+  const heading = dialog
+    ? `<h2 class="sidebar-label" id="directory-dialog-title">文章目录</h2><button class="icon-button" id="directory-close" type="button" aria-label="关闭文章目录">${icon('close')}</button>`
+    : `<h2 class="sidebar-label">文章目录</h2><span class="sidebar-count">${catalog.length} 篇</span>`
+  return `<div class="sidebar-heading${dialog ? ' directory-heading' : ''}">${heading}</div>
+    <nav class="directory-list" aria-label="文章列表">
+      ${catalog.map(item => `<a class="directory-link" href="${readingLink(item.id)}" data-article="${item.id}"${item.id === activeId ? ' aria-current="page"' : ''}>
+        <span class="directory-title" lang="en">${escapeHtml(item.title)}</span>
+        <span class="directory-meta">${levelDot(item.level)}${escapeHtml(item.level)}<span class="meta-dot" aria-hidden="true">·</span>${escapeHtml(item.topic)}</span>
+      </a>`).join('')}
+    </nav>
+    <div class="sidebar-footer"><a href="#sidebar" data-view="library">${icon('book')} 浏览文库</a></div>`
+}
+
 function sentenceNote(id, name, glyph, value, grammar = false) {
   const kind = grammar ? ' sentence-tool--grammar' : ''
   const noteKind = grammar ? ' sentence-note--grammar' : ''
@@ -17,43 +31,35 @@ function sentenceNote(id, name, glyph, value, grammar = false) {
   return { toggle, note }
 }
 
-export function enhanceProse(content, article) {
-  let firstDefined = true
-  function words(text) {
-    // Escape punctuation separately so entities never become clickable words.
-    const chunks = text.split(/(\p{L}+(?:['’\-]\p{L}+)*)/gu)
-    return chunks.map((value, index) => {
-      if (index % 2 === 0) return escapeHtml(value)
-      const term = escapeHtml(value)
-      const key = value.toLowerCase()
-      if (!Object.hasOwn(article.glossary, key)) {
-        return `<span class="word">${term}</span>`
-      }
-      const tabIndex = firstDefined ? 0 : -1
-      firstDefined = false
-      return `<span class="word word--defined" role="button" tabindex="${tabIndex}" aria-haspopup="dialog" aria-label="Look up ${term}" aria-describedby="glossary-keyboard-help">${term}</span>`
-    }).join('')
-  }
+function wordMarkup(text, glossary) {
+  // Escape punctuation separately so entities never become clickable words.
+  const chunks = text.split(/(\p{L}+(?:['’\-]\p{L}+)*)/gu)
+  return chunks.map((value, index) => {
+    if (index % 2 === 0) return escapeHtml(value)
+    const defined = Object.hasOwn(glossary, value.toLowerCase()) ? ' word--defined' : ''
+    return `<span class="word${defined}">${escapeHtml(value)}</span>`
+  }).join('')
+}
 
-  const blocks = content.querySelectorAll('.reader-paragraph')
-  article.paragraphs.forEach((paragraph, p) => {
+function proseMarkup(article) {
+  const paragraphs = article.paragraphs.map((paragraph, p) => {
     const text = paragraph.map(({ en, zh, grammar }, s) => {
       const suffix = p + '-' + s
       const phrases = article.phrases?.filter(phrase => en.toLowerCase().includes(phrase.en.toLowerCase())) ?? []
       const analysis = [grammar, ...phrases.map(phrase => phrase.en + ' — ' + phrase.zh)].filter(Boolean).join(' ')
       const translation = sentenceNote('translation-' + suffix, '查看中文译文', '译', zh)
       const structure = analysis ? sentenceNote('grammar-' + suffix, '查看句式或短语解析', '析', analysis, true) : null
-      return `<span class="sentence">${words(en)}</span>` + translation.toggle +
+      return `<span class="sentence">${wordMarkup(en, article.glossary)}</span>` + translation.toggle +
         (structure?.toggle ?? '') + translation.note + (structure?.note ?? '')
     }).join(' ')
-    blocks[p].innerHTML = text
-  })
+    return `<p class="reader-paragraph" data-paragraph="${p}" lang="en">${text}</p>`
+  }).join('')
 
   const headwords = Object.entries(article.headwords).map(([form, headword]) =>
     `<p><strong lang="en">${escapeHtml(form === headword ? form : form + ' (' + headword + ')')}</strong> · ${escapeHtml(article.glossary[form])}</p>`
   ).join('')
-  content.insertAdjacentHTML('afterbegin', '<span id="glossary-keyboard-help" class="sr-only" lang="zh-CN">用左右方向键切换可查词汇，按回车查看释义。</span>')
-  content.insertAdjacentHTML('beforeend', `<aside class="focus-words" aria-label="本篇重点词"><h2>本篇重点词</h2>${headwords}</aside>`)
+  return `<span id="glossary-keyboard-help" class="sr-only" lang="zh-CN" hidden>用左右方向键切换可查词汇，按回车查看释义。</span>${paragraphs}
+    <aside class="focus-words" aria-label="本篇重点词"><h2>本篇重点词</h2>${headwords}</aside>`
 }
 
 function examMarkup(exam) {
@@ -70,12 +76,6 @@ function examMarkup(exam) {
         <p>${notes.translation}</p><p>${notes.grammar}</p>
       </details>
     </section>`
-}
-
-function proseMarkup(data) {
-  return data.paragraphs.map((sentences, index) =>
-    `<p class="reader-paragraph" data-paragraph="${index}" lang="en">${escapeHtml(sentences.map(s => s.en).join(' '))}</p>`
-  ).join('')
 }
 
 function quizMarkup(data) {
@@ -103,7 +103,7 @@ export function articleMarkup(item, data) {
       <span class="article-topic" lang="en">${item.topicEn}</span>
       <span class="context-divider" aria-hidden="true"></span>
       <span class="article-level">${levelDot(item.level)}${item.level}</span>
-      <span class="read-time">${icon('clock')}${item.minutes} 分钟</span>
+      ${item.minutes ? `<span class="read-time">${icon('clock')}约 ${item.minutes} 分钟</span>` : ''}
     </div>
     <h1 id="article-title" lang="en" tabindex="-1">${item.title}</h1>
     <p class="article-dek" lang="en">${item.dek}</p>
@@ -130,6 +130,6 @@ export function articleMarkup(item, data) {
   <div class="reader-text" id="reader-text">${data.exam ? examMarkup(data.exam) : proseMarkup(data)}</div>
   <section class="quiz-section" id="reading-quiz" aria-labelledby="quiz-title">${quizMarkup(data)}</section>
   <footer class="reading-next">
-    ${next ? `<a href="${readingLink(next.id)}"><span>下一篇</span><strong lang="en">${next.title}</strong></a>` : '<a href="#library">返回文库</a>'}
+    ${next ? `<a href="${readingLink(next.id)}"><span>下一篇</span><strong lang="en">${next.title}</strong></a>` : '<a href="#sidebar" data-view="library">返回文库</a>'}
   </footer>`
 }

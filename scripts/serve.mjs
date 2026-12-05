@@ -1,10 +1,12 @@
 import { byId, catalog } from '../src/catalog.js'
 import { readShell, renderPage } from './render-page.mjs'
-import { contentHash, encode } from './compress.mjs'
+import { readSiteUrl } from './site-url.mjs'
+import { createHash } from 'node:crypto'
 import { access, readFile } from 'node:fs/promises'
 import { createServer } from 'node:http'
 import { extname } from 'node:path'
-import { parseArgs } from 'node:util'
+import { parseArgs, promisify } from 'node:util'
+import { brotliCompress, constants, gzip } from 'node:zlib'
 
 const { values } = parseArgs({
   options: {
@@ -17,12 +19,17 @@ const { values } = parseArgs({
 const host = values.host ?? '127.0.0.1'
 const port = Number(values.port ?? process.env.PORT ?? 4173)
 const root = new URL(values.dist ? '../dist/' : '../', import.meta.url)
+const sitePath = readSiteUrl().pathname
+const brotli = promisify(brotliCompress)
+const gzipAsync = promisify(gzip)
 const types = {
   '.html': 'text/html; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
   '.svg': 'image/svg+xml',
+  '.txt': 'text/plain; charset=utf-8',
+  '.xml': 'application/xml; charset=utf-8',
 }
 
 if (!Number.isInteger(port) || port < 0 || port > 65535) {
@@ -30,6 +37,7 @@ if (!Number.isInteger(port) || port < 0 || port > 65535) {
 }
 
 await access(new URL('index.html', root))
+const notFoundPage = values.dist ? await readFile(new URL('404.html', root)) : 'Page not found.'
 
 const server = createServer(async (request, response) => {
   const reply = (status, message) => {
@@ -45,13 +53,21 @@ const server = createServer(async (request, response) => {
 
   try {
     const { pathname } = new URL(request.url, 'http://localhost')
-    const name = pathname === '/' ? '/index.html' : pathname
+    if (pathname === sitePath.slice(0, -1)) {
+      response.writeHead(308, { Location: sitePath })
+      response.end()
+      return
+    }
+    const route = pathname.startsWith(sitePath) ? pathname.slice(sitePath.length - 1) : pathname
+    const name = route === '/' ? '/index.html' : route
     const type = types[extname(name)]
     const pageId = /^\/([a-z-]+)\.html$/.exec(name)?.[1]
     const item = name === '/index.html' ? catalog[0] : byId.get(pageId)
     // Serve only public files from the site, even when previewing directly from source.
-    if (!type || (!item && !/^\/src\/(?:[a-z0-9-]+\/)*[a-z0-9-]+\.(?:js|css|json|svg)$/.test(name))) {
-      reply(404, 'Page not found.')
+    const outputFile = values.dist && /^(?:\/(?:404\.html|robots\.txt|sitemap\.xml)|\/assets\/[a-f0-9]{20}\/(?:[a-z0-9-]+\/)*[a-z0-9-]+\.(?:js|css|json|svg))$/.test(name)
+    const sourceFile = !values.dist && /^\/src\/(?:[a-z0-9-]+\/)*[a-z0-9-]+\.(?:js|css|json|svg)$/.test(name)
+    if (!type || (!item && !outputFile && !sourceFile)) {
+      reply(404, notFoundPage)
       return
     }
 
@@ -65,7 +81,7 @@ const server = createServer(async (request, response) => {
       Vary: 'Accept-Encoding',
     }
     // A weak validator covers the identical content of gzip and identity responses.
-    const hash = contentHash(file)
+    const hash = createHash('sha256').update(file).digest('base64url')
     const tag = '"' + hash + '"'
     headers.ETag = 'W/' + tag
     const validators = request.headers['if-none-match']?.split(',') ?? []
@@ -84,15 +100,9 @@ const server = createServer(async (request, response) => {
       const gz = encodings.get('gzip') ?? 0
       const coding = br > 0 && br >= gz ? 'br' : gz > 0 ? 'gzip' : null
       if (coding) {
-        if (values.dist) {
-          const suffix = coding === 'br' ? '.br' : '.gz'
-          try { body = await readFile(new URL(resource.href + '.' + hash + suffix)) }
-          catch (error) {
-            if (error.code !== 'ENOENT') throw error
-            // A freshly edited file may not have a precompressed representation yet.
-            body = await encode(file, coding)
-          }
-        } else body = await encode(file, coding)
+        body = coding === 'br'
+          ? await brotli(file, { params: { [constants.BROTLI_PARAM_QUALITY]: 4 } })
+          : await gzipAsync(file, { level: 4 })
         headers['Content-Encoding'] = coding
       }
     }
@@ -103,7 +113,7 @@ const server = createServer(async (request, response) => {
   } catch (error) {
     const missing = error.code === 'ENOENT' || error.code === 'ENOTDIR'
     if (!missing) console.error(error)
-    reply(missing ? 404 : 500, missing ? 'Page not found.' : 'Unable to load this file.')
+    reply(missing ? 404 : 500, missing ? notFoundPage : 'Unable to load this file.')
   }
 })
 

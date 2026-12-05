@@ -57,8 +57,18 @@ function positionWordPopover(panel, word, point) {
 }
 
 /** Attach lookup and sentence interactions to the rendered article. */
-export function bindReaderTools(content, article, onLayoutChange) {
+export function bindReaderTools(content, article, onLayoutChange = update => update()) {
   const definedWords = [...content.querySelectorAll('.word--defined')]
+  const keyboardHelp = content.querySelector('#glossary-keyboard-help')
+  definedWords.forEach((word, index) => {
+    word.tabIndex = index === 0 ? 0 : -1
+    word.setAttribute('role', 'button')
+    word.setAttribute('aria-haspopup', 'dialog')
+    word.setAttribute('aria-label', `Look up ${word.textContent}`)
+    word.setAttribute('aria-describedby', keyboardHelp.id)
+  })
+  keyboardHelp.hidden = false
+  content.dataset.toolsReady = ''
   const listeners = new AbortController()
   const { signal } = listeners
   let popover
@@ -118,9 +128,10 @@ export function bindReaderTools(content, article, onLayoutChange) {
     const toggle = event.target.closest('.sentence-tool')
     if (toggle) {
       const note = document.getElementById(toggle.getAttribute('aria-controls'))
-      note.hidden = !note.hidden
-      toggle.setAttribute('aria-expanded', String(!note.hidden))
-      onLayoutChange?.()
+      onLayoutChange(() => {
+        note.hidden = !note.hidden
+        toggle.setAttribute('aria-expanded', String(!note.hidden))
+      })
       return
     }
 
@@ -178,9 +189,12 @@ export function bindReaderTools(content, article, onLayoutChange) {
   window.addEventListener('resize', () => closeWord(), { signal })
   window.visualViewport?.addEventListener('resize', () => closeWord(), { signal })
 
-  return () => {
-    listeners.abort()
-    activeWord = undefined
-    popover?.panel.remove()
+  return {
+    close: closeWord,
+    dispose() {
+      listeners.abort()
+      activeWord = undefined
+      popover?.panel.remove()
+    },
   }
 }

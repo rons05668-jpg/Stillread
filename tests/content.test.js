@@ -4,6 +4,9 @@ import { test } from 'node:test'
 import { byId, catalog, levels, topics } from '../src/catalog.js'
 
 const articles = new URL('../src/articles/', import.meta.url)
+const originalAnswers = JSON.parse(
+  await readFile(new URL('./fixtures/original-answers.json', import.meta.url), 'utf8'),
+)
 const hasText = value => typeof value === 'string' && value.trim().length > 0
 const hasChinese = value => hasText(value) && /\p{Script=Han}/u.test(value)
 
@@ -25,16 +28,19 @@ test('the catalog contains 48 unique readings in the requested categories with a
 
   const expectedFiles = catalog.map(({ id }) => `${id}.json`).sort()
   assert.deepEqual((await readdir(articles)).sort(), expectedFiles)
+  const originalIds = catalog.filter(({ level }) => level !== '四级真题').map(({ id }) => id)
+  assert.deepEqual(Object.keys(originalAnswers).sort(), originalIds.sort())
 
-  for (const { id, title, topic, topicEn, description, dek, minutes } of catalog) {
+  for (const { id, title, topic, topicEn, description, dek, level, minutes } of catalog) {
     assert.match(id, /^[a-z]+(?:-[a-z]+)*$/)
     assert.ok(hasText(title) && hasText(dek) && hasText(topicEn), id)
     assert.ok(hasChinese(topic) && hasChinese(description), id)
-    assert.ok(Number.isInteger(minutes) && minutes > 0, id)
+    if (level === '四级真题') assert.equal(minutes, undefined, id)
+    else assert.ok(Number.isInteger(minutes) && minutes > 0, id)
   }
 })
 
-for (const { id, title, level } of catalog) {
+for (const { id, title, level, minutes } of catalog) {
   if (level === '四级真题') {
     test(`${title} links to its paper and has five keyed, explained answers`, async () => {
       const { exam, questions } = JSON.parse(await readFile(new URL(id + '.json', articles), 'utf8'))
@@ -55,7 +61,7 @@ for (const { id, title, level } of catalog) {
     })
     continue
   }
-  test(`${title} has aligned translations, glossary entries, and quiz evidence`, async () => {
+  test(`${title} has aligned translations, glossary entries, keyed answers, and quiz evidence`, async () => {
     const { paragraphs, glossary, questions, phrases, headwords } = JSON.parse(
       await readFile(new URL(`${id}.json`, articles), 'utf8'),
     )
@@ -84,6 +90,7 @@ for (const { id, title, level } of catalog) {
     )
     const minimumWords = level === '基础' ? 100 : 300
     assert.ok(words.length >= minimumWords, `Expected at least ${minimumWords} words`)
+    assert.equal(minutes, Math.max(1, Math.round(words.length / 110)), 'Reading estimate uses 110 words per minute')
     const forms = new Set(words)
     const definitions = Object.entries(glossary)
     assert.ok(definitions.length >= 10)
@@ -98,9 +105,12 @@ for (const { id, title, level } of catalog) {
     }
     if (level !== '基础') assert.ok(words.length <= 350)
     assert.equal(questions.length, level === '基础' ? 4 : 5)
-    for (const question of questions) {
-      const { prompt, explanation, evidence } = question
+    const expectedAnswers = originalAnswers[id]
+    assert.equal(expectedAnswers.length, questions.length, id)
+    for (const [index, question] of questions.entries()) {
+      const { prompt, options, answer, explanation, evidence } = question
       checkChoices(question)
+      assert.equal(options[answer], expectedAnswers[index], prompt)
       assert.ok(hasChinese(explanation), prompt)
       assert.equal(evidence.length, 2, prompt)
       assert.ok(evidence.every(index => Number.isInteger(index) && index >= 0), prompt)
