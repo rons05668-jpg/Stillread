@@ -1,0 +1,141 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "Ali gets home late with a bag of oranges.",
+        "zh": "阿力提着一袋橙子，很晚才到家。"
+      },
+      {
+        "en": "He gets out of the lift and stops at the first door on the left.",
+        "zh": "他走出电梯，在左手边第一扇门前停下。"
+      },
+      {
+        "en": "There is a red mat outside it.",
+        "zh": "门外有一块红色的脚垫。"
+      }
+    ],
+    [
+      {
+        "en": "His mat is brown, but he is too tired to think about that.",
+        "zh": "他家的脚垫是棕色的，但他累得顾不上想这件事。",
+        "grammar": "too tired to think 表示“累得没法思考”，to 后面用动词原形。"
+      },
+      {
+        "en": "He puts his key in the door.",
+        "zh": "他把钥匙插进门锁。"
+      },
+      {
+        "en": "The key will not turn.",
+        "zh": "钥匙转不动。"
+      }
+    ],
+    [
+      {
+        "en": "A boy opens the door from the inside.",
+        "zh": "一个男孩从里面打开了门。"
+      },
+      {
+        "en": "Behind him, Ali sees a green wall and a tall plant.",
+        "zh": "在男孩身后，阿力看到一面绿墙和一株高高的植物。"
+      },
+      {
+        "en": "His own walls are white.",
+        "zh": "他家的墙都是白色的。"
+      }
+    ],
+    [
+      {
+        "en": "Ali steps back and looks at the number beside the lift.",
+        "zh": "阿力退后一步，看向电梯旁的楼层数字。"
+      },
+      {
+        "en": "He is on the third floor, one floor below his flat.",
+        "zh": "他在三楼，比他家低一层。",
+        "grammar": "one floor below 表示“低一层”。below his flat 说明相对于哪里来判断楼层。"
+      },
+      {
+        "en": "He says sorry and takes the stairs up, holding the bag close so the oranges stay inside.",
+        "zh": "他说了声对不起，走楼梯上楼，紧紧抱着袋子，免得橙子掉出来。"
+      }
+    ]
+  ],
+  "glossary": {
+    "lift": "名词 · 电梯",
+    "left": "名词 · 左边",
+    "mat": "名词 · 脚垫",
+    "tired": "形容词 · 疲倦的",
+    "key": "名词 · 钥匙",
+    "turn": "动词 · 转动",
+    "inside": "名词 · 里面",
+    "plant": "名词 · 植物",
+    "below": "介词 · 在……下方",
+    "stairs": "名词 · 楼梯"
+  },
+  "questions": [
+    {
+      "prompt": "Why does Ali ignore the first sign that something is wrong?",
+      "options": [
+        "He is tired.",
+        "He has lost his key.",
+        "The lights are out.",
+        "He knows the boy."
+      ],
+      "answer": 0,
+      "explanation": "门垫的颜色不同，但他当时太累了，没有细想。",
+      "evidence": [
+        1,
+        0
+      ]
+    },
+    {
+      "prompt": "What is the first sign that this is the wrong door?",
+      "options": [
+        "The mat is a different color.",
+        "The boy is holding a key.",
+        "There is no lift.",
+        "The wall has a number on it."
+      ],
+      "answer": 0,
+      "explanation": "阿力记得自己家的脚垫是棕色，而眼前的是红色。",
+      "evidence": [
+        1,
+        0
+      ]
+    },
+    {
+      "prompt": "How does the view behind the boy help Ali?",
+      "options": [
+        "It shows him where to put his bag.",
+        "It helps him find a second key.",
+        "It tells him the lift is broken.",
+        "It confirms that this is a different flat."
+      ],
+      "answer": 3,
+      "explanation": "男孩背后的墙是绿色的，阿力知道自家的墙是白色的。",
+      "evidence": [
+        2,
+        2
+      ]
+    },
+    {
+      "prompt": "Which floor does Ali live on?",
+      "options": [
+        "The first floor.",
+        "The second floor.",
+        "The third floor.",
+        "The fourth floor."
+      ],
+      "answer": 3,
+      "explanation": "三楼比他家低一层，因此他住四楼。",
+      "evidence": [
+        3,
+        1
+      ]
+    }
+  ],
+  "headwords": {
+    "turn": "turn",
+    "inside": "inside",
+    "below": "below"
+  }
+}

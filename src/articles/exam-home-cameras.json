@@ -1,0 +1,78 @@
+{
+  "exam": {
+    "paper": "2018 年 12 月第 2 套",
+    "part": "Passage One",
+    "pdf": "https://www-new.gwng.edu.cn/_upload/article/files/67/aa/f51a0dd1431eadc255d5fe3d531c/5e7e103f-91d8-4a42-bb5a-780b29aef017.pdf",
+    "page": 6,
+    "first": 46,
+    "notes": {
+      "terms": "guest · 客人；responsibility · 责任",
+      "phrase": "when it comes to · 谈到，后接名词或动名词。",
+      "example": "The host asked whether her guests wanted the camera turned off.",
+      "translation": "主人询问客人是否希望关掉摄像头。",
+      "grammar": "whether 从句是 asked 的宾语；wanted the camera turned off 表示希望摄像头处于被关闭的状态。"
+    }
+  },
+  "questions": [
+    {
+      "prompt": "Why might a friend hesitate to accept an invitation to a house with cameras?",
+      "options": [
+        "Being watched may feel like a loss of privacy.",
+        "Photos of the visit are likely to appear online.",
+        "The equipment could pose a health risk.",
+        "The friend may wish to avoid the other people living there."
+      ],
+      "answer": 0,
+      "explanation": "访客可能因家中摄像头涉及个人隐私而不愿来访。",
+      "evidenceNote": "首段举例设想朋友看比赛时也在被拍摄。"
+    },
+    {
+      "prompt": "What does Post regard as unfamiliar ground?",
+      "options": [
+        "Measuring how advice about good manners affects society.",
+        "Working out what it costs to use new technology at home.",
+        "The increasingly common use of security equipment.",
+        "Deciding how hosts and guests should handle being recorded."
+      ],
+      "answer": 3,
+      "explanation": "新问题是使用设备时主人和访客应遵循怎样的礼仪。",
+      "evidenceNote": "第二段在设备普及的背景下追问，是否告知访客、访客能否要求关机。"
+    },
+    {
+      "prompt": "Within what limits does Post frame her discussion?",
+      "options": [
+        "What the law allows a host to do.",
+        "Whether recording a guest is morally right.",
+        "What individual people feel comfortable with.",
+        "How technology may change manners in general."
+      ],
+      "answer": 2,
+      "explanation": "波斯特讨论的是个人偏好，文中特别界定了讨论的范围。",
+      "evidenceNote": "第三段开头明确区分法律权利和个人意愿。"
+    },
+    {
+      "prompt": "Which duty does Post assign to someone receiving visitors?",
+      "options": [
+        "Help the visitors feel comfortable in the home.",
+        "Point out the location of every camera.",
+        "Switch the cameras off at the right moment.",
+        "Guarantee total privacy throughout the visit."
+      ],
+      "answer": 0,
+      "explanation": "主人应让客人感到自在，主动提及摄像头是可以采用的办法。",
+      "evidenceNote": "讨论主人责任的一段先给原则，再举谈及摄像头的例子。"
+    },
+    {
+      "prompt": "How might a recording help someone who has been inside the house?",
+      "options": [
+        "It could answer questions the visitor is curious about.",
+        "It could clear the visitor of a false accusation.",
+        "It could teach the visitor how the device works.",
+        "It could make the visit more entertaining."
+      ],
+      "answer": 1,
+      "explanation": "记录也能帮助到访的工作人员证明自己没有做被指责的事。",
+      "evidenceNote": "末段以到家中工作的人员为例，说明记录如何保护被怀疑的一方。"
+    }
+  ]
+}

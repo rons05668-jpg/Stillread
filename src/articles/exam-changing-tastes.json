@@ -1,0 +1,78 @@
+{
+  "exam": {
+    "paper": "2018 年 12 月第 2 套",
+    "part": "Passage Two",
+    "pdf": "https://www-new.gwng.edu.cn/_upload/article/files/67/aa/f51a0dd1431eadc255d5fe3d531c/5e7e103f-91d8-4a42-bb5a-780b29aef017.pdf",
+    "page": 7,
+    "first": 51,
+    "notes": {
+      "terms": "consumption · 消费量；investment · 投资",
+      "phrase": "a drop in · ……的下降。",
+      "example": "The company has yet to find a recipe that its customers like.",
+      "translation": "这家公司还没有找到顾客喜欢的配方。",
+      "grammar": "has yet to do 表示截至目前尚未做到；that 从句说明要找到什么样的配方。"
+    }
+  },
+  "questions": [
+    {
+      "prompt": "What prompted the change in the company’s food policy?",
+      "options": [
+        "Officials want the company to seek federal backing.",
+        "Competition abroad is becoming more important.",
+        "More customers are looking for healthier food.",
+        "Investment in the soft-drink business needs better direction."
+      ],
+      "answer": 2,
+      "explanation": "公司面对消费者不断增长的健康食品需求，因此调整产品方针。",
+      "evidenceNote": "开头介绍产品调整，并交代消费者需求的变化。"
+    },
+    {
+      "prompt": "What task does the company expect to face beyond its present efforts?",
+      "options": [
+        "Devote more money specifically to inventing new snacks.",
+        "Bring down the national obesity rate.",
+        "Persuade people to eat differently.",
+        "Continue making changes to the products it sells."
+      ],
+      "answer": 3,
+      "explanation": "公司预期需要持续改进食品和饮料。",
+      "evidenceNote": "定位公司谈到现有进展和今后仍需进行的改进之处。"
+    },
+    {
+      "prompt": "How does Nooyi explain the decision from the company’s point of view?",
+      "options": [
+        "The business needs to secure its growth in the years ahead.",
+        "The main aim is to follow changes in flavour preferences.",
+        "The changes are intended to improve how customers live.",
+        "The business wants to resolve a compromise in product design."
+      ],
+      "answer": 0,
+      "explanation": "负责人从公司长远发展的角度解释产品调整。",
+      "evidenceNote": "定位 Nooyi 谈公司增长与改进配方关系的段落。"
+    },
+    {
+      "prompt": "In Nooyi’s account, what helps explain rising obesity?",
+      "options": [
+        "Eating too many snacks is the main cause.",
+        "Sugar and salt intake accounts for the problem.",
+        "Changes in daily habits, including exercise, play a part.",
+        "People have been spending longer hours at work."
+      ],
+      "answer": 2,
+      "explanation": "她认为运动不足等生活方式也影响肥胖问题。要答的是她在文中的观点。",
+      "evidenceNote": "定位她谈社会习惯、运动和生活方式的引语。"
+    },
+    {
+      "prompt": "What has the company actually done in support of its goal?",
+      "options": [
+        "Examined advice issued by the World Health Organization.",
+        "Put more money into research and development.",
+        "Entered additional markets outside the country.",
+        "Reduced what it spends on making products."
+      ],
+      "answer": 1,
+      "explanation": "研发投入的增长，是文中给出的实际行动。",
+      "evidenceNote": "末段比较不同时期的研发预算。"
+    }
+  ]
+}

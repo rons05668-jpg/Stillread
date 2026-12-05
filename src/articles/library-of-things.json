@@ -1,0 +1,195 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "When Jia moved into her first apartment, she bought a shelf and took it home on the bus.",
+        "zh": "佳第一次搬进自己住的公寓时，买了一块搁板，坐公交车把它带回了家。"
+      },
+      {
+        "en": "Then she opened the box and read the instructions.",
+        "zh": "接着她打开包装，读了安装说明。"
+      },
+      {
+        "en": "To fix the shelf to the wall, she would need a drill.",
+        "zh": "要把搁板固定在墙上，她得用一把电钻。"
+      },
+      {
+        "en": "She could have bought one, but she knew she would use it for five minutes and then leave it in a cupboard for years.",
+        "zh": "她原本可以买一把，却知道自己用上五分钟后，可能就会把它丢在柜子里好几年。"
+      }
+    ],
+    [
+      {
+        "en": "A neighbor sent her to the public library, where one room held tools, games, and kitchen equipment.",
+        "zh": "一位邻居建议她去公共图书馆。那里有一个房间，放着工具、游戏用品和厨房用具。",
+        "grammar": "where 引导非限制性关系从句，补充说明 the public library。主句 A neighbor sent her to the public library 表达邻居建议她去图书馆。后半句介绍她在那里能找到什么。"
+      },
+      {
+        "en": "There were sewing machines for people who wanted to repair clothes and folding chairs for people who were having a party.",
+        "zh": "那里有给想补衣服的人用的缝纫机，也有给要办聚会的人用的折叠椅。"
+      },
+      {
+        "en": "Jia showed her library card and borrowed a drill for a week.",
+        "zh": "佳出示借书证，借了一把电钻，借期一周。"
+      },
+      {
+        "en": "The librarian opened the case and checked that all the parts were inside before handing it to her.",
+        "zh": "管理员打开工具箱，确认所有配件都在里面，才把它交给她。"
+      }
+    ],
+    [
+      {
+        "en": "At home, Jia realized she did not know which piece went into the front of the drill.",
+        "zh": "回到家后，佳才发现自己不知道该把哪个配件装进电钻前端。"
+      },
+      {
+        "en": "She found a short guide in the case with pictures showing how to fit each piece and use the tool safely.",
+        "zh": "她在工具箱里找到一份简明指南，图上画着怎样安装每个配件，以及怎样安全使用电钻。"
+      },
+      {
+        "en": "After some practice on a piece of old wood, she put up the shelf.",
+        "zh": "在一块旧木板上练习几次后，她装好了搁板。"
+      },
+      {
+        "en": "Her books finally had somewhere to go.",
+        "zh": "她的书终于有地方放了。"
+      }
+    ],
+    [
+      {
+        "en": "The library had learned to keep several copies of the guide.",
+        "zh": "馆方发现有必要多备几份这本指南。"
+      },
+      {
+        "en": "It was easy to replace a sheet of paper if it went missing, and the guide meant that new borrowers could get started at home.",
+        "zh": "丢了一页纸很容易补上，而有了指南，第一次借电钻的人回家也能上手。"
+      },
+      {
+        "en": "Once a month, a volunteer also sat in the room and answered questions about simple repairs.",
+        "zh": "每个月还有一位志愿者到这个房间来，回答有关简单修理的问题。"
+      },
+      {
+        "en": "A few days after the shelf went up, a message from the library arrived asking whether Jia still needed the drill.",
+        "zh": "搁板装好几天后，图书馆发来消息，问佳是否还需要电钻。"
+      },
+      {
+        "en": "The next person on the list had a broken kitchen drawer.",
+        "zh": "排在借用名单下一位的人家里，有个厨房抽屉坏了。"
+      },
+      {
+        "en": "Jia could keep the drill until Friday, but the library wanted to know when it could tell the next borrower to come in.",
+        "zh": "佳可以把电钻留到周五，图书馆想知道什么时候可以通知下一位借用者过来。"
+      }
+    ],
+    [
+      {
+        "en": "Jia wiped the dust from the drill and returned it two days early because somebody else had asked to borrow it.",
+        "zh": "佳擦去电钻上的灰，提前两天还了回去，因为已经有人提出要借。"
+      },
+      {
+        "en": "As she left, she noticed a small sewing machine on the lower shelf.",
+        "zh": "离开时，她注意到下面一层架子上有一台小缝纫机。"
+      },
+      {
+        "en": "She thought about the trousers she had stopped wearing after the pocket tore.",
+        "zh": "她想起了一条裤子，自从口袋破了，她就没再穿过。"
+      },
+      {
+        "en": "Before that visit, she would have gone looking for a new pair.",
+        "zh": "换作这次来图书馆之前，她大概已经去找新的裤子了。",
+        "grammar": "would have gone 表示在与过去事实不同的情形下可能采取的行动。Before that visit 给出时间背景，具体条件由上下文补出，相当于「如果没来过这趟图书馆」。"
+      },
+      {
+        "en": "This time she took the machine home and asked her neighbor to show her how to sew.",
+        "zh": "这一次，她把缝纫机借回了家，请邻居教她怎么缝。"
+      }
+    ]
+  ],
+  "glossary": {
+    "apartment": "名词 · 公寓",
+    "shelf": "名词 · 搁板，架子上的一层",
+    "instructions": "名词 · 操作说明",
+    "fix": "动词 · 固定，安装",
+    "drill": "名词 · 电钻",
+    "cupboard": "名词 · 储物柜",
+    "equipment": "名词 · 用具，设备",
+    "sewing": "名词 · 缝纫（sewing machine 指缝纫机）",
+    "repair": "动词 · 修补（衣服）",
+    "folding": "形容词 · 可折叠的",
+    "librarian": "名词 · 图书馆管理员",
+    "case": "名词 · 装工具和配件的箱子",
+    "fit": "动词 · 装上，装入",
+    "borrowers": "名词 · 借东西的人",
+    "wiped": "动词 · 擦去",
+    "trousers": "名词 · 裤子（英式用法）",
+    "tore": "动词 · 撕破，裂开（tear 的过去式）",
+    "sew": "动词 · 缝，缝补"
+  },
+  "questions": [
+    {
+      "prompt": "Why does Jia hesitate to buy a drill?",
+      "options": [
+        "She cannot take a drill on the bus.",
+        "She expects to use it very rarely.",
+        "Her neighbor has already bought one for her.",
+        "Her apartment is too small for a shelf."
+      ],
+      "answer": 1,
+      "explanation": "她估计电钻只用五分钟，之后会放在柜子里多年，所以觉得特意购买没有必要。",
+      "evidence": [
+        0,
+        3
+      ]
+    },
+    {
+      "prompt": "What helps Jia use the drill at home?",
+      "options": [
+        "A video recorded by the librarian.",
+        "An extra piece of wood included in the case.",
+        "An offer of help from the next borrower.",
+        "An illustrated guide in the case."
+      ],
+      "answer": 3,
+      "explanation": "工具箱里的指南配有图片，说明怎样安装各个配件和安全使用工具。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "Why does Jia return the drill ahead of time?",
+      "options": [
+        "Another borrower wants to use it.",
+        "She decides the shelf cannot be fixed to the wall.",
+        "The librarian tells her that loans only last two days.",
+        "She wants time to return a book."
+      ],
+      "answer": 0,
+      "explanation": "文中明确说，已经有人想借这把电钻，因此她擦干净之后提前两天送还。",
+      "evidence": [
+        4,
+        0
+      ]
+    },
+    {
+      "prompt": "What change does the ending show?",
+      "options": [
+        "Jia now prefers lending tools to the library.",
+        "Jia has decided to buy more clothes.",
+        "Jia is willing to try repairing an item she might have replaced.",
+        "Jia can now teach her neighbor to use a sewing machine."
+      ],
+      "answer": 2,
+      "explanation": "她过去可能直接买条新裤子。这一次，她借了缝纫机，还请邻居教她缝补。",
+      "evidence": [
+        4,
+        4
+      ]
+    }
+  ],
+  "headwords": {
+    "fix": "fix",
+    "repair": "repair",
+    "fit": "fit"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "My little brother wanted to find out whether a cloth could keep water warm.",
+        "zh": "弟弟想知道，一块布能不能给水保温。"
+      },
+      {
+        "en": "He filled two jars with warm water and put a cloth around one of them.",
+        "zh": "他往两个罐子里倒了温水，在其中一个外面裹上布。",
+        "grammar": "one of them 指两个罐子中的一个，them 指代 jars。"
+      }
+    ],
+    [
+      {
+        "en": "He put the covered jar by the window and left the other one beside the warm cooker.",
+        "zh": "他把包着布的罐子放在窗边，另一个放在还热着的炉灶旁。"
+      },
+      {
+        "en": "After a while the water beside the cooker felt warmer.",
+        "zh": "过了一会儿，炉灶旁的水摸起来更暖。"
+      }
+    ],
+    [
+      {
+        "en": "Before he wrote down a result, I asked him to look at the places he had chosen.",
+        "zh": "他还没记下结果，我就请他看看自己选的位置。"
+      },
+      {
+        "en": "The jars had different covers, but they also stood in places with different temperatures.",
+        "zh": "罐子的包裹情况不同，所在位置的温度也不同。"
+      }
+    ],
+    [
+      {
+        "en": "We tried again with equal amounts of warm water from the same pot, this time keeping the jars together.",
+        "zh": "我们从同一口锅取等量的温水重做实验，这次把罐子放在一起。",
+        "grammar": "keeping the jars together 补充说明重做时采用的做法。"
+      },
+      {
+        "en": "Now the cloth was the only difference we had planned.",
+        "zh": "现在布才是我们有意设置的唯一差别。"
+      }
+    ]
+  ],
+  "glossary": {
+    "whether": "连词 · 是否",
+    "cloth": "名词 · 布",
+    "filled": "动词 · 装满",
+    "jars": "名词 · 罐子",
+    "covered": "形容词 · 包着布的",
+    "beside": "介词 · 在旁边",
+    "result": "名词 · 结果",
+    "temperatures": "名词 · 温度",
+    "equal": "形容词 · 相等的",
+    "difference": "名词 · 差别"
+  },
+  "questions": [
+    {
+      "prompt": "What did the boy want to test?",
+      "options": [
+        "The size of a pot.",
+        "The color of water.",
+        "The heat of a cooker.",
+        "The effect of a cloth."
+      ],
+      "answer": 3,
+      "explanation": "他要研究的是布能否保温。",
+      "evidence": [
+        0,
+        0
+      ]
+    },
+    {
+      "prompt": "Which jar felt warmer in the first test?",
+      "options": [
+        "The one by the window.",
+        "The one by the cooker.",
+        "Both felt cold.",
+        "Neither had water."
+      ],
+      "answer": 1,
+      "explanation": "炉灶旁边的水摸起来更暖。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "Why was the first result hard to explain?",
+      "options": [
+        "Two things were different.",
+        "No cloth was used.",
+        "The jars were empty.",
+        "Nobody waited."
+      ],
+      "answer": 0,
+      "explanation": "覆盖情况和放置环境都不同，无法分清原因。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "What did the second test keep the same?",
+      "options": [
+        "The covers.",
+        "The shapes of the cloths.",
+        "The amount and source of the water.",
+        "The first result."
+      ],
+      "answer": 2,
+      "explanation": "第二次从同一锅取等量的水。",
+      "evidence": [
+        3,
+        0
+      ]
+    }
+  ],
+  "headwords": {
+    "whether": "whether",
+    "equal": "equal",
+    "result": "result"
+  }
+}

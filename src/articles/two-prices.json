@@ -1,0 +1,141 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "Outside the fruit shop, two signs gave two prices for the same red apples.",
+        "zh": "水果店外，两块牌子给同一种红苹果标了两种价格。"
+      },
+      {
+        "en": "One apple was two yuan, or you could buy a bag of six for nine yuan.",
+        "zh": "一个苹果两元，也可以买一袋六个，一共九元。"
+      },
+      {
+        "en": "I lived alone and wanted an apple to take to work each morning.",
+        "zh": "我独自生活，想每天早上带个苹果上班。"
+      }
+    ],
+    [
+      {
+        "en": "Last week I bought the bag because each apple in it cost less.",
+        "zh": "上星期我买了袋装的，因为算下来每个苹果更便宜。"
+      },
+      {
+        "en": "I ate three before I left town to visit my parents.",
+        "zh": "出城去看父母之前，我吃掉了三个。"
+      },
+      {
+        "en": "By the time I came home, the other three were soft and brown inside, and I threw them away.",
+        "zh": "等我回到家，剩下三个已经变软，果肉也变褐了，我就把它们扔了。",
+        "grammar": "By the time I came home 表示“到我回家时”，强调以回家为时间点看苹果那时的状态。"
+      }
+    ],
+    [
+      {
+        "en": "This week I had another trip on Thursday, so I picked out just three apples.",
+        "zh": "这星期我周四又要出门，所以只挑了三个苹果。"
+      },
+      {
+        "en": "The woman at the shop put them on the counter and asked if I had seen the price on the bag.",
+        "zh": "店里的女士把苹果放在柜台上，问我是否看过袋子上的价格。"
+      },
+      {
+        "en": "I told her about the three apples I had found at home.",
+        "zh": "我跟她说起上次回家时看到的那三个苹果。"
+      }
+    ],
+    [
+      {
+        "en": "She nodded and put my three apples in a small paper bag.",
+        "zh": "她点点头，把我的三个苹果装进一个小纸袋。"
+      },
+      {
+        "en": "I paid six yuan for three breakfasts, three yuan less than I had paid the week before.",
+        "zh": "三个早上的苹果我花了六元，比上周少花三元。",
+        "grammar": "three yuan less than… 用差额 three yuan 加比较结构 less than，说明这次比上次少花多少钱。"
+      },
+      {
+        "en": "For a week when I would be home every day, I might choose the bigger bag again.",
+        "zh": "如果哪一周我每天都在家，我或许还会选那袋大的。"
+      }
+    ]
+  ],
+  "glossary": {
+    "signs": "名词 · 标牌",
+    "prices": "名词 · 价格",
+    "alone": "副词 · 独自",
+    "less": "副词 · 更少",
+    "soft": "形容词 · 软的",
+    "threw": "动词 · 扔（throw 的过去式）",
+    "trip": "名词 · 出行",
+    "counter": "名词 · 柜台",
+    "nodded": "动词 · 点了点头",
+    "paid": "动词 · 付款（pay 的过去式）"
+  },
+  "questions": [
+    {
+      "prompt": "What was the price for a bag of six apples?",
+      "options": [
+        "Six yuan.",
+        "Nine yuan.",
+        "Two yuan.",
+        "Twelve yuan."
+      ],
+      "answer": 1,
+      "explanation": "六个一袋的标价是九元。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "What happened to half of the first bag?",
+      "options": [
+        "The writer gave them to a friend.",
+        "The writer took them to work.",
+        "They were left at the shop.",
+        "They went bad while the writer was away."
+      ],
+      "answer": 3,
+      "explanation": "作者回家时发现剩下的三个苹果已经坏了。",
+      "evidence": [
+        1,
+        2
+      ]
+    },
+    {
+      "prompt": "Why did the writer choose only three apples this week?",
+      "options": [
+        "Another trip was coming up.",
+        "There were only three left.",
+        "The big bag cost more than before.",
+        "The writer wanted green apples."
+      ],
+      "answer": 0,
+      "explanation": "周四又要出门，离家前用得上的数量有限。",
+      "evidence": [
+        2,
+        0
+      ]
+    },
+    {
+      "prompt": "When might the writer buy six apples again?",
+      "options": [
+        "When a trip starts on Monday.",
+        "When the shop runs out of bags.",
+        "When the writer will be home all week.",
+        "When one apple costs one yuan."
+      ],
+      "answer": 2,
+      "explanation": "最后一句明确说，若整周都在家，作者可能会再买大袋。",
+      "evidence": [
+        3,
+        2
+      ]
+    }
+  ],
+  "headwords": {
+    "alone": "alone",
+    "counter": "counter",
+    "paid": "pay"
+  }
+}

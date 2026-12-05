@@ -1,0 +1,141 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "Before our trip to the island, my brother and I bought return train tickets.",
+        "zh": "去小岛旅行之前，我和哥哥买了往返火车票。"
+      },
+      {
+        "en": "The train home would leave the little station at six.",
+        "zh": "回家的火车六点从小车站发车。"
+      },
+      {
+        "en": "I put the tickets in my pocket and thought our day was planned.",
+        "zh": "我把票放进口袋，觉得当天的行程已经安排妥当。"
+      }
+    ],
+    [
+      {
+        "en": "At the station we walked down to the river and took a boat across.",
+        "zh": "到了车站，我们往下走到河边，坐船过了河。"
+      },
+      {
+        "en": "A woman at the front of the boat told us to read the board by the steps on the island.",
+        "zh": "船头的一位女士叫我们看看岛上台阶旁的告示牌。"
+      },
+      {
+        "en": "I almost walked past it because I already knew the train time.",
+        "zh": "我差点径直走过，因为我已经知道火车几点开了。",
+        "grammar": "because 后面是“差点走过”的原因。already 表示在看告示之前就知道了。"
+      }
+    ],
+    [
+      {
+        "en": "The board said that the last boat back left the island at four.",
+        "zh": "牌子上写着，最后一班返程船四点离岛。"
+      },
+      {
+        "en": "After that, the boat took children home along a different part of the river.",
+        "zh": "那之后，这艘船要沿着河的另一段送孩子们回家。"
+      },
+      {
+        "en": "We could see the station from the island, but there was no bridge to it.",
+        "zh": "从岛上就能望见车站，可是没有桥通往那边。"
+      }
+    ],
+    [
+      {
+        "en": "We spent the afternoon by the water instead of walking to the far end of the island.",
+        "zh": "那天下午我们在水边玩，没有走去岛的另一头。",
+        "grammar": "instead of 后接 walking，表示原本可以走去岛的另一头，实际选择了留在水边。"
+      },
+      {
+        "en": "At four we were on the boat with time to enjoy the view.",
+        "zh": "四点钟我们已坐在船上，还有闲心欣赏风景。"
+      },
+      {
+        "en": "We ate our sandwiches near the station while we waited for the train.",
+        "zh": "等车的时候，我们在车站附近吃了三明治。"
+      }
+    ]
+  ],
+  "glossary": {
+    "island": "名词 · 岛",
+    "return": "形容词 · 往返的（return tickets 指往返票）",
+    "station": "名词 · 车站",
+    "planned": "动词的过去分词 · 安排好了的",
+    "river": "名词 · 河",
+    "across": "副词 · 到对岸",
+    "board": "名词 · 告示牌",
+    "steps": "名词 · 台阶",
+    "bridge": "名词 · 桥",
+    "view": "名词 · 风景"
+  },
+  "questions": [
+    {
+      "prompt": "When did the train home leave?",
+      "options": [
+        "At four.",
+        "At five.",
+        "At six.",
+        "At seven."
+      ],
+      "answer": 2,
+      "explanation": "回程火车的发车时间是六点。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "What almost made the writer miss the board?",
+      "options": [
+        "Knowing the train time already.",
+        "Having no ticket.",
+        "Being unable to see the steps.",
+        "Following the children."
+      ],
+      "answer": 0,
+      "explanation": "作者以为知道火车时间就足够了。",
+      "evidence": [
+        1,
+        2
+      ]
+    },
+    {
+      "prompt": "Why was it important to catch the four o'clock boat?",
+      "options": [
+        "It went to the far end of the island.",
+        "It was the last boat back.",
+        "The train was leaving at four.",
+        "Only children could use it."
+      ],
+      "answer": 1,
+      "explanation": "牌子明确说四点这班是返程的末班船。",
+      "evidence": [
+        2,
+        0
+      ]
+    },
+    {
+      "prompt": "How does the boat schedule change their afternoon?",
+      "options": [
+        "They cancel the train home.",
+        "They take a longer walk.",
+        "They stay closer to the boat.",
+        "They spend the night on the island."
+      ],
+      "answer": 2,
+      "explanation": "他们放弃去岛屿远端的计划，在水边活动，好赶上末班船。",
+      "evidence": [
+        3,
+        0
+      ]
+    }
+  ],
+  "headwords": {
+    "return": "return",
+    "board": "board",
+    "view": "view"
+  }
+}

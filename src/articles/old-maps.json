@@ -1,0 +1,201 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "On a faded map in the town archive, a stream ran through the space where I usually parked my bicycle.",
+        "zh": "在镇档案馆一张褪色的地图上，一条小溪穿过我平时停自行车的地方。"
+      },
+      {
+        "en": "The stream was marked with a blue line so fine that I missed it until the archivist laid a sheet of tracing paper over the map and followed its course with a pencil.",
+        "zh": "标出小溪的蓝线细得我一开始没看见，直到档案员在地图上铺了一张描图纸，用铅笔沿着溪流的走向描画。",
+        "grammar": "so fine that I missed it 是“如此……以至于……”结构，that 从句表示结果。until 引导时间状语从句，限定没注意到蓝线的状态持续到什么时候。laid 和 followed 共用主语 the archivist。"
+      },
+      {
+        "en": "At the northern edge of the page, the water passed under a bridge that I had walked over that very morning.",
+        "zh": "在地图的北缘，溪水从一座桥下流过，那天早上我刚刚走过那座桥。"
+      }
+    ],
+    [
+      {
+        "en": "A week later I took a copy of the map outside.",
+        "zh": "一周后，我带着地图的复印件出了门。"
+      },
+      {
+        "en": "Much of the stream had been buried in a pipe when the town expanded, yet its old path still explained small things I had never thought to connect.",
+        "zh": "城镇扩张时，溪流的大部分被引进了地下管道，可它从前的走向依然解释得通一些我从未想过要联系起来的小细节。"
+      },
+      {
+        "en": "Three streets ended without joining, exactly where the map showed a bend in the stream.",
+        "zh": "三条街在尽头都没有接通，正好对应着地图上溪流转弯的地方。"
+      }
+    ],
+    [
+      {
+        "en": "I could see why local volunteers wanted to put old maps online.",
+        "zh": "我明白了当地的志愿者为什么想把旧地图放到网上。"
+      },
+      {
+        "en": "Once a map is scanned and lined up with a modern street plan, a visitor can slide between the two views to compare them.",
+        "zh": "一张地图扫描后与现代街道图对齐，访客就可以拖动滑块，在两幅图之间切换比较。"
+      }
+    ],
+    [
+      {
+        "en": "The archivist, however, was quick to show me what the map left out.",
+        "zh": "不过，档案员很快就给我指出了地图漏掉的东西。"
+      },
+      {
+        "en": "A directory from the same decade listed several households along the riverbank, although the map showed a blank strip there.",
+        "zh": "同一年代的一份住户名录记载了河岸边的几户人家，地图上那里却是一条空白地带。"
+      },
+      {
+        "en": "The map had been drawn for an engineering survey, so the depth of the water mattered more to its makers than the names of the people who lived beside it.",
+        "zh": "这张地图是为一项工程勘测绘制的，所以对制图者来说，水有多深比溪边住着谁更重要。"
+      },
+      {
+        "en": "What looked like an empty riverbank was a record of what the surveyors had been asked to measure.",
+        "zh": "河岸看起来空无一物，实际反映的是勘测人员受托测量了哪些内容。",
+        "grammar": "What looked like an empty riverbank 是主语从句，what 相当于“看起来像空河岸的东西”。第二个 what 引导的从句作介词 of 的宾语，表示“勘测人员受托测量的内容”。had been asked 是过去完成时的被动语态。"
+      }
+    ],
+    [
+      {
+        "en": "That omission matters more when maps move from a reading room to a screen.",
+        "zh": "当地图从阅览室搬到屏幕上，这处遗漏就更值得留意。"
+      },
+      {
+        "en": "A crisp digital image is easy to share and just as easy to separate from the notes that explain its purpose.",
+        "zh": "一幅清晰的数字图像很容易分享，也很容易与那些解释它为何绘制的说明分开。"
+      },
+      {
+        "en": "The volunteers decided to include each map’s date and original use, with links to other records where they had them.",
+        "zh": "志愿者决定标明每张地图的年代和最初用途，并在手头有其他记录时附上链接。"
+      },
+      {
+        "en": "Readers could then follow up on an apparent absence instead of taking it for granted.",
+        "zh": "这样，读者遇到看似空无一物的地方，就可以继续查证，而不会理所当然地认为那里原本就什么都没有。"
+      }
+    ],
+    [
+      {
+        "en": "After rain I hear water beneath the road and remember the houses missing from the map.",
+        "zh": "雨后我听见路下的水声，就想起地图上漏掉的那些房屋。"
+      },
+      {
+        "en": "The map gave me a way to find the stream and a reason to look for the houses elsewhere.",
+        "zh": "这张地图让我知道从哪儿去找那条溪流，也给了我一个理由去别处寻找那些房屋的痕迹。"
+      }
+    ]
+  ],
+  "glossary": {
+    "faded": "形容词 · 褪色的",
+    "archive": "名词 · 档案馆",
+    "archivist": "名词 · 档案员",
+    "tracing": "名词作定语 · tracing paper 指可用来描摹的半透明纸",
+    "course": "名词 · 水流的走向",
+    "buried": "动词 · 埋入地下的",
+    "expanded": "动词 · 扩张，扩大",
+    "bend": "名词 · 河道的转弯处",
+    "scanned": "动词 · 扫描成数字图像",
+    "directory": "名词 · 名录，登记册",
+    "households": "名词 · 住户，家庭",
+    "strip": "名词 · 狭长地带",
+    "survey": "名词 · 工程勘测",
+    "surveyors": "名词 · 勘测人员",
+    "omission": "名词 · 遗漏",
+    "crisp": "形容词 · 画面清晰的",
+    "apparent": "形容词 · 看似存在的，表面上的"
+  },
+  "questions": [
+    {
+      "prompt": "What surprised the narrator about the old map?",
+      "options": [
+        "It showed that the bridge had once served a railway.",
+        "It used different names for the streets near the bridge.",
+        "It showed a stream where the narrator usually left a bicycle.",
+        "It placed the bicycle parking area on the wrong side of the road."
+      ],
+      "answer": 2,
+      "explanation": "地图显示，叙述者现在停车的位置原来有一条小溪。这个发现让平日熟悉的地方有了新的含义。",
+      "evidence": [
+        0,
+        0
+      ]
+    },
+    {
+      "prompt": "What does the engineering survey explain about the map?",
+      "options": [
+        "Why the mapmaker drew a planned bridge before it was built.",
+        "Why the map showed households that the directory omitted.",
+        "Why the map’s street names were newer than the names in the directory.",
+        "Why the map showed information about the water while leaving out the households."
+      ],
+      "answer": 3,
+      "explanation": "地图为工程勘测服务，绘图者更关注水深等工程数据，河岸住户并非此项勘测的重点。",
+      "evidence": [
+        3,
+        2
+      ]
+    },
+    {
+      "prompt": "According to the article, what can happen when a digital copy is shared?",
+      "options": [
+        "Its image can circulate without the notes that explain it.",
+        "Its original purpose can become more obvious than it was on paper.",
+        "Its date can be determined by comparing the two views.",
+        "Its handwritten labels can be replaced by an archivist’s notes."
+      ],
+      "answer": 0,
+      "explanation": "数字图像很容易单独转发。如果制图说明没有一同流传，读者就可能误解留白或其他取舍。",
+      "evidence": [
+        4,
+        1
+      ]
+    },
+    {
+      "prompt": "Which statement best captures the narrator’s view of old maps?",
+      "options": [
+        "Their main value is recording the names of people in a town.",
+        "They can explain familiar places and give readers reasons to consult other records.",
+        "Their smallest details become useful only after the maps are digitized.",
+        "They are most reliable when read without other historical sources."
+      ],
+      "answer": 1,
+      "explanation": "结尾把地图的两种价值放在一起：它揭示了熟悉街道下的溪流，也让叙述者想从别的档案里追查岸边的住户。",
+      "evidence": [
+        5,
+        1
+      ]
+    },
+    {
+      "prompt": "What does “apparent absence” refer to here?",
+      "options": [
+        "A blank area that may once have had homes.",
+        "A map known to have been lost.",
+        "A river that no longer carries water.",
+        "An error in the date of the survey."
+      ],
+      "answer": 0,
+      "explanation": "名录记载那里有住户，地图却是空白。apparent 表明这只是根据地图得到的表面印象。",
+      "evidence": [
+        3,
+        1
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "follow up on",
+      "zh": "对线索继续追查。"
+    },
+    {
+      "en": "taking it for granted",
+      "zh": "想当然地认定它属实；it 指地图上看似空白的地方无人居住这一判断。"
+    }
+  ],
+  "headwords": {
+    "course": "course",
+    "survey": "survey",
+    "apparent": "apparent"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "At lunch, Eva set an unopened can of cold juice on a dry plate.",
+        "zh": "午饭时，伊娃把一罐没开封的冰果汁放在干盘子上。"
+      },
+      {
+        "en": "A few minutes later, the outside of the can was wet.",
+        "zh": "几分钟后，罐子外面湿了。"
+      },
+      {
+        "en": "Her little brother looked for a hole, but he could not find one.",
+        "zh": "弟弟找了找罐子上有没有洞，却一个也没找到。"
+      }
+    ],
+    [
+      {
+        "en": "Eva took a second can from a shelf in the kitchen.",
+        "zh": "伊娃从厨房的架子上又拿了一罐。"
+      },
+      {
+        "en": "It held the same juice, but it was at room temperature.",
+        "zh": "里面装的是同一种果汁，但这一罐是常温的。"
+      },
+      {
+        "en": "She put it next to the cold can and waited.",
+        "zh": "她把它放在冰罐旁边，等了一会儿。"
+      }
+    ],
+    [
+      {
+        "en": "Drops formed on the cold can, while the other one stayed dry.",
+        "zh": "冰罐上出现了水滴，而另一罐仍然是干的。",
+        "grammar": "while 在这里表示对比。the other one 指两罐中剩下的那罐，也就是常温的那罐。"
+      },
+      {
+        "en": "Eva wiped the drops away with a cloth, but new ones soon formed in the same place.",
+        "zh": "伊娃用布擦掉了水滴，可是同一个地方很快又冒出了新的水滴。"
+      }
+    ],
+    [
+      {
+        "en": "There was water in the air around both cans, although nobody could see it.",
+        "zh": "两罐周围的空气里都有水汽，尽管谁也看不见它。",
+        "grammar": "although 引导让步状语从句。it 指空气中的水汽，主句用 There was 说明它确实存在。"
+      },
+      {
+        "en": "When the air touched the cold metal, some of that water turned into drops.",
+        "zh": "空气碰到冰凉的金属时，一部分水汽就变成了水滴。"
+      },
+      {
+        "en": "Eva opened the cold can at last and shared the juice with her brother.",
+        "zh": "伊娃最后打开了那罐冰果汁，和弟弟分着喝了。"
+      }
+    ]
+  ],
+  "glossary": {
+    "unopened": "形容词 · 未开封的",
+    "can": "名词 · 金属饮料罐",
+    "dry": "形容词 · 干的",
+    "hole": "名词 · 洞，孔",
+    "shelf": "名词 · 架子",
+    "held": "动词 · 装有，盛着",
+    "temperature": "名词 · 温度",
+    "drops": "名词 · 水滴（复数）",
+    "formed": "动词 · 形成，出现",
+    "wiped": "动词 · 擦，拭",
+    "cloth": "名词 · 布",
+    "metal": "名词 · 金属",
+    "shared": "动词 · 与人分享"
+  },
+  "questions": [
+    {
+      "prompt": "What did Eva’s brother look for at first?",
+      "options": [
+        "A second plate.",
+        "A clean glass.",
+        "A cloth on the shelf.",
+        "A hole in the can."
+      ],
+      "answer": 3,
+      "explanation": "弟弟看到罐外有水，先去找罐子上是不是有洞。",
+      "evidence": [
+        0,
+        2
+      ]
+    },
+    {
+      "prompt": "How was the second can different from the first?",
+      "options": [
+        "It held a different drink.",
+        "It was already open.",
+        "It was at room temperature.",
+        "It was made of glass."
+      ],
+      "answer": 2,
+      "explanation": "两罐果汁相同，第二罐与冰罐的区别是温度。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "What does “new ones” mean after Eva wipes the can?",
+      "options": [
+        "New drops of water.",
+        "New pieces of cloth.",
+        "New cans of juice.",
+        "New holes in the metal."
+      ],
+      "answer": 0,
+      "explanation": "被擦掉的是水滴，随后在同一处又形成的也是水滴。ones 代替前面出现的 drops。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "Where did the water on the outside of the cold can come from?",
+      "options": [
+        "From the drink inside the can.",
+        "From the air around the can.",
+        "From the plate under both cans.",
+        "From the water on the shelf."
+      ],
+      "answer": 1,
+      "explanation": "空气里的水汽遇到冷金属后凝成水滴，因此水来自罐子周围的空气。",
+      "evidence": [
+        3,
+        1
+      ]
+    }
+  ],
+  "headwords": {
+    "shelf": "shelf",
+    "temperature": "temperature",
+    "metal": "metal"
+  }
+}

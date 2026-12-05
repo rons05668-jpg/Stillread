@@ -1,0 +1,125 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "On the early train, I saw a scarf on the only empty seat.",
+        "zh": "在早班火车上，我看到唯一的空座位上放着一条围巾。"
+      },
+      {
+        "en": "I thought somebody had left it there to save the seat.",
+        "zh": "我以为有人把它放在那儿占座。",
+        "grammar": "to save the seat 说明作者猜测的目的。"
+      }
+    ],
+    [
+      {
+        "en": "A man by the window shook his head when I asked about it.",
+        "zh": "我问起围巾时，窗边的男士摇了摇头。"
+      },
+      {
+        "en": "He had seen a woman stand up and get off without taking her scarf.",
+        "zh": "他看到一位女士起身下车，却没带走围巾。"
+      }
+    ],
+    [
+      {
+        "en": "I gave the scarf to a member of the train staff and told her which seat it was on.",
+        "zh": "我把围巾交给一位列车工作人员，告诉她围巾是在哪个座位上发现的。"
+      },
+      {
+        "en": "She wrote down the seat number and the time.",
+        "zh": "她记下了座位号和时间。"
+      }
+    ],
+    [
+      {
+        "en": "Later she explained that the number could help her check a call about a lost scarf.",
+        "zh": "随后她解释说，如果有人打电话问遗失的围巾，座位号可以帮她核实。",
+        "grammar": "that 后面说明 explained 的具体内容；about a lost scarf 修饰 call。"
+      },
+      {
+        "en": "A caller who knew where it had been left could give her more than just its color.",
+        "zh": "来电者如果知道围巾落在哪里，就能提供除了颜色以外的线索。"
+      }
+    ]
+  ],
+  "glossary": {
+    "scarf": "名词 · 围巾",
+    "empty": "形容词 · 空的",
+    "save": "动词 · 留住座位",
+    "shook": "动词 · 摇动",
+    "staff": "名词 · 工作人员",
+    "number": "名词 · 编号",
+    "explained": "动词 · 解释",
+    "lost": "形容词 · 遗失的",
+    "caller": "名词 · 来电者",
+    "color": "名词 · 颜色"
+  },
+  "questions": [
+    {
+      "prompt": "What did the writer first think?",
+      "options": [
+        "The scarf was for sale.",
+        "Someone wanted to keep the seat.",
+        "The seat was broken.",
+        "The man had bought a scarf."
+      ],
+      "answer": 1,
+      "explanation": "作者最初以为围巾是用来占座的。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "What did the man actually see?",
+      "options": [
+        "A woman leave without her scarf.",
+        "A caller take a seat.",
+        "A worker open a bag.",
+        "A child move the scarf."
+      ],
+      "answer": 0,
+      "explanation": "目击者看到女士下车时没拿围巾。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "What did the worker record besides the time?",
+      "options": [
+        "The price.",
+        "The caller's age.",
+        "The seat number.",
+        "The train's color."
+      ],
+      "answer": 2,
+      "explanation": "她记下的是座位编号和时间。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "Why was the location useful?",
+      "options": [
+        "It showed the price.",
+        "It kept the seat free.",
+        "It showed when the next train left.",
+        "It could help check a caller's claim."
+      ],
+      "answer": 3,
+      "explanation": "能说出遗失位置的人提供了比颜色更具体的识别信息。",
+      "evidence": [
+        3,
+        1
+      ]
+    }
+  ],
+  "headwords": {
+    "save": "save",
+    "staff": "staff",
+    "explained": "explain"
+  }
+}

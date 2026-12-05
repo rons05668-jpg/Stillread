@@ -1,0 +1,139 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "On Monday evening, Kim could point to every town on the map in her book.",
+        "zh": "星期一晚上，金能在书上的地图里指出每座小镇。"
+      },
+      {
+        "en": "When her father covered the names, she could still point to the towns, but she could name only two.",
+        "zh": "爸爸把地名遮住后，她仍能指出那些小镇的位置，却只能说出其中两个镇的名字。",
+        "grammar": "but 连接两个对比的分句。point to the towns 是指出位置，name the towns 是说出镇名，name 在这里作动词。"
+      }
+    ],
+    [
+      {
+        "en": "She took a second copy of the map and covered the printed names with small pieces of paper.",
+        "zh": "她又拿了一份相同的地图，用小纸片把印好的地名盖住。"
+      },
+      {
+        "en": "Without opening her book, she wrote a name beside each town she could remember.",
+        "zh": "她没有打开书，而是在能记起名字的小镇旁写上镇名。"
+      },
+      {
+        "en": "If she could not think of a name, she left that space empty.",
+        "zh": "要是想不起名字，她就让那一处空着。"
+      }
+    ],
+    [
+      {
+        "en": "Then she lifted the pieces of paper and checked her work.",
+        "zh": "接着她掀起纸片，核对自己写的地名。"
+      },
+      {
+        "en": "She had mixed up the names of the two river towns, even though both names looked familiar to her.",
+        "zh": "尽管两个地名她看着都很眼熟，她还是把那两座河边小镇的名字弄反了。",
+        "grammar": "主句是 She had mixed up the names。even though 表示“尽管”，引出与弄错地名这个结果形成反差的事实。"
+      },
+      {
+        "en": "She drew a little bridge beside the town where she had once crossed the river with her father.",
+        "zh": "在那个曾和爸爸一起过河的小镇旁，她画了一座小桥。"
+      }
+    ],
+    [
+      {
+        "en": "The next evening she tried again on a fresh map.",
+        "zh": "第二天晚上，她拿了一张还没写过的地图又试了一次。"
+      },
+      {
+        "en": "This time she remembered the bridge and put both river towns in the right places.",
+        "zh": "这次她想起了那座桥，把两座河边小镇的名字都标对了。"
+      },
+      {
+        "en": "She spent the rest of the evening on the names she still could not remember.",
+        "zh": "那天晚上剩下的时间，她都用来记那些仍想不起来的地名。"
+      }
+    ]
+  ],
+  "glossary": {
+    "covered": "动词 · 遮住",
+    "point": "动词 · 指向（与 to 连用）",
+    "name": "名词或动词 · 名字，也可以指说出名字",
+    "copy": "名词 · 一份（相同的地图）",
+    "printed": "形容词 · 印好的",
+    "beside": "介词 · 在……旁边",
+    "space": "名词 · 空白处",
+    "lifted": "动词 · 掀起",
+    "familiar": "形容词 · 熟悉的",
+    "bridge": "名词 · 桥",
+    "crossed": "动词 · 横过，渡过",
+    "fresh": "形容词 · 新的，还没用过的"
+  },
+  "questions": [
+    {
+      "prompt": "What did Kim discover when her father covered the names?",
+      "options": [
+        "She could not find any of the towns.",
+        "She had opened the wrong book.",
+        "She knew the names of all the towns.",
+        "She knew more locations than names."
+      ],
+      "answer": 3,
+      "explanation": "她仍能指出每座镇的位置，却只能说出两个镇名，这说明认得位置和想得起地名是两回事。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "Why did Kim leave some spaces empty?",
+      "options": [
+        "The paper was too small to write on.",
+        "She could not remember those towns’ names.",
+        "Her father wanted to use the spaces.",
+        "There were no towns in those places."
+      ],
+      "answer": 1,
+      "explanation": "想不出地名时，她就留空。因此空白标出了需要再练的地方。",
+      "evidence": [
+        1,
+        2
+      ]
+    },
+    {
+      "prompt": "What mistake did Kim find when she checked her work?",
+      "options": [
+        "She had left out the river.",
+        "She had drawn two bridges.",
+        "She had mixed up the names of two towns.",
+        "She had put every name on the wrong map."
+      ],
+      "answer": 2,
+      "explanation": "她把两座河边小镇的名字弄反了，尽管两个名字她都认得。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "How did the little bridge help Kim the next evening?",
+      "options": [
+        "It helped her put the two river towns in the right places.",
+        "It showed her a shorter way to the river.",
+        "It told her how to spell a new name.",
+        "It showed her father where they should travel next."
+      ],
+      "answer": 0,
+      "explanation": "小桥唤起了金和爸爸一起过河的记忆，帮她分清了两座镇。",
+      "evidence": [
+        3,
+        1
+      ]
+    }
+  ],
+  "headwords": {
+    "copy": "copy",
+    "familiar": "familiar",
+    "bridge": "bridge"
+  }
+}

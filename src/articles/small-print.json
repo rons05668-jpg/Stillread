@@ -1,0 +1,125 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "At the bus station I found a ticket that cost less than my usual one.",
+        "zh": "在公交车站，我发现有一种票比我通常买的便宜。"
+      },
+      {
+        "en": "It was good for ten rides, just like the ticket I already had.",
+        "zh": "它可以坐十次车，和我原来的票一样。"
+      }
+    ],
+    [
+      {
+        "en": "I was ready to pay when the woman at the desk asked when I usually travelled.",
+        "zh": "我正准备付钱，柜台的女士问我通常什么时候乘车。",
+        "grammar": "第一个 when 表示“这时”，第二个 when 引出她想知道的乘车时间。"
+      },
+      {
+        "en": "I told her I took the bus home after my evening class.",
+        "zh": "我告诉她，晚课结束后我要坐公交回家。"
+      }
+    ],
+    [
+      {
+        "en": "She showed me a line of small print on the back of the cheap ticket.",
+        "zh": "她指给我看便宜车票背面的一行小字。"
+      },
+      {
+        "en": "It could only be used before six in the evening.",
+        "zh": "这种票只能在傍晚六点之前使用。",
+        "grammar": "could be used 是含情态动词的被动结构，主语 it 指这种优惠票。"
+      }
+    ],
+    [
+      {
+        "en": "My class finished at seven, so the cheap ticket would leave me with a long walk home.",
+        "zh": "我七点才下课，所以买优惠票就得走很远才能回家。"
+      },
+      {
+        "en": "I bought my usual ticket and put it away with the side showing the times facing up.",
+        "zh": "我买了平常那种票，把标有使用时段的那面朝上收好。"
+      }
+    ]
+  ],
+  "glossary": {
+    "station": "名词 · 车站",
+    "usual": "形容词 · 通常使用的",
+    "rides": "名词 · 乘车次数",
+    "already": "副词 · 已经",
+    "desk": "名词 · 服务台",
+    "evening": "名词 · 傍晚",
+    "print": "名词 · 印刷文字",
+    "back": "名词 · 背面",
+    "finished": "动词 · 结束了",
+    "facing": "动词 · 朝向"
+  },
+  "questions": [
+    {
+      "prompt": "How were the two tickets alike?",
+      "options": [
+        "They had the same color.",
+        "They cost the same.",
+        "They each allowed ten rides.",
+        "They had the same hours."
+      ],
+      "answer": 2,
+      "explanation": "两种票都可以乘车十次。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "Why did the woman ask about travel time?",
+      "options": [
+        "The cheap ticket had a time limit.",
+        "The bus was late.",
+        "She wanted to join the class.",
+        "The desk was closing."
+      ],
+      "answer": 0,
+      "explanation": "优惠票只能在六点前使用。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "When did the writer need a ride home?",
+      "options": [
+        "Before breakfast.",
+        "Before six.",
+        "During class.",
+        "After seven."
+      ],
+      "answer": 3,
+      "explanation": "作者七点下课，回家的车是在下课之后坐。",
+      "evidence": [
+        3,
+        0
+      ]
+    },
+    {
+      "prompt": "Which point matters most in choosing the ticket?",
+      "options": [
+        "How large the ticket is.",
+        "Whether it fits the journey.",
+        "Which side faces up.",
+        "How busy the desk is."
+      ],
+      "answer": 1,
+      "explanation": "便宜的票不适用于作者实际的返家时段。",
+      "evidence": [
+        3,
+        0
+      ]
+    }
+  ],
+  "headwords": {
+    "usual": "usual",
+    "already": "already",
+    "facing": "face"
+  }
+}

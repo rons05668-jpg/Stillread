@@ -1,0 +1,125 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "There were two lines in the dining hall when Ben and I went for lunch.",
+        "zh": "本和我去吃午饭时，食堂里排着两队人。"
+      },
+      {
+        "en": "I counted four people on the left and ten on the right.",
+        "zh": "我数了数，左边四个人，右边十个人。"
+      }
+    ],
+    [
+      {
+        "en": "I joined the shorter line without looking at the sign above it.",
+        "zh": "我没看上方的牌子，就排进了较短的一队。",
+        "grammar": "without 后接动词的 -ing 形式，表示没有做这件事。"
+      },
+      {
+        "en": "Ben read both signs and chose the other line.",
+        "zh": "本看了两块牌子，选了另一队。"
+      }
+    ],
+    [
+      {
+        "en": "In my line, the cook made a fresh bowl of noodles for each person.",
+        "zh": "我这队的厨师要为每个人现做一碗面。"
+      },
+      {
+        "en": "In Ben's line, the rice and vegetables were already on plates.",
+        "zh": "本那一队的米饭和蔬菜已经装盘了。",
+        "grammar": "were on plates 表示饭菜在盘子里。already（已经）说明轮到本时，饭菜就摆好了，所以他不用等厨师现做。"
+      }
+    ],
+    [
+      {
+        "en": "Ben was sitting down to eat while I was still waiting for my noodles.",
+        "zh": "本已经坐下吃饭了，我还在等面。"
+      },
+      {
+        "en": "The next day I had only ten minutes for lunch, so I checked what each line was for before joining one.",
+        "zh": "第二天我只有十分钟吃饭，于是先看清两队分别供应什么才去排队。"
+      }
+    ]
+  ],
+  "glossary": {
+    "dining": "名词作定语 · 用餐的",
+    "counted": "动词 · 数过",
+    "joined": "动词 · 加入",
+    "shorter": "形容词比较级 · 较短的",
+    "without": "介词 · 没有",
+    "sign": "名词 · 标牌",
+    "above": "介词 · 在上方",
+    "chose": "动词 · 选择了",
+    "fresh": "形容词 · 刚做好的",
+    "already": "副词 · 已经"
+  },
+  "questions": [
+    {
+      "prompt": "Why did the writer first choose the left line?",
+      "options": [
+        "It had fewer people.",
+        "It sold cheaper food.",
+        "Ben was in it.",
+        "The sign said it was faster."
+      ],
+      "answer": 0,
+      "explanation": "作者数了人数，没看标牌就选了较短的一队。",
+      "evidence": [
+        1,
+        0
+      ]
+    },
+    {
+      "prompt": "What took time in the writer's line?",
+      "options": [
+        "Finding a plate.",
+        "Paying by phone.",
+        "Choosing a seat.",
+        "Cooking each bowl."
+      ],
+      "answer": 3,
+      "explanation": "每碗面都要现做。",
+      "evidence": [
+        2,
+        0
+      ]
+    },
+    {
+      "prompt": "Why did Ben get his lunch sooner?",
+      "options": [
+        "He skipped the line.",
+        "His food was ready to serve.",
+        "He knew the cook.",
+        "He ordered two plates."
+      ],
+      "answer": 1,
+      "explanation": "饭菜已经装盘，取餐速度更快。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "What changed the next day?",
+      "options": [
+        "The writer stopped eating noodles.",
+        "Ben chose both meals.",
+        "The writer checked what was being served.",
+        "Both lines became shorter."
+      ],
+      "answer": 2,
+      "explanation": "作者把餐品和供应方式也纳入判断。",
+      "evidence": [
+        3,
+        1
+      ]
+    }
+  ],
+  "headwords": {
+    "counted": "count",
+    "joined": "join",
+    "without": "without"
+  }
+}

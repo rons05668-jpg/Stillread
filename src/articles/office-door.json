@@ -1,0 +1,125 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "I went to my teacher's office at half past three with my report in my hand.",
+        "zh": "三点半，我手拿报告去了老师的办公室。"
+      },
+      {
+        "en": "The door was closed, and a note on it said that office hours ended at three.",
+        "zh": "门关着，门上一张便条写着答疑时间三点结束。",
+        "grammar": "that 引出 said 的内容；office hours 在这里指老师接待学生的时间。"
+      }
+    ],
+    [
+      {
+        "en": "I thought my report was late and started to walk away.",
+        "zh": "我以为报告交迟了，正要走开。"
+      },
+      {
+        "en": "Then I saw a second line under the first one.",
+        "zh": "这时我看到了第一行下面还有一行字。"
+      }
+    ],
+    [
+      {
+        "en": "Students could leave reports in the box outside the office until five.",
+        "zh": "学生在五点前都可以把报告放进办公室外的箱子。"
+      },
+      {
+        "en": "I still had time to check the last page, where I had forgotten to write my name.",
+        "zh": "我还有时间检查最后一页，我忘了在那一页写名字。",
+        "grammar": "where 引导补充说明 the last page 的定语从句，在从句中相当于 on which。作者忘了把名字写在这一页上。"
+      }
+    ],
+    [
+      {
+        "en": "I added my name and put the report in the box.",
+        "zh": "我补上名字，把报告放进了箱子。"
+      },
+      {
+        "en": "When my friend arrived a few minutes later, I pointed to the second line before he knocked.",
+        "zh": "几分钟后朋友赶到，我在他敲门之前指了指第二行。"
+      }
+    ]
+  ],
+  "glossary": {
+    "office": "名词 · 办公室",
+    "report": "名词 · 报告",
+    "note": "名词 · 便条",
+    "ended": "动词 · 结束",
+    "late": "形容词 · 迟的",
+    "line": "名词 · 一行字",
+    "outside": "介词 · 在……外面",
+    "until": "介词 · 直到",
+    "check": "动词 · 检查",
+    "added": "动词 · 补上"
+  },
+  "questions": [
+    {
+      "prompt": "Why did the writer first walk away?",
+      "options": [
+        "The box was full.",
+        "A friend was waiting.",
+        "The writer thought the report was late.",
+        "The teacher asked for another page."
+      ],
+      "answer": 2,
+      "explanation": "作者误把答疑结束的时间理解为交报告截止时间。",
+      "evidence": [
+        1,
+        0
+      ]
+    },
+    {
+      "prompt": "What did three o'clock mean?",
+      "options": [
+        "Office hours ended.",
+        "Reports were ready.",
+        "The building opened.",
+        "Students had to leave campus."
+      ],
+      "answer": 0,
+      "explanation": "第一行说的是答疑时间。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "What did the writer do before leaving the report?",
+      "options": [
+        "Read a friend's work.",
+        "Added a name.",
+        "Moved the box.",
+        "Changed the date."
+      ],
+      "answer": 1,
+      "explanation": "作者先补写了姓名。",
+      "evidence": [
+        3,
+        0
+      ]
+    },
+    {
+      "prompt": "Which advice follows from the story?",
+      "options": [
+        "Always wait for the teacher.",
+        "Come after five.",
+        "Write shorter reports.",
+        "Read the whole notice."
+      ],
+      "answer": 3,
+      "explanation": "第二行才说明五点前可以把报告放进箱子，读全通知才能理解要求。",
+      "evidence": [
+        2,
+        0
+      ]
+    }
+  ],
+  "headwords": {
+    "report": "report",
+    "until": "until",
+    "check": "check"
+  }
+}

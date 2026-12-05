@@ -1,0 +1,78 @@
+{
+  "exam": {
+    "paper": "2018 年 12 月第 1 套",
+    "part": "Passage One",
+    "pdf": "https://www.gwng.edu.cn/_upload/article/files/67/aa/f51a0dd1431eadc255d5fe3d531c/9bfb2388-578b-4229-9155-529fc1f2e58f.pdf",
+    "page": 6,
+    "first": 46,
+    "notes": {
+      "terms": "profitable · 有利可图的；costly · 成本高的",
+      "phrase": "due to · 由于，后接名词或名词短语。",
+      "example": "Even though the new pump uses less power, the repairs are expensive.",
+      "translation": "虽然新水泵耗电较少，但维修费用很高。",
+      "grammar": "even though 引出让步条件。主句落在维修成本上，不能只根据前半句判断总成本。"
+    }
+  },
+  "questions": [
+    {
+      "prompt": "Where do the researchers suggest California look for water?",
+      "options": [
+        "Create larger stores of water below ground.",
+        "Tap water that lies far beneath the surface.",
+        "Design more sophisticated equipment for drilling.",
+        "Improve the network that delivers water to homes."
+      ],
+      "answer": 1,
+      "explanation": "研究者提出利用深层地下水缓解干旱。",
+      "evidenceNote": "开头介绍研究团队发现的水储量及其所在深度。"
+    },
+    {
+      "prompt": "Which conclusion about tapping deep aquifers does the passage support?",
+      "options": [
+        "People regarded that water as essential to ending shortages.",
+        "The likely return did not justify the cost of drilling.",
+        "They expected the water to be unfit to drink.",
+        "Residents were certain to support drilling later."
+      ],
+      "answer": 1,
+      "explanation": "早已能钻到这个深度，但过去取水的收益抵不上成本。",
+      "evidenceNote": "比较钻探石油和钻探取水的段落，关注表示时间变化的限定。"
+    },
+    {
+      "prompt": "Which effect of pumping out water does the passage describe?",
+      "options": [
+        "Ground level can drop.",
+        "The surrounding ecosystem can be harmed.",
+        "The underground water stores can be damaged.",
+        "The local climate can change."
+      ],
+      "answer": 0,
+      "explanation": "抽水可能使地下空隙压实，地面随之下沉。",
+      "evidenceNote": "定位研究人员解释抽水后果的部分，分清地下过程与地表现象。"
+    },
+    {
+      "prompt": "Which advantage does the writer attribute to deep wells?",
+      "options": [
+        "They can operate indefinitely without maintenance.",
+        "Contamination can never reach them.",
+        "They can end drought once and for all.",
+        "People can count on them for a regular supply of fresh water."
+      ],
+      "answer": 3,
+      "explanation": "作者认可深井供水较稳定；不能把比较优势扩大成永远无需维修。",
+      "evidenceNote": "对比深井和海水淡化设施的段落末尾。"
+    },
+    {
+      "prompt": "What possible outcome does the passage connect with using deep groundwater?",
+      "options": [
+        "Cleaner water would improve public health.",
+        "Households would pay far less for their water.",
+        "Removing salt would add to the cost.",
+        "The water supply would eventually run out."
+      ],
+      "answer": 2,
+      "explanation": "深层水含盐量较高，若必须脱盐，采用这一水源的成本就会上升。",
+      "evidenceNote": "末段从含盐量谈到为满足用水要求所需的处理。"
+    }
+  ]
+}

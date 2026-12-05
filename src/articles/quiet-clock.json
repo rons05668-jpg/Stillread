@@ -1,0 +1,141 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "When my cousin Ada came to stay, we made a bed for her in the small room near the hall.",
+        "zh": "表妹艾达来住时，我们在走廊边的小房间里给她铺了床。"
+      },
+      {
+        "en": "The first morning she asked whether the clock in the hall was always so loud.",
+        "zh": "第一天早上，她问走廊里的钟是不是一直这么响。",
+        "grammar": "whether 引出“是不是……”这个问题。在 asked 后面的从句中，用 the clock was 的陈述语序。"
+      },
+      {
+        "en": "I had lived in the house for years, but I had to stand by the door and listen.",
+        "zh": "我在这房子里住了好多年，却还得站到门边听一听。"
+      }
+    ],
+    [
+      {
+        "en": "The sound was there, one tick after another.",
+        "zh": "那声音确实在，一声接一声地滴答响。"
+      },
+      {
+        "en": "At breakfast I asked Mum if it kept her awake.",
+        "zh": "吃早饭时，我问妈妈那声音会不会吵得她睡不着。"
+      },
+      {
+        "en": "She said she usually noticed the clock only when it stopped and the hall suddenly felt too quiet.",
+        "zh": "她说，通常要等到钟停了、走廊突然显得太安静了，她才会留意到那座钟。"
+      }
+    ],
+    [
+      {
+        "en": "That night we put the clock in the kitchen so Ada could sleep.",
+        "zh": "那天夜里，我们把钟放进厨房，好让艾达睡觉。"
+      },
+      {
+        "en": "Mum got up for a glass of water and looked at the empty place on the wall.",
+        "zh": "妈妈起身去喝水，看了一眼墙上空着的位置。"
+      },
+      {
+        "en": "She wanted to know the time and had forgotten that we had moved the clock.",
+        "zh": "她想看看几点了，却忘了我们已经把钟挪走了。",
+        "grammar": "had moved 表示“挪钟”发生在妈妈起床看时间之前，用过去完成时把两件事的先后说清楚。"
+      }
+    ],
+    [
+      {
+        "en": "When Ada went home, we put the clock back.",
+        "zh": "艾达回家后，我们把钟放回原处。"
+      },
+      {
+        "en": "For a few nights I could hear every tick from my bed.",
+        "zh": "有几天夜里，我躺在床上能听见每一声滴答。"
+      },
+      {
+        "en": "Now I usually walk past it without hearing a thing, until someone asks me about it.",
+        "zh": "如今我走过它身旁，通常什么也没听见，直到有人问起它。"
+      }
+    ]
+  ],
+  "glossary": {
+    "cousin": "名词 · 堂（表）兄弟姐妹",
+    "hall": "名词 · 走廊；门厅",
+    "whether": "连词 · 是否",
+    "loud": "形容词 · 响亮的",
+    "tick": "名词 · 钟的滴答声",
+    "awake": "形容词 · 醒着的",
+    "usually": "副词 · 通常",
+    "suddenly": "副词 · 突然",
+    "empty": "形容词 · 空着的",
+    "forgotten": "动词的过去分词 · 忘记"
+  },
+  "questions": [
+    {
+      "prompt": "Why does the writer have to stop and listen?",
+      "options": [
+        "The sound has become so familiar.",
+        "The clock has just stopped.",
+        "Ada moved the clock outside.",
+        "The hall is full of people."
+      ],
+      "answer": 0,
+      "explanation": "作者住了多年，习惯了钟声，要特意站在门边听才会注意到。",
+      "evidence": [
+        0,
+        2
+      ]
+    },
+    {
+      "prompt": "When did Mum usually notice the clock?",
+      "options": [
+        "When she made tea.",
+        "When she opened a window.",
+        "When visitors left.",
+        "When the clock stopped."
+      ],
+      "answer": 3,
+      "explanation": "钟停下来后，走廊里突然安静了，这才引起妈妈的注意。",
+      "evidence": [
+        1,
+        2
+      ]
+    },
+    {
+      "prompt": "Why did Mum look at the wall that night?",
+      "options": [
+        "She wanted to see the time.",
+        "She saw a new picture.",
+        "She heard Ada call.",
+        "She wanted to move the bed."
+      ],
+      "answer": 0,
+      "explanation": "她习惯去那个位置看时间，忘了钟已经被移走。",
+      "evidence": [
+        2,
+        2
+      ]
+    },
+    {
+      "prompt": "Which idea best fits the ending?",
+      "options": [
+        "Clocks get louder at night.",
+        "A kitchen is the best place for a clock.",
+        "We can stop noticing a sound we hear every day.",
+        "People can tell the time by counting ticks."
+      ],
+      "answer": 2,
+      "explanation": "钟一直在那里，叙述者却通常要别人提醒才会留意。",
+      "evidence": [
+        3,
+        2
+      ]
+    }
+  ],
+  "headwords": {
+    "whether": "whether",
+    "awake": "awake",
+    "empty": "empty"
+  }
+}

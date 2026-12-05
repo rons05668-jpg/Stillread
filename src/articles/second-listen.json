@@ -1,0 +1,125 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "Our English teacher played a short message from a station and asked us when the next train would leave.",
+        "zh": "英语老师播放了一段车站广播，让我们听出下一班火车什么时候开。"
+      },
+      {
+        "en": "I heard the words “ten minutes” and put that answer on my paper.",
+        "zh": "我听到“十分钟”，就在纸上写了这个答案。"
+      }
+    ],
+    [
+      {
+        "en": "My partner heard the same words but left her answer blank.",
+        "zh": "同桌也听到了这几个词，却把答案留空了。"
+      },
+      {
+        "en": "She said the words around the number mattered too.",
+        "zh": "她说数字前后的词也很重要。"
+      }
+    ],
+    [
+      {
+        "en": "On the second try, I heard “ten minutes ago” and understood that the first train had already left.",
+        "zh": "第二次听，我听清了火车十分钟前就已经开走了。",
+        "grammar": "ago 指“以前”，ten minutes ago 指说话前十分钟，不能理解成十分钟以后。"
+      },
+      {
+        "en": "The next train would leave in half an hour.",
+        "zh": "下一班火车半小时后发车。"
+      }
+    ],
+    [
+      {
+        "en": "I crossed out my first answer and wrote down the time for the next train.",
+        "zh": "我划掉最初的答案，写下了下一班火车的时间。"
+      },
+      {
+        "en": "Since then I have listened for a complete message before choosing a number, even when a number is the easiest part to hear.",
+        "zh": "从那以后，即使数字最容易听清，我也会先听完整条消息再选数字。",
+        "grammar": "before choosing 表示“在选择之前”；even when 引出即使如此也不改变做法的情形。"
+      }
+    ]
+  ],
+  "glossary": {
+    "message": "名词 · 消息；广播",
+    "station": "名词 · 车站",
+    "partner": "名词 · 搭档",
+    "blank": "形容词 · 空白的",
+    "number": "名词 · 数字",
+    "mattered": "动词 · 很重要",
+    "ago": "副词 · 以前",
+    "half": "名词 · 一半",
+    "complete": "形容词 · 完整的",
+    "choosing": "动名词 · 选择"
+  },
+  "questions": [
+    {
+      "prompt": "What did the writer write at first?",
+      "options": [
+        "Half an hour.",
+        "Ten minutes.",
+        "Two hours.",
+        "No answer."
+      ],
+      "answer": 1,
+      "explanation": "作者一听见 ten minutes 就写了下来。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "Why did the partner wait?",
+      "options": [
+        "She could not hear any words.",
+        "She had no paper.",
+        "She wanted to leave class.",
+        "She needed more than the number."
+      ],
+      "answer": 3,
+      "explanation": "她认为要结合数字周围的词来理解。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "What did “ten minutes ago” describe?",
+      "options": [
+        "A train that had already left.",
+        "A train due in ten minutes.",
+        "The length of the lesson.",
+        "The time until lunch."
+      ],
+      "answer": 0,
+      "explanation": "ago 表明发车发生在过去。",
+      "evidence": [
+        2,
+        0
+      ]
+    },
+    {
+      "prompt": "What did the writer learn?",
+      "options": [
+        "Write every number at once.",
+        "Always choose the larger number.",
+        "Use the whole message to understand a number.",
+        "Ignore time words."
+      ],
+      "answer": 2,
+      "explanation": "末段总结了作者后来的听法。",
+      "evidence": [
+        3,
+        1
+      ]
+    }
+  ],
+  "headwords": {
+    "partner": "partner",
+    "blank": "blank",
+    "complete": "complete"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "exam": {
+    "paper": "2018 年 12 月第 1 套",
+    "part": "Passage Two",
+    "pdf": "https://www.gwng.edu.cn/_upload/article/files/67/aa/f51a0dd1431eadc255d5fe3d531c/9bfb2388-578b-4229-9155-529fc1f2e58f.pdf",
+    "page": 7,
+    "first": 51,
+    "notes": {
+      "terms": "ethically · 合乎伦理地；challenge · 难题",
+      "phrase": "at risk · 处于危险之中。",
+      "example": "Would a passenger accept the choice even if it increased the risk?",
+      "translation": "即使这种选择会增加风险，乘客也会接受吗？",
+      "grammar": "even if 提出一种假设情况；would 引出的问句在询问态度。阅读时区分假设和已经发生的事实。"
+    }
+  },
+  "questions": [
+    {
+      "prompt": "Why does the author begin with the result of a game of Go?",
+      "options": [
+        "To predict that machines will defeat people in every field.",
+        "To argue that nothing can match the potential of computers.",
+        "To present machines as future rivals to humanity.",
+        "To illustrate how much intelligence a machine can develop."
+      ],
+      "answer": 3,
+      "explanation": "围棋获胜用来说明计算机可以发展出很高的智能。",
+      "evidenceNote": "开头先写比赛，再点明这个例子说明的能力。"
+    },
+    {
+      "prompt": "What would count as ethical behaviour by a machine in the driving example?",
+      "options": [
+        "Foreseeing every risk on the road.",
+        "Calculating the gains and losses of each move.",
+        "Using sound judgment when two moral duties conflict.",
+        "Giving up everything whenever a human life is at stake."
+      ],
+      "answer": 2,
+      "explanation": "这里的伦理能力指在道德两难中作出合理判断。",
+      "evidenceNote": "无人车的例子让乘车人的安全与孩子的安全发生冲突。"
+    },
+    {
+      "prompt": "Which question grows more pressing as machines become more capable?",
+      "options": [
+        "How can machines come to share our feelings?",
+        "How can we guide their decisions by ethical principles?",
+        "How can we prevent machines from causing any injury?",
+        "How can we keep people from relying on machines too much?"
+      ],
+      "answer": 1,
+      "explanation": "智力越高，怎样使机器合乎伦理地行动就越值得追问。",
+      "evidenceNote": "无人车例子之后，作者把问题推向更高智能的机器。"
+    },
+    {
+      "prompt": "What does the example of the Microsoft chatbot tell us about its abilities?",
+      "options": [
+        "It had no reliable way to judge which remarks were acceptable.",
+        "It could stop itself when a conversation went wrong.",
+        "Its designers intended it only for situations it had seen before.",
+        "It handled familiar, repetitive work well."
+      ],
+      "answer": 0,
+      "explanation": "聊天程序模仿了接触到的不当言论，无法自主区分好坏。",
+      "evidenceNote": "定位微软聊天程序的经历，并联系下一段对其表现的解释。"
+    },
+    {
+      "prompt": "How does Eric Schmidt picture the role of AI?",
+      "options": [
+        "Machines will far surpass people.",
+        "AI will improve continuously with time.",
+        "People stand to gain from what AI can do.",
+        "AI will survive regardless of its effects."
+      ],
+      "answer": 2,
+      "explanation": "施密特着眼于人类可从人工智能中得到的益处，态度积极。",
+      "evidenceNote": "末段以他的判断和对未来的展望收束全文。"
+    }
+  ]
+}

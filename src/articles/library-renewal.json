@@ -1,0 +1,125 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "Both of my library books were due on Friday, but I still needed them for a report.",
+        "zh": "我借的两本图书都要在周五归还，但写报告还需要它们。"
+      },
+      {
+        "en": "I took them to the desk and asked to keep them for one more week.",
+        "zh": "我把书拿到服务台，问能否再借一星期。"
+      }
+    ],
+    [
+      {
+        "en": "The woman checked the first book and wrote a new date on a slip of paper.",
+        "zh": "工作人员查了第一本书，在纸条上写下了新的日期。"
+      },
+      {
+        "en": "When she checked the second book, she shook her head.",
+        "zh": "查到第二本书时，她摇了摇头。"
+      }
+    ],
+    [
+      {
+        "en": "Another student was waiting for that copy, so the date could not be changed.",
+        "zh": "另一个学生正等着借这一本，因此不能更改归还日期。",
+        "grammar": "that copy 指这本具体的馆藏书；could not be changed 是被动语态。"
+      },
+      {
+        "en": "I asked whether another copy was on the shelf.",
+        "zh": "我问架子上是否还有另一本。"
+      }
+    ],
+    [
+      {
+        "en": "There was no second copy, but I could still use the book until Friday.",
+        "zh": "没有第二本，不过在周五之前我还可以用这本书。"
+      },
+      {
+        "en": "I decided to take notes from that book first and leave the other one for the weekend.",
+        "zh": "我决定先记下这本书里的要点，把另一本留到周末再看。",
+        "grammar": "take notes from 是“根据……做笔记”，leave…for 表示“把……留到某时”。"
+      }
+    ]
+  ],
+  "glossary": {
+    "due": "形容词 · 到期应还的",
+    "report": "名词 · 报告",
+    "checked": "动词 · 查询",
+    "date": "名词 · 日期",
+    "slip": "名词 · 小纸条",
+    "copy": "名词 · 一本；一册",
+    "changed": "动词 · 更改",
+    "whether": "连词 · 是否",
+    "shelf": "名词 · 书架",
+    "notes": "名词 · 笔记"
+  },
+  "questions": [
+    {
+      "prompt": "What did the writer ask for?",
+      "options": [
+        "Two new books.",
+        "A different report.",
+        "A longer loan.",
+        "A larger shelf."
+      ],
+      "answer": 2,
+      "explanation": "作者想延长借阅时间。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "What did the new date show?",
+      "options": [
+        "The first book could stay longer.",
+        "Both books were lost.",
+        "The shelf was full.",
+        "The report was finished."
+      ],
+      "answer": 0,
+      "explanation": "工作人员给第一本书写下新日期，表示续借成功。",
+      "evidence": [
+        1,
+        0
+      ]
+    },
+    {
+      "prompt": "Why did the second book have to come back on time?",
+      "options": [
+        "It cost more.",
+        "It was damaged.",
+        "The writer disliked it.",
+        "Someone else was waiting for it."
+      ],
+      "answer": 3,
+      "explanation": "另一个学生正在等这一本。",
+      "evidence": [
+        2,
+        0
+      ]
+    },
+    {
+      "prompt": "Which book would the writer use first?",
+      "options": [
+        "The one with the new date.",
+        "The one due on Friday.",
+        "A book bought at the weekend.",
+        "A third copy."
+      ],
+      "answer": 1,
+      "explanation": "作者先处理无法续借、需要按期归还的那本。",
+      "evidence": [
+        3,
+        1
+      ]
+    }
+  ],
+  "headwords": {
+    "due": "due",
+    "date": "date",
+    "copy": "copy"
+  }
+}

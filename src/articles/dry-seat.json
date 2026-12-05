@@ -1,0 +1,141 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "Rain stops just before I reach the bus stop.",
+        "zh": "就在我到公交站之前，雨停了。"
+      },
+      {
+        "en": "The bench is wet, so I stand with my heavy bag between my feet.",
+        "zh": "长椅是湿的，于是我站着，把沉甸甸的包放在两脚之间。",
+        "grammar": "with my heavy bag between my feet 描写站立时包所在的位置。"
+      },
+      {
+        "en": "A woman in a yellow coat stands beside me.",
+        "zh": "一位穿黄外套的女士站在我旁边。"
+      }
+    ],
+    [
+      {
+        "en": "She takes an old shopping bag out of her pocket.",
+        "zh": "她从口袋里掏出一个旧购物袋。"
+      },
+      {
+        "en": "I think she wants to put something inside it.",
+        "zh": "我以为她想往里面装点东西。"
+      },
+      {
+        "en": "Instead, she opens it flat on one end of the bench.",
+        "zh": "她却把袋子摊平，铺在长椅的一端。"
+      }
+    ],
+    [
+      {
+        "en": "She sits on the bag and lifts her feet a little.",
+        "zh": "她坐到袋子上，把脚稍稍抬起。"
+      },
+      {
+        "en": "Then she moves over and makes room for me.",
+        "zh": "然后她往旁边挪了挪，给我腾出位置。"
+      },
+      {
+        "en": "There is just enough dry space for us both.",
+        "zh": "干的地方刚好够我们两个人坐。",
+        "grammar": "enough 放在不可数名词 space 前，for us both 说明这块地方够谁用。"
+      }
+    ],
+    [
+      {
+        "en": "When her bus arrives, she leaves the bag with me.",
+        "zh": "她等的车到了，她把袋子留给我。"
+      },
+      {
+        "en": "At home I wash it and hang it by the window.",
+        "zh": "到家后，我把它洗干净，挂在窗边。"
+      },
+      {
+        "en": "The next morning I fold it into my coat pocket, even though the sky is blue.",
+        "zh": "第二天早晨，尽管天空晴朗，我还是把它折好放进了外套口袋。"
+      }
+    ]
+  ],
+  "glossary": {
+    "reach": "动词 · 到达",
+    "bench": "名词 · 长椅",
+    "wet": "形容词 · 湿的",
+    "heavy": "形容词 · 重的",
+    "between": "介词 · 在……之间",
+    "pocket": "名词 · 口袋",
+    "instead": "副词 · 却；反而",
+    "room": "名词 · 空间",
+    "dry": "形容词 · 干的",
+    "fold": "动词 · 折叠"
+  },
+  "questions": [
+    {
+      "prompt": "Why does the writer stand at first?",
+      "options": [
+        "The bench is wet.",
+        "The bag is empty.",
+        "The bus is full.",
+        "The woman needs the whole bench."
+      ],
+      "answer": 0,
+      "explanation": "雨后的长椅仍是湿的。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "What does the woman put on the bench?",
+      "options": [
+        "Her coat.",
+        "The writer's bag.",
+        "Her shopping bag.",
+        "A yellow towel."
+      ],
+      "answer": 2,
+      "explanation": "她把刚拿出的旧购物袋摊在长椅上。",
+      "evidence": [
+        1,
+        2
+      ]
+    },
+    {
+      "prompt": "What does “makes room” mean here?",
+      "options": [
+        "Builds a room.",
+        "Leaves space for someone.",
+        "Moves the bench.",
+        "Goes back home."
+      ],
+      "answer": 1,
+      "explanation": "她往边上挪，好让作者也能坐下来。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "What does the last sentence suggest?",
+      "options": [
+        "The writer expects rain every day.",
+        "The writer wants a new coat.",
+        "The writer plans to buy food.",
+        "The writer wants to have the bag ready."
+      ],
+      "answer": 3,
+      "explanation": "晴天也把袋子带上，说明作者觉得备着它有用。",
+      "evidence": [
+        3,
+        2
+      ]
+    }
+  ],
+  "headwords": {
+    "reach": "reach",
+    "instead": "instead",
+    "between": "between"
+  }
+}

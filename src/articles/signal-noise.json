@@ -1,0 +1,192 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "Our neighbourhood group made a beautiful map of summer heat.",
+        "zh": "我们社区小组绘制了一张漂亮的夏季热力图。"
+      },
+      {
+        "en": "Car parks glowed orange, but one corner of the library appeared hotter than the bus station.",
+        "zh": "停车场呈橙色，图书馆有一角看起来却比公交站还热。"
+      },
+      {
+        "en": "That surprising result mattered because the map would guide tree planting.",
+        "zh": "这个意外结果很重要，因为人们要根据这张图来种树。"
+      }
+    ],
+    [
+      {
+        "en": "Volunteers used identical thermometers protected from direct sunlight by white shields.",
+        "zh": "志愿者使用相同的温度计，外面有白色遮罩避开阳光直射。"
+      },
+      {
+        "en": "We specified where to stand and how long to wait, but let volunteers choose when to visit.",
+        "zh": "我们规定了站在哪里、等多久，却让志愿者自己选择测量时段。"
+      },
+      {
+        "en": "Most of the library measurements had been made around three in the afternoon, while nearly all of the bus station measurements came from early morning.",
+        "zh": "图书馆的大部分测量都在下午三点左右进行，而公交站几乎所有的测量都在清晨。"
+      }
+    ],
+    [
+      {
+        "en": "The thermometers had accurately recorded what happened at each site at a particular moment, but the comparison we wanted required information we had failed to gather.",
+        "zh": "温度计准确记录了各地点在特定时刻的情况，但要做我们想做的比较，还需要一些当初漏采的信息。"
+      },
+      {
+        "en": "However precise a reading may be, it cannot by itself tell us how much of a difference comes from the place and how much comes from the timing of the visit.",
+        "zh": "无论一次测量有多精确，它都无法单独告诉我们，温差有多少源于地点，又有多少源于测量时间。",
+        "grammar": "However precise a reading may be 是让步状语从句，意为“无论读数有多精确”。tell us 后有两个并列的 how much 宾语从句，分别追问地点和时间对温差的贡献。"
+      }
+    ],
+    [
+      {
+        "en": "For the second round, two volunteers measured at the two sites at the same time, on several days, and swapped sites halfway through the study.",
+        "zh": "第二轮中，两位志愿者在好几天里同时到两个地点测量，并在研究过半时交换了地点。"
+      },
+      {
+        "en": "The library grounds were usually cooler, although the gap almost vanished on overcast days.",
+        "zh": "图书馆院内通常更凉快，尽管阴天时两地几乎没有温差。"
+      },
+      {
+        "en": "That pattern made a better question possible: under what conditions could the shade in one place make a difference for people waiting in another?",
+        "zh": "这个规律让我们可以提出一个更好的问题：在什么条件下，把这里的遮阴措施用到另一处，可能让在那里等候的人感到更凉快？"
+      }
+    ],
+    [
+      {
+        "en": "Even had the revised map lined up neatly with our expectations, it would have been premature to credit the entire difference to the library's trees.",
+        "zh": "即使修订后的地图完全符合预期，把全部温差归因于图书馆的树木也为时过早。",
+        "grammar": "Even had the revised map lined up … 是省略 if 并将 had 提到主语前的倒装，相当于 Even if the revised map had lined up …。主句 would have been premature to … 表示即使假设成立，作出这样的判断也仍然过早。"
+      },
+      {
+        "en": "The bus station and the library also differed in wind exposure and in the materials that covered the ground.",
+        "zh": "公交站和图书馆还存在其他差别，比如风能否直接吹到，以及地面铺设了什么材料。"
+      },
+      {
+        "en": "We could now make a fairer comparison, while a claim about what any one feature caused would still need a different kind of test.",
+        "zh": "现在我们能做出更公平的比较了，但要判断某个单独的因素造成了什么结果，仍需另一种测试。"
+      }
+    ],
+    [
+      {
+        "en": "The second map was less satisfying to look at: it came with grey patches where we lacked comparable data.",
+        "zh": "第二张图看上去没那么赏心悦目：那些缺少可比数据的地方留着一块块灰色。"
+      },
+      {
+        "en": "At our next meeting, a volunteer pointed to one of those patches, a paved square where people stood in line for a night bus.",
+        "zh": "在下一次碰头会上，一名志愿者指着其中一块灰色，那里是一个铺着硬质路面的广场，人们会在那里排队等夜班公交。"
+      },
+      {
+        "en": "We arranged to return with two thermometers and a timetable.",
+        "zh": "我们约好要带着两支温度计和一张时刻表再去。"
+      }
+    ]
+  ],
+  "glossary": {
+    "grounds": "名词 · （建筑物周围的）院地",
+    "identical": "形容词 · 完全相同的",
+    "accurately": "副词 · 准确地",
+    "precise": "形容词 · 精确的",
+    "swapped": "动词 · 交换了",
+    "overcast": "形容词 · 阴天的",
+    "revised": "形容词 · 修订过的",
+    "premature": "形容词 · 为时过早的",
+    "credit": "动词 · 把……归因于。credit A to B 表示把 A 归因于 B",
+    "exposure": "名词 · 暴露程度。文中指受风程度",
+    "comparable": "形容词 · 可比较的",
+    "paved": "形容词 · 铺有硬质路面的"
+  },
+  "questions": [
+    {
+      "prompt": "Why could the first map give a misleading impression of the two sites?",
+      "options": [
+        "The first map gave both sites the same colour despite recording different temperatures.",
+        "The two sites were generally measured at different times of day.",
+        "The volunteers used sensors that responded differently to the same temperature.",
+        "The measurements were taken in shielded spaces away from both sites."
+      ],
+      "answer": 1,
+      "explanation": "图书馆多在下午测量，公交站大多在清晨测量。把两类数据直接比较，地点的差异就会与时间的差异混在一起。",
+      "evidence": [
+        1,
+        2
+      ]
+    },
+    {
+      "prompt": "What did the second round of measurements do to address the original problem?",
+      "options": [
+        "It controlled when both sites were measured and had volunteers trade locations partway through.",
+        "It moved both thermometers to the library and measured them against each other.",
+        "It limited measurement to sunny afternoons, when the effect of shade was easiest to see.",
+        "It let volunteers choose a different hour for each site on each day to expand the sample."
+      ],
+      "answer": 0,
+      "explanation": "两地同时测量，使每组比较处于同一时点；中途对换地点，也让比较不再始终由同一名志愿者负责同一地点。",
+      "evidence": [
+        3,
+        0
+      ]
+    },
+    {
+      "prompt": "Why does the author hesitate to attribute the entire temperature gap to trees?",
+      "options": [
+        "The map no longer showed any temperature difference on sunny days.",
+        "The volunteers had not confirmed whether the library had any mature trees.",
+        "Other differences between the sites could also have affected the temperatures.",
+        "The pattern failed to match what the group expected on any day."
+      ],
+      "answer": 2,
+      "explanation": "两处的受风情况和地面材料也不同。即使控制测量时间，这些可能影响温度的因素仍未被单独排除。",
+      "evidence": [
+        4,
+        1
+      ]
+    },
+    {
+      "prompt": "What role do the grey patches play on the second map?",
+      "options": [
+        "They indicate that the library and the station had identical temperatures in those areas.",
+        "They distinguish the busiest paved squares from quieter public spaces.",
+        "They identify places already judged suitable for planting without further measurements.",
+        "They show where the evidence is too limited to support a fair comparison."
+      ],
+      "answer": 3,
+      "explanation": "灰色明确标出了缺少可比数据的地点。文章最后，小组也正是从一个灰色区域发现了下一轮调查的目标。",
+      "evidence": [
+        5,
+        0
+      ]
+    },
+    {
+      "prompt": "What would the author call “premature”?",
+      "options": [
+        "Checking whether two instruments agree.",
+        "Repeating readings at different times.",
+        "Leaving a gap where observations are missing.",
+        "Giving trees all the credit before testing other explanations."
+      ],
+      "answer": 3,
+      "explanation": "premature 在这里指依据尚不足就过早作出因果判断。",
+      "evidence": [
+        4,
+        0
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "by itself",
+      "zh": "单凭其本身；指一次读数不足以区分地点和时间的影响。"
+    },
+    {
+      "en": "make a difference",
+      "zh": "产生影响；这里关心树荫在何种条件下能让等车人受益。"
+    }
+  ],
+  "headwords": {
+    "precise": "precise",
+    "revised": "revise",
+    "credit": "credit"
+  }
+}

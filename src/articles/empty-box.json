@@ -1,0 +1,125 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "On my first day at college, I carried two boxes into my room.",
+        "zh": "大学报到第一天，我把两个箱子搬进了房间。"
+      },
+      {
+        "en": "My new roommates had already arrived, but none of us had brought everything we needed.",
+        "zh": "新室友已经到了，但我们谁也没带齐需要的东西。",
+        "grammar": "none of us 意为“我们中没有一个人”；everything 后面的从句说明需要的是什么。"
+      }
+    ],
+    [
+      {
+        "en": "We borrowed a pair of scissors from the girl next door.",
+        "zh": "我们向隔壁女孩借了一把剪刀。"
+      },
+      {
+        "en": "A student downstairs lent us a small lamp until we could buy one.",
+        "zh": "楼下的同学借给我们一盏小灯，让我们先用到买灯为止。"
+      }
+    ],
+    [
+      {
+        "en": "Soon the room was full of things, and I could not remember which lamp was ours.",
+        "zh": "不久房间里堆满东西，我都记不清哪盏灯是我们的了。"
+      },
+      {
+        "en": "I put an empty box by the door and wrote “Return” on it.",
+        "zh": "我在门边放了个空箱子，在上面写了“归还”。"
+      }
+    ],
+    [
+      {
+        "en": "After using something we had borrowed, we put it in the box with its owner's name.",
+        "zh": "借来的东西用完后，我们把它和主人的名字一起放进箱子里。",
+        "grammar": "After using 表示“使用之后”；we had borrowed 修饰 something。"
+      },
+      {
+        "en": "By Friday the box was empty again, and this time that was good news.",
+        "zh": "到星期五，箱子又空了，这次倒是件好事。"
+      }
+    ]
+  ],
+  "glossary": {
+    "college": "名词 · 大学",
+    "carried": "动词 · 搬运",
+    "arrived": "动词 · 到达",
+    "borrowed": "动词 · 借入",
+    "scissors": "名词 · 剪刀",
+    "lent": "动词 · 借出",
+    "until": "连词 · 直到",
+    "remember": "动词 · 记得",
+    "return": "动词 · 归还",
+    "empty": "形容词 · 空的"
+  },
+  "questions": [
+    {
+      "prompt": "Why did the students borrow things?",
+      "options": [
+        "They were moving out.",
+        "They did not have everything they needed.",
+        "Their room was too small.",
+        "The shops had closed."
+      ],
+      "answer": 1,
+      "explanation": "大家都没有带齐用品。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "Who lent the students a lamp?",
+      "options": [
+        "A student downstairs.",
+        "A teacher.",
+        "The girl next door.",
+        "A shop worker."
+      ],
+      "answer": 0,
+      "explanation": "借出灯的是楼下的同学。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "What helped them remember who owned each thing?",
+      "options": [
+        "Its price.",
+        "Its color.",
+        "A name kept with it.",
+        "A photo of the room."
+      ],
+      "answer": 2,
+      "explanation": "物品和主人名字放在一起，可以对应起来。",
+      "evidence": [
+        3,
+        0
+      ]
+    },
+    {
+      "prompt": "Why was the empty box good news at the end?",
+      "options": [
+        "There was room for a bigger lamp.",
+        "Everyone had gone home.",
+        "The box was new.",
+        "The borrowed things had been returned."
+      ],
+      "answer": 3,
+      "explanation": "结合箱子的用途，最后变空表示里面待归还的物品都送回去了。",
+      "evidence": [
+        3,
+        1
+      ]
+    }
+  ],
+  "headwords": {
+    "borrowed": "borrow",
+    "lent": "lend",
+    "return": "return"
+  }
+}

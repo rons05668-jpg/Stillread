@@ -1,0 +1,170 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "On the first Monday of term, the college dining hall sold fewer breakfasts than it had sold on any Monday the previous month.",
+        "zh": "开学后的第一个周一，学校食堂卖出的早餐比上个月任何一个周一都少。"
+      },
+      {
+        "en": "A student reporter took a photograph of the empty seats and began an article about students giving up the first meal of the day.",
+        "zh": "一名学生记者拍下空座位，开始写一篇有关学生不吃早餐的文章。"
+      },
+      {
+        "en": "Before sending it to the editor, she showed it to a cook who had worked there since the hall opened.",
+        "zh": "发给编辑之前，她把文章拿给一位自食堂开业就在这里工作的厨师看。"
+      }
+    ],
+    [
+      {
+        "en": "The cook agreed that fewer students had bought breakfast from him, but he wondered whether fewer students had actually eaten before class.",
+        "zh": "厨师同意在他这里买早餐的学生少了，却想知道课前真正吃过东西的人是否也少了。",
+        "grammar": "wondered whether 引出一个尚无定论的问题。两个 fewer 比较的分别是购买人数和进食人数，不能互换。"
+      },
+      {
+        "en": "A count of meals sold at one counter, he pointed out, could tell her only what happened at that particular counter.",
+        "zh": "他指出，一个窗口的售餐量只能告诉她那个窗口发生了什么。"
+      },
+      {
+        "en": "He suggested that she spend the next morning outside the lecture building, where students from several different parts of the campus would pass her.",
+        "zh": "他建议她第二天早上去教学楼外看看，来自校园不同区域的学生都会经过那里。"
+      }
+    ],
+    [
+      {
+        "en": "The reporter arrived early enough to see a long line form outside a small shop across the road, which now opened half an hour earlier than before.",
+        "zh": "记者到得很早，看到马路对面的小店门外排起长队，这家店如今比以前早半小时开门。"
+      },
+      {
+        "en": "Several students brought food from home, and one showed her a sandwich he had made the night before because his first class started at eight.",
+        "zh": "几个学生从家里带了食物，还有一人给她看了一个前夜做好的三明治，因为他第一节课八点开始。"
+      },
+      {
+        "en": "She also spoke to students who had eaten nothing, including two who said they could no longer afford breakfast at the hall every day.",
+        "zh": "她也和没有吃东西的学生聊了聊，其中两人说自己已经负担不起每天在食堂吃早餐的费用了。"
+      },
+      {
+        "en": "A student who passed with an empty lunch box had already eaten at home, a detail the photograph could never have shown.",
+        "zh": "一个拎着空饭盒经过的学生已经在家吃过了，这个细节是那张照片无法呈现的。"
+      }
+    ],
+    [
+      {
+        "en": "Her final article described the changes in where students got food and quoted the two students who were worried about the price of a meal.",
+        "zh": "她最后的文章写的是学生获得食物的地点如何变化，也引用了那两名担心餐费的学生的话。"
+      },
+      {
+        "en": "Although her conversations helped explain the empty seats, they did not tell her how common it was to go to class hungry across the whole college.",
+        "zh": "尽管这些谈话有助于解释空座位，却不能告诉她全校有多少学生饿着肚子上课。",
+        "grammar": "Although 引出让步，主句中的 they 指这些谈话；how common… 是 tell 的宾语从句，限制了结论的范围。"
+      },
+      {
+        "en": "To answer that question, she would have to reach students who never used either the shop or the dining hall as well as those who did.",
+        "zh": "要回答这个问题，她既要接触在商店或食堂买饭的学生，也要接触这两处都不去的学生。"
+      }
+    ]
+  ],
+  "glossary": {
+    "previous": "形容词 · 先前的",
+    "editor": "名词 · 编辑",
+    "actually": "副词 · 实际上",
+    "count": "名词 · 统计数",
+    "particular": "形容词 · 特定的",
+    "suggested": "动词 · 建议",
+    "campus": "名词 · 校园",
+    "afford": "动词 · 负担得起",
+    "quoted": "动词 · 引用",
+    "common": "形容词 · 常见的"
+  },
+  "questions": [
+    {
+      "prompt": "What led the reporter to start her first article?",
+      "options": [
+        "A rise in lecture attendance.",
+        "A promise from the editor.",
+        "A change in the number of breakfasts sold.",
+        "A complaint about the shop."
+      ],
+      "answer": 2,
+      "explanation": "最初的线索是食堂的销售数字。",
+      "evidence": [
+        0,
+        0
+      ]
+    },
+    {
+      "prompt": "What distinction does the cook make?",
+      "options": [
+        "Buying at one place and eating at all.",
+        "Breakfast and an early lunch.",
+        "Students and college staff.",
+        "Weekdays and weekends."
+      ],
+      "answer": 0,
+      "explanation": "厨师接受销售下降这一事实，质疑的是由此得出的进食人数下降的结论。",
+      "evidence": [
+        1,
+        0
+      ]
+    },
+    {
+      "prompt": "What new explanation does the shop provide?",
+      "options": [
+        "The hall had stopped cooking.",
+        "Students had moved off campus.",
+        "The first lecture was cancelled.",
+        "Another source of breakfast was available earlier."
+      ],
+      "answer": 3,
+      "explanation": "小店提前营业，学生有了新的课前购餐选择。",
+      "evidence": [
+        2,
+        0
+      ]
+    },
+    {
+      "prompt": "Why would the reporter need to speak to another group?",
+      "options": [
+        "To compare two cooks' skills.",
+        "To include students missing from both locations.",
+        "To count the number of empty chairs.",
+        "To decide which shop should close."
+      ],
+      "answer": 1,
+      "explanation": "只在两个购餐点取样，会漏掉两处都不去的人。",
+      "evidence": [
+        3,
+        2
+      ]
+    },
+    {
+      "prompt": "Which headline best fits the reporter’s final article?",
+      "options": [
+        "College Students Give Up Breakfast",
+        "New Café Feeds the Entire College",
+        "Students Find Breakfast in Different Places",
+        "Dining Hall Raises All Its Prices"
+      ],
+      "answer": 2,
+      "explanation": "报道说明买早餐的地点变化，也保留有人没吃的情况，标题要避免把局部观察说成全校趋势。",
+      "evidence": [
+        3,
+        0
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "no longer afford",
+      "zh": "不再负担得起；afford 后可接名词或 to do。"
+    },
+    {
+      "en": "as well as",
+      "zh": "除了前面那一组，还要包括后一组。"
+    }
+  ],
+  "headwords": {
+    "previous": "previous",
+    "afford": "afford",
+    "particular": "particular"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "I told my friend to meet me outside the museum entrance at ten.",
+        "zh": "我让朋友十点在博物馆入口外和我碰面。"
+      },
+      {
+        "en": "I arrived early and stood under the large clock above the doors.",
+        "zh": "我早到了，站在大门上方那座大钟下面。"
+      }
+    ],
+    [
+      {
+        "en": "At ten past ten she called to say that she was already there.",
+        "zh": "十点十分，她打电话说她已经到了。",
+        "grammar": "ten past ten 是十点过十分；that 引出 say 的内容。"
+      },
+      {
+        "en": "I could hear traffic behind her, but the street where I stood was quiet.",
+        "zh": "我听见她那边有车流声，我所在的街道却很安静。"
+      }
+    ],
+    [
+      {
+        "en": "I asked what she could see across the road.",
+        "zh": "我问她能看见马路对面有什么。"
+      },
+      {
+        "en": "She named the station, and I realized she was at the entrance for groups arriving by bus.",
+        "zh": "她说是车站，我这才意识到，她在专供乘大巴来访的团体使用的入口。"
+      }
+    ],
+    [
+      {
+        "en": "I walked round the building and found her reading a map.",
+        "zh": "我绕过大楼，看见她正在看地图。",
+        "grammar": "found her reading 表示“发现她正在读”，reading 说明看到她时她在做什么。"
+      },
+      {
+        "en": "For our next visit we agreed to meet under the clock, a place we could both point to on the map.",
+        "zh": "为下次参观，我们约定在钟下见面，那是我们都能在地图上指出的地点。"
+      }
+    ]
+  ],
+  "glossary": {
+    "entrance": "名词 · 入口",
+    "arrived": "动词 · 到达",
+    "above": "介词 · 在……上方",
+    "already": "副词 · 已经",
+    "traffic": "名词 · 车流",
+    "quiet": "形容词 · 安静的",
+    "across": "介词 · 在……对面",
+    "realized": "动词 · 意识到",
+    "groups": "名词 · 团体",
+    "agreed": "动词 · 约定"
+  },
+  "questions": [
+    {
+      "prompt": "When did the friend call?",
+      "options": [
+        "Before ten.",
+        "At ten past ten.",
+        "At ten to ten.",
+        "At noon."
+      ],
+      "answer": 1,
+      "explanation": "ten past ten 是十点十分。",
+      "evidence": [
+        1,
+        0
+      ]
+    },
+    {
+      "prompt": "What first suggested they were in different places?",
+      "options": [
+        "Different street sounds.",
+        "A broken clock.",
+        "A missing map.",
+        "A late bus."
+      ],
+      "answer": 0,
+      "explanation": "朋友身边车流嘈杂，作者身边却很安静。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "Where was the friend waiting?",
+      "options": [
+        "Under the clock.",
+        "Inside a train.",
+        "At the entrance for bus groups.",
+        "Behind the ticket desk."
+      ],
+      "answer": 2,
+      "explanation": "车站对面是团体入口。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "Why was the clock a better meeting place?",
+      "options": [
+        "Tickets were cheaper there.",
+        "It was indoors.",
+        "It was next to every door.",
+        "Both friends could identify it."
+      ],
+      "answer": 3,
+      "explanation": "双方都能明确指出这个地点。",
+      "evidence": [
+        3,
+        1
+      ]
+    }
+  ],
+  "headwords": {
+    "above": "above",
+    "traffic": "traffic",
+    "agreed": "agree"
+  }
+}

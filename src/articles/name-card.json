@@ -1,0 +1,141 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "On her first day in class, Lin sits next to a girl named Rosa.",
+        "zh": "上课第一天，林坐在一个名叫罗莎的女孩旁边。"
+      },
+      {
+        "en": "Each student gets a card to put on the desk.",
+        "zh": "每个学生都拿到一张放在桌上的卡片。"
+      },
+      {
+        "en": "Lin writes her name in big letters so people can read it from the door.",
+        "zh": "林把名字写得很大，让大家从门口也能看清。",
+        "grammar": "so 在这里引出目的，即她把字写大的原因。"
+      }
+    ],
+    [
+      {
+        "en": "Rosa writes her name too.",
+        "zh": "罗莎也写下自己的名字。"
+      },
+      {
+        "en": "Lin can read the four letters, but she says the name wrong twice.",
+        "zh": "林认得这四个字母，但把名字念错了两次。"
+      },
+      {
+        "en": "She is afraid to try a third time.",
+        "zh": "她不敢再试第三次。"
+      }
+    ],
+    [
+      {
+        "en": "Rosa taps the desk twice as she says her name slowly.",
+        "zh": "罗莎一边慢慢念自己的名字，一边轻敲桌面两下。",
+        "grammar": "as 在这里表示两个动作同时发生，即一边敲桌子一边读名字。"
+      },
+      {
+        "en": "Lin listens and taps with her.",
+        "zh": "林听着，也跟她一起敲。"
+      },
+      {
+        "en": "This time Rosa smiles when Lin says her name.",
+        "zh": "这一次林念出她的名字时，罗莎笑了。"
+      }
+    ],
+    [
+      {
+        "en": "Later Rosa asks how to write Lin's name in Chinese.",
+        "zh": "后来罗莎问，林的名字用中文怎么写。"
+      },
+      {
+        "en": "Lin turns her card over and shows her where to start.",
+        "zh": "林把卡片翻过来，给她看从哪里起笔。"
+      },
+      {
+        "en": "By lunch there is writing on both sides of the card.",
+        "zh": "到午饭时，卡片两面都写上了字。"
+      }
+    ]
+  ],
+  "glossary": {
+    "named": "动词的过去分词 · 名叫……的",
+    "each": "限定词 · 每个",
+    "card": "名词 · 卡片",
+    "letters": "名词 · 字母",
+    "twice": "副词 · 两次",
+    "afraid": "形容词 · 害怕的",
+    "taps": "动词 · 轻敲",
+    "slowly": "副词 · 慢慢地",
+    "smiles": "动词 · 微笑",
+    "both": "限定词 · 两者都"
+  },
+  "questions": [
+    {
+      "prompt": "Why does Lin use big letters?",
+      "options": [
+        "She has two cards.",
+        "She likes drawing.",
+        "Rosa asks her to.",
+        "She wants people to see her name from the door."
+      ],
+      "answer": 3,
+      "explanation": "她写大字的目的是让人在门口也能读到。",
+      "evidence": [
+        0,
+        2
+      ]
+    },
+    {
+      "prompt": "What is hard for Lin?",
+      "options": [
+        "Finding her desk.",
+        "Reading the letters.",
+        "Saying Rosa's name.",
+        "Writing her own name."
+      ],
+      "answer": 2,
+      "explanation": "她认得字母，困难在于发音。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "How does Rosa help?",
+      "options": [
+        "She says her name slowly and taps the desk.",
+        "She gives Lin a new card.",
+        "She changes her name.",
+        "She writes in larger letters."
+      ],
+      "answer": 0,
+      "explanation": "罗莎用慢读和敲击的节奏作示范。",
+      "evidence": [
+        2,
+        0
+      ]
+    },
+    {
+      "prompt": "What does Rosa want to learn later?",
+      "options": [
+        "How to say the word for desk.",
+        "How to write Lin's name in Chinese.",
+        "How to make a card.",
+        "How to read from the door."
+      ],
+      "answer": 1,
+      "explanation": "罗莎后来问的是林的中文名字怎么写。",
+      "evidence": [
+        3,
+        0
+      ]
+    }
+  ],
+  "headwords": {
+    "each": "each",
+    "twice": "twice",
+    "afraid": "afraid"
+  }
+}

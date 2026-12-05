@@ -1,0 +1,197 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "I went to a ceramics museum to see the blue bowl on its guidebook cover.",
+        "zh": "我去陶瓷博物馆看参观手册封面上的蓝碗。"
+      },
+      {
+        "en": "The floor plan grouped galleries by region.",
+        "zh": "平面图按地区划分展厅。"
+      },
+      {
+        "en": "I followed its blue line towards the bowl.",
+        "zh": "我沿着图上的蓝线朝那只碗走去。"
+      },
+      {
+        "en": "When a school group crowded around the case, I stepped into the next room to wait.",
+        "zh": "一个学生团把展柜围住了，我便走进隔壁展厅等候。"
+      }
+    ],
+    [
+      {
+        "en": "The next room belonged to a different region, but a plain brown dish there had a feature I recognized from the photograph of the blue bowl.",
+        "zh": "隔壁展厅介绍的是另一个地区，里面有件朴素的棕色陶盘，上面有个特征，我在蓝碗的照片里见过。"
+      },
+      {
+        "en": "On either side of a crack, someone had drilled tiny holes and used a metal staple to pull the broken edges together.",
+        "zh": "有人在裂缝两侧钻了小孔，用一枚金属钉把裂开的两边拉拢起来。"
+      },
+      {
+        "en": "The two pieces had been made in different places, a century apart.",
+        "zh": "两件器皿的产地不同，制作时间也相差一个世纪。"
+      },
+      {
+        "en": "Placed next to each other, they might have prompted a question about how people repaired things they could have thrown away.",
+        "zh": "如果两件器皿并排摆放，或许会让人想问，人们是怎么修补这些原本可以扔掉的东西的。",
+        "grammar": "Placed next to each other 是过去分词短语，表示假设条件，逻辑主语是 they。might have prompted 表示过去条件未实现时可能产生的结果。they could have thrown away 是省略关系代词的定语从句，修饰 things。"
+      }
+    ],
+    [
+      {
+        "en": "The museum had good reasons to organize its collection by region.",
+        "zh": "博物馆按地区组织藏品，有充分的理由。"
+      },
+      {
+        "en": "That layout made it easy to compare shapes and glazes from nearby workshops, and I could find a particular object without much effort.",
+        "zh": "这样的布局方便比较临近工坊的器皿造型和釉料，也让我不用费什么劲就能找到某件展品。"
+      },
+      {
+        "en": "It also made objects from different regions less likely to end up side by side, even when they could illuminate the same everyday practice.",
+        "zh": "但这样一来，不同地区的器物很少能并排出现，即使它们可以一起说明同一种日常做法。",
+        "grammar": "made 后接宾语 objects from different regions 和宾语补足语 less likely to end up side by side。even when 引出让步含义，指出即便两个展品能说明同一种做法，布局也可能把它们分开。"
+      }
+    ],
+    [
+      {
+        "en": "When the school group left, I went back to the blue bowl and checked the crack at the edge.",
+        "zh": "学生们离开后，我回到蓝碗前，仔细看了碗口的裂缝。"
+      },
+      {
+        "en": "The label described the glaze and the trade route by which the bowl had reached the coast, but it gave no date for the repair.",
+        "zh": "展签介绍了釉料，也说明了碗是沿哪条贸易路线来到海边的，却没标明修补的时间。"
+      },
+      {
+        "en": "I had no way to tell whether the matching staples showed a connection between the two places or merely two answers to a similar problem.",
+        "zh": "我无法判断，相似的金属钉是否说明两地有所联系，还是只意味着人们各自找到了相似问题的解法。"
+      }
+    ],
+    [
+      {
+        "en": "As I walked through the rest of the museum, I kept an eye out for repairs.",
+        "zh": "逛剩下的展厅时，我一直留心有没有修补的痕迹。"
+      },
+      {
+        "en": "After a few rooms I lost track of the numbered route in the guidebook.",
+        "zh": "逛过几个展厅后，我已经记不清指南上那条编号路线走到哪儿了。"
+      },
+      {
+        "en": "In one case I saw a jug with a replacement handle, and in another I found a pot whose rough new rim was a different color from the clay below it.",
+        "zh": "我在一个展柜里看到一把换过把手的壶，又在另一个展柜里看到一只罐子，粗糙的新罐沿和下方陶土的颜色不同。"
+      },
+      {
+        "en": "In the margins, beside the names of four regions, I had made the same small pencil mark.",
+        "zh": "我用铅笔在平面图的空白处画了记号，四个地区的名字旁，各有一个相同的小记号。"
+      }
+    ]
+  ],
+  "glossary": {
+    "ceramics": "名词 · 陶瓷制品，陶瓷器",
+    "galleries": "名词 · 博物馆展厅",
+    "case": "名词 · 展柜",
+    "recognized": "动词 · 认出",
+    "drilled": "动词 · 钻孔",
+    "staple": "名词 · 固定裂口用的 U 形金属钉",
+    "prompted": "动词 · 引出，促使提出",
+    "layout": "名词 · 展厅或藏品的布局",
+    "glazes": "名词 · 陶器表面的釉料",
+    "workshops": "名词 · 制作陶器的工坊",
+    "illuminate": "动词 · 使某种做法更易理解",
+    "merely": "副词 · 仅仅，只不过",
+    "jug": "名词 · 有把手的壶",
+    "rim": "名词 · 容器口部的边沿",
+    "margins": "名词 · 纸页边缘的空白处"
+  },
+  "questions": [
+    {
+      "prompt": "Why did the narrator first leave the gallery with the blue bowl?",
+      "options": [
+        "The bowl had been moved to a different building.",
+        "A school group was standing around its display case.",
+        "The narrator had noticed a label about a repair nearby.",
+        "A guide had recommended starting in a different region."
+      ],
+      "answer": 1,
+      "explanation": "学生团围住了蓝碗的展柜，叙述者便去隔壁展厅等候。",
+      "evidence": [
+        0,
+        3
+      ]
+    },
+    {
+      "prompt": "What limitation of the museum’s regional layout does the narrator identify?",
+      "options": [
+        "It makes it difficult to locate a particular object.",
+        "It puts too many objects with the same glaze on display.",
+        "It gives visitors too little information about nearby workshops.",
+        "It obscures some relationships between objects from different places."
+      ],
+      "answer": 3,
+      "explanation": "按产地分开展示，方便比较邻近工坊的作品，但会减少跨地区对照的机会，例如两种相似的修补做法。",
+      "evidence": [
+        2,
+        2
+      ]
+    },
+    {
+      "prompt": "What can the narrator conclude about the two repairs?",
+      "options": [
+        "The resemblance raises a question that the available information cannot settle.",
+        "The method was carried from one region to the other by trade.",
+        "The repairs were probably carried out in the same century.",
+        "The same owner arranged to have both objects repaired."
+      ],
+      "answer": 0,
+      "explanation": "金属钉相似只能给出研究线索，现有信息无法判断两地有直接联系，还是各自找到了类似的解决办法。",
+      "evidence": [
+        3,
+        2
+      ]
+    },
+    {
+      "prompt": "What do the repeated pencil marks most likely represent?",
+      "options": [
+        "Routes suggested by the school group’s guide.",
+        "Regional workshops known for producing blue glaze.",
+        "Galleries where the narrator noticed evidence of repair.",
+        "Places where the floor plan gave inaccurate directions."
+      ],
+      "answer": 2,
+      "explanation": "叙述者到后面一直在留心修补痕迹。相同的记号出现在四个不同地区旁，呼应了这条贯穿展览的观察线索。",
+      "evidence": [
+        4,
+        0
+      ]
+    },
+    {
+      "prompt": "What does “prompted” mean in the discussion of the two objects?",
+      "options": [
+        "Removed from sight.",
+        "Provided a definite answer to.",
+        "Led someone to ask.",
+        "Been copied from a label."
+      ],
+      "answer": 2,
+      "explanation": "把两件物品放在一起可能引发一个原本不会提出的问题，prompted 在这里表示引发。",
+      "evidence": [
+        1,
+        3
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "end up",
+      "zh": "最终处于某种状态；这里指展品最后被摆到一起。"
+    },
+    {
+      "en": "lost track of",
+      "zh": "跟不上、弄不清；这里是记不清参观路线了。"
+    }
+  ],
+  "headwords": {
+    "case": "case",
+    "layout": "layout",
+    "prompted": "prompt"
+  }
+}

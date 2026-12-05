@@ -1,0 +1,141 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "My grandmother's soup is different each time I visit.",
+        "zh": "每次去看奶奶，她做的汤都不一样。"
+      },
+      {
+        "en": "Last Sunday I asked for the recipe, and she sent me to the market with a short list.",
+        "zh": "上周日我向她要菜谱，她递给我一张简短的购物单，让我去市场。"
+      },
+      {
+        "en": "The last two words on her list were “green vegetables.”",
+        "zh": "清单上最后两个词是“绿色蔬菜”。"
+      }
+    ],
+    [
+      {
+        "en": "At the market I found fresh green beans, but they cost more than the eggs and potatoes together.",
+        "zh": "在市场上，我找到了新鲜的四季豆，可它们比鸡蛋和土豆加在一起还贵。"
+      },
+      {
+        "en": "The recipe on my phone had a picture of beans.",
+        "zh": "我手机上的菜谱配了一张四季豆的图片。"
+      },
+      {
+        "en": "I called my grandmother before spending the money.",
+        "zh": "掏钱之前，我给奶奶打了电话。",
+        "grammar": "before 后接 spending，把“花钱”这个动作当作时间参照，表示打电话发生在付款之前。"
+      }
+    ],
+    [
+      {
+        "en": "She asked what else was green on the table in front of me.",
+        "zh": "她问我面前的摊位上还有什么是绿色的。"
+      },
+      {
+        "en": "There was a large cabbage with dark green leaves.",
+        "zh": "有一棵大卷心菜，叶子是深绿色的。"
+      },
+      {
+        "en": "It was cheap enough to buy with the coins in my pocket, so I took it home.",
+        "zh": "我口袋里那点零钱就够买下它，于是我把它带回家。",
+        "grammar": "cheap enough to buy 表示“便宜到买得起”。修饰形容词时，enough 放在形容词后面。"
+      }
+    ],
+    [
+      {
+        "en": "We cut half the cabbage into thin pieces for the soup.",
+        "zh": "我们把半棵卷心菜切成细条，用来煮汤。"
+      },
+      {
+        "en": "The rest went into a box for the next day.",
+        "zh": "剩下的装进盒子，留到第二天吃。"
+      },
+      {
+        "en": "When I wrote down the recipe, I left those last two words just as they were.",
+        "zh": "我记下菜谱时，原样保留了最后那两个词。"
+      }
+    ]
+  ],
+  "glossary": {
+    "recipe": "名词 · 菜谱",
+    "market": "名词 · 市场",
+    "list": "名词 · 清单",
+    "vegetables": "名词 · 蔬菜",
+    "fresh": "形容词 · 新鲜的",
+    "cost": "动词 · 价钱为",
+    "together": "副词 · 合计",
+    "cabbage": "名词 · 卷心菜",
+    "thin": "形容词 · 薄的；细的",
+    "rest": "名词 · 剩下的部分"
+  },
+  "questions": [
+    {
+      "prompt": "What did the list say at the end?",
+      "options": [
+        "Fresh beans.",
+        "Two potatoes.",
+        "Green vegetables.",
+        "Dark leaves."
+      ],
+      "answer": 2,
+      "explanation": "清单写的是蔬菜的类别，没有指定品种。",
+      "evidence": [
+        0,
+        2
+      ]
+    },
+    {
+      "prompt": "What made the writer think twice about the beans?",
+      "options": [
+        "They were expensive.",
+        "They were too dark.",
+        "They were old.",
+        "There were only two left."
+      ],
+      "answer": 0,
+      "explanation": "四季豆比鸡蛋和土豆加起来还贵。",
+      "evidence": [
+        1,
+        0
+      ]
+    },
+    {
+      "prompt": "What happened to the cabbage that was left?",
+      "options": [
+        "It went back to the market.",
+        "It was put in the soup at once.",
+        "It was given away.",
+        "It was saved for the next day."
+      ],
+      "answer": 3,
+      "explanation": "剩余部分被装进盒子，第二天再吃。",
+      "evidence": [
+        3,
+        1
+      ]
+    },
+    {
+      "prompt": "Why keep the words “green vegetables” in the recipe?",
+      "options": [
+        "To use the same beans every week.",
+        "To leave a choice of vegetables.",
+        "To make the soup look darker.",
+        "To remind people to buy eggs."
+      ],
+      "answer": 1,
+      "explanation": "奶奶问摊位上还有什么绿色蔬菜，说明食材可以随情况选择。",
+      "evidence": [
+        2,
+        0
+      ]
+    }
+  ],
+  "headwords": {
+    "market": "market",
+    "cost": "cost",
+    "fresh": "fresh"
+  }
+}

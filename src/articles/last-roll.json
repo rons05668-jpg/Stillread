@@ -1,0 +1,141 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "On Monday I stop at a small bread shop before work.",
+        "zh": "周一上班前，我在一家小面包店停下。"
+      },
+      {
+        "en": "There is one warm bread roll on the shelf.",
+        "zh": "架子上有一个热乎的小圆面包。",
+        "grammar": "There is 表示“有”，后面的 one warm bread roll 是单数，所以用 is。"
+      },
+      {
+        "en": "I point to it just as a woman beside me does the same.",
+        "zh": "我指向它，恰好身旁的一位女士也指向它。"
+      }
+    ],
+    [
+      {
+        "en": "She looks at the roll and then at her watch.",
+        "zh": "她看看面包，又看看手表。"
+      },
+      {
+        "en": "My bus leaves in five minutes.",
+        "zh": "我的公交车五分钟后就开了。"
+      },
+      {
+        "en": "I think she is in a hurry too.",
+        "zh": "我想她也赶时间。"
+      }
+    ],
+    [
+      {
+        "en": "The woman asks the man behind the shelf to cut the roll in half.",
+        "zh": "女士请架子后面的店员把面包切成两半。",
+        "grammar": "ask someone to do something 是“请某人做某事”。这里要做的事是 cut the roll in half。"
+      },
+      {
+        "en": "She buys one half and I buy the other.",
+        "zh": "她买一半，我买另一半。"
+      },
+      {
+        "en": "We eat our warm bread outside the shop.",
+        "zh": "我们在店外吃着热面包。"
+      }
+    ],
+    [
+      {
+        "en": "When my bus comes, she stays on the step.",
+        "zh": "我的公交车来了，她还站在台阶上。"
+      },
+      {
+        "en": "She has plenty of time, she tells me.",
+        "zh": "她告诉我，她时间很充裕。"
+      },
+      {
+        "en": "She looked at her watch because she saw me looking down the road.",
+        "zh": "她看表，是因为她看到我一直朝路那头张望。"
+      }
+    ]
+  ],
+  "glossary": {
+    "roll": "名词 · 小圆面包",
+    "shelf": "名词 · 架子",
+    "point": "动词 · 用手指",
+    "beside": "介词 · 在……旁边",
+    "watch": "名词 · 手表",
+    "leaves": "动词 · 发车；离开",
+    "hurry": "名词 · 匆忙",
+    "half": "名词 · 一半",
+    "step": "名词 · 台阶",
+    "plenty": "名词 · 充裕的量（plenty of time 表示时间充裕）"
+  },
+  "questions": [
+    {
+      "prompt": "What problem do the two customers face?",
+      "options": [
+        "Their bus is early.",
+        "They both want the only roll left.",
+        "Neither can pay for a roll.",
+        "The shop is still closed."
+      ],
+      "answer": 1,
+      "explanation": "结合前一句“架上只剩一个面包”，两个人同时指向它，点出了矛盾。",
+      "evidence": [
+        0,
+        2
+      ]
+    },
+    {
+      "prompt": "Why is the writer in a hurry?",
+      "options": [
+        "The shop is closing.",
+        "The bread is cold.",
+        "The bus leaves soon.",
+        "Work has finished."
+      ],
+      "answer": 2,
+      "explanation": "车五分钟后开，所以作者急着走。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "What does the woman ask the man to do?",
+      "options": [
+        "Cut the roll in half.",
+        "Find another shop.",
+        "Make more tea.",
+        "Call a bus."
+      ],
+      "answer": 0,
+      "explanation": "她请店员切开面包，让两个人都能买到。",
+      "evidence": [
+        2,
+        0
+      ]
+    },
+    {
+      "prompt": "Why does the woman look at her watch?",
+      "options": [
+        "She must catch the same bus.",
+        "Her watch has stopped.",
+        "She wants to open the shop.",
+        "She notices the writer looking for the bus."
+      ],
+      "answer": 3,
+      "explanation": "最后一句说明她注意到了作者朝路上张望。",
+      "evidence": [
+        3,
+        2
+      ]
+    }
+  ],
+  "headwords": {
+    "shelf": "shelf",
+    "beside": "beside",
+    "hurry": "hurry"
+  }
+}

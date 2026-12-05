@@ -1,0 +1,78 @@
+{
+  "exam": {
+    "paper": "2017 年 12 月第 3 套",
+    "part": "Passage One",
+    "pdf": "https://www.gwng.edu.cn/_upload/article/files/67/aa/f51a0dd1431eadc255d5fe3d531c/860dfeaa-e093-4ad4-a9a0-947e2a835010.pdf",
+    "page": 4,
+    "first": 46,
+    "notes": {
+      "terms": "treatable · 可治疗的；funding · 资金支持",
+      "phrase": "risk factor · 危险因素。",
+      "example": "If more funding were available, the team could test a different idea.",
+      "translation": "如果能获得更多资金，这个团队就可以检验另一种想法。",
+      "grammar": "if 从句用 were，主句用 could，讨论与当前情况有距离的假设。判断立场时还要留意是谁提出这种可能。"
+    }
+  },
+  "questions": [
+    {
+      "prompt": "Which assumption about growing old does the writer introduce first?",
+      "options": [
+        "There is no reason for anyone to worry about it.",
+        "People have little power to alter the process.",
+        "It ought to be classified as an illness.",
+        "Modern science already lets people postpone it."
+      ],
+      "answer": 1,
+      "explanation": "普遍观念是衰老属于自然过程，个人难以控制。",
+      "evidenceNote": "开头先陈述公众的一般看法，随后才转向科学家的观点。"
+    },
+    {
+      "prompt": "Which possibility are many scientists willing to consider?",
+      "options": [
+        "Intervention might prevent or treat aging.",
+        "Aging may be just as dangerous as heart disease.",
+        "A shortage of vitamins produces aging.",
+        "No biological intervention could reverse it."
+      ],
+      "answer": 0,
+      "explanation": "许多科学家认为干预衰老或许有可能，答案要保留这种可能性。",
+      "evidenceNote": "第二段将衰老与以往可以干预的状况作类比。"
+    },
+    {
+      "prompt": "Why does Zhavoronkov favour calling aging a disease?",
+      "options": [
+        "People would take the subject more seriously.",
+        "The new name would directly reduce its harmful effects.",
+        "Pharmacists would abandon their traditional views.",
+        "It could encourage medical professionals to develop treatments."
+      ],
+      "answer": 3,
+      "explanation": "日沃龙科夫认为这种命名可以推动医生和药学界寻找干预办法。",
+      "evidenceNote": "他先谈制药行业，再讨论命名对资金和研究行动的影响。"
+    },
+    {
+      "prompt": "What does the discussion suggest about doctors and aging?",
+      "options": [
+        "Research into aging is already their main interest.",
+        "Their view of aging sets them apart from academic researchers.",
+        "They can help people stay healthy only up to a point.",
+        "They already know how to act on the aging process itself."
+      ],
+      "answer": 2,
+      "explanation": "医学能够帮助人维持健康，但这种帮助有其范围。",
+      "evidenceNote": "定位谈到医学界能做到什么、怎样把人维持在衰老曲线有利位置的引语。"
+    },
+    {
+      "prompt": "Which claim best represents Hayflick’s position?",
+      "options": [
+        "Curing particular diseases will not raise the maximum human lifespan.",
+        "It is almost impossible to distinguish aging from disease.",
+        "Only a small number of people can reach their ninety-second birthday.",
+        "Heart disease is the principal reason people grow old."
+      ],
+      "answer": 0,
+      "explanation": "海弗利克认为治愈特定疾病并不能延长人类寿命的上限。",
+      "evidenceNote": "末尾是海弗利克的观点，先谈传统主要死因，再举患病后康复者的例子。"
+    }
+  ]
+}

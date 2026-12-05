@@ -1,0 +1,143 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "Most mornings, Tom drove a van full of bread to the café opposite Rose Street School.",
+        "zh": "大多数早晨，汤姆都开着装满面包的小货车，去玫瑰街学校对面的咖啡馆送货。"
+      },
+      {
+        "en": "One Monday, he found a new sign at the corner where he usually turned in.",
+        "zh": "一个星期一，他在平时拐进去的街角看到了一块新牌子。"
+      },
+      {
+        "en": "On school days, drivers had to stay off Rose Street from eight until nine.",
+        "zh": "上学日的早上八点到九点，司机不能开车进入玫瑰街。"
+      }
+    ],
+    [
+      {
+        "en": "Tom looked at the clock in his van.",
+        "zh": "汤姆看了看车里的钟。"
+      },
+      {
+        "en": "It was ten past eight, and the café needed the bread before its first customers arrived at half past eight.",
+        "zh": "当时是八点十分，咖啡馆得在八点半第一批顾客到来前拿到面包。",
+        "grammar": "ten past eight 是八点过十分。before 引导时间状语从句，说明咖啡馆最迟什么时候要拿到面包。"
+      },
+      {
+        "en": "A woman in a yellow coat pointed to a small cart beside the school gate.",
+        "zh": "一位穿黄外套的女士指了指校门边的一辆小推车。"
+      }
+    ],
+    [
+      {
+        "en": "Tom left his van outside Rose Street and moved the bread onto the cart.",
+        "zh": "汤姆把货车停在玫瑰街外，把面包搬上了小推车。"
+      },
+      {
+        "en": "He pushed it past children who were walking to school in pairs.",
+        "zh": "他推着车，从两两结伴上学的孩子们身旁走过。",
+        "grammar": "who 引导定语从句，修饰 children。这里 past 是介词，表示从孩子们身旁经过。"
+      },
+      {
+        "en": "At the café door, the owner took the boxes from him.",
+        "zh": "到了咖啡馆门口，店主从他手里接过了箱子。"
+      }
+    ],
+    [
+      {
+        "en": "On Saturday, Tom arrived at exactly the same time.",
+        "zh": "星期六，汤姆在完全相同的时间到达。"
+      },
+      {
+        "en": "He drove down Rose Street because the rule only applied on school days.",
+        "zh": "这次他开车进了玫瑰街，因为那条规定只在上学日适用。"
+      },
+      {
+        "en": "The cart stood by the gate, ready for Monday.",
+        "zh": "小推车停在门边，等着星期一再用。"
+      }
+    ]
+  ],
+  "glossary": {
+    "van": "名词 · 小型货车",
+    "opposite": "介词 · 在……的对面",
+    "sign": "名词 · 告示牌，标志",
+    "corner": "名词 · 街角",
+    "until": "介词 · 直到……时",
+    "customers": "名词 · 顾客（复数）",
+    "cart": "名词 · 小推车",
+    "gate": "名词 · 大门",
+    "pairs": "名词 · 一对对（in pairs 表示两人一组）",
+    "owner": "名词 · 店主",
+    "exactly": "副词 · 恰好，正好",
+    "applied": "动词 · 适用，有效"
+  },
+  "questions": [
+    {
+      "prompt": "When did Tom reach the corner on Monday?",
+      "options": [
+        "At ten past eight.",
+        "At ten to eight.",
+        "At nine o’clock.",
+        "At ten past nine."
+      ],
+      "answer": 0,
+      "explanation": "ten past eight 表示八点十分。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "Why couldn’t Tom simply wait until nine to make his delivery?",
+      "options": [
+        "The school gate would close.",
+        "The van had to go to another town.",
+        "The café needed the bread for its first customers.",
+        "The woman wanted her cart back immediately."
+      ],
+      "answer": 2,
+      "explanation": "面包要赶在第一批客人到来之前送到，等到九点再进街会耽误咖啡馆用面包。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "How did Tom finish the last part of Monday’s delivery?",
+      "options": [
+        "He drove through the school gate.",
+        "He pushed the bread along the street on a cart.",
+        "He asked the children to carry the boxes.",
+        "He parked the van at the café door."
+      ],
+      "answer": 1,
+      "explanation": "汤姆把货车留在街外，把面包转到小推车上，再推车经过孩子们身旁。",
+      "evidence": [
+        2,
+        0
+      ]
+    },
+    {
+      "prompt": "Why could Tom drive down Rose Street on Saturday?",
+      "options": [
+        "The sign had been moved.",
+        "He had arrived before eight.",
+        "The owner had given him special permission.",
+        "Saturday was outside the days covered by the rule."
+      ],
+      "answer": 3,
+      "explanation": "规定只适用于上学日。汤姆星期六到达的钟点虽然一样，但当天不受这条规定限制。",
+      "evidence": [
+        3,
+        1
+      ]
+    }
+  ],
+  "headwords": {
+    "opposite": "opposite",
+    "customers": "customer",
+    "applied": "apply"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "When I started teaching an evening class, I used to bring twice as many questions as I needed.",
+        "zh": "刚开始教夜校时，我习惯准备两倍于实际需要的问题。"
+      },
+      {
+        "en": "If nobody answered the first one, I immediately offered a simpler version, then a hint, then my own answer.",
+        "zh": "如果第一个问题没人回答，我就立刻把问题说得简单一点，再给个提示，最后自己把答案讲出来。"
+      },
+      {
+        "en": "After an hour the class had heard mostly my ideas.",
+        "zh": "一小时下来，全班听到的大多是我的想法。"
+      },
+      {
+        "en": "I took their silence to mean that my questions were too difficult.",
+        "zh": "我以为他们沉默，是因为我问得太难了。"
+      }
+    ],
+    [
+      {
+        "en": "One evening I asked why a character had left a familiar town for a place where she knew nobody.",
+        "zh": "一天晚上，我问大家，书中的人物为什么离开熟悉的小镇，去了一个谁也不认识的地方。"
+      },
+      {
+        "en": "My throat was dry, so I turned away to pour myself some water.",
+        "zh": "我嗓子发干，就转身给自己倒了杯水。"
+      },
+      {
+        "en": "Before I had put the glass down, Mei offered an explanation that had never occurred to me.",
+        "zh": "我还没放下杯子，梅就提出了一个我从未想到的解释。",
+        "grammar": "Before I had put the glass down 把杯子放稳的那一刻作为参照。梅开口在此之前，所以可以译为“我还没放下杯子，梅就……”。that had never occurred to me 修饰 explanation，其中 occur to someone 表示“某个想法浮现在某人脑中”。"
+      },
+      {
+        "en": "The move, she said, might have been a way for the character to find out who she was when nobody knew her history.",
+        "zh": "她说，搬家也许是为了弄明白：在谁都不知道她过去的地方，她会是怎样的一个人。"
+      }
+    ],
+    [
+      {
+        "en": "The following week, I tried waiting on purpose, and the room felt unusually still.",
+        "zh": "接下来的一周，我有意多等了一会儿，教室里显得格外安静。"
+      },
+      {
+        "en": "It took a moment to notice what the students were doing: looking back at the text, putting a sentence together, or deciding whether they agreed with the person who had just spoken.",
+        "zh": "过了一会儿，我才看出学生们在做什么：有人回看原文，有人在组织句子，也有人在考虑自己是否同意上一位同学的看法。"
+      },
+      {
+        "en": "I had been treating that stretch of time as empty, even though it was full of work I could not see.",
+        "zh": "我一直把那段时间当成空白，其实大家正在做许多我看不见的思考。",
+        "grammar": "had been treating 是过去完成进行时，强调在过去意识到问题之前持续存在的做法。treat A as B 意为“把 A 当作 B”。even though 引导让步从句，work 后的 I could not see 是省略关系代词的定语从句。"
+      },
+      {
+        "en": "Once I started to wait, students who rarely spoke began to enter the conversation.",
+        "zh": "我开始留出等待时间后，原本很少发言的同学也参与进来了。"
+      }
+    ],
+    [
+      {
+        "en": "A pause can also feel like pressure, especially when one person has been asked to speak in front of the whole room.",
+        "zh": "停顿也可能让人有压力，尤其是某个人被点名、要当着全班发言的时候。"
+      },
+      {
+        "en": "I now tell students when I am giving them time to think, and sometimes I ask them to write a few words before anyone answers.",
+        "zh": "现在，我会告诉学生我在留时间让他们思考，有时也会请大家先写下几个词，再开始回答。"
+      },
+      {
+        "en": "When the room stays quiet, I check whether an unfamiliar word or a vague instruction is holding people back.",
+        "zh": "如果教室里还是安静，我会看看，是不是有生词，或者指令说得不清楚，让大家不知道怎么答。"
+      },
+      {
+        "en": "The right next step depends on what the silence is doing.",
+        "zh": "接下来该怎么做，取决于大家安静下来的原因。"
+      }
+    ],
+    [
+      {
+        "en": "I still lift my glass when I am about to answer my own question.",
+        "zh": "如今我每当快要自问自答时，还是会端起水杯。"
+      },
+      {
+        "en": "Recently, a student answered a question by changing it, pointing out that we had been discussing what a character wanted before asking what choices she actually had.",
+        "zh": "最近有位学生换了个问法来回答：他指出，我们一直在讨论一个人物想要什么，却还没问她实际上有哪些选择。"
+      }
+    ]
+  ],
+  "glossary": {
+    "hint": "名词 · 提示",
+    "silence": "名词 · 沉默、安静",
+    "familiar": "形容词 · 熟悉的",
+    "throat": "名词 · 喉咙",
+    "occurred": "动词 · occur to someone 指某个想法浮现在某人脑中",
+    "purpose": "名词 · on purpose 指有意地",
+    "still": "形容词或副词 · felt unusually still 指异常安静，I still take 指我仍然会带",
+    "stretch": "名词 · 一段连续的时间",
+    "rarely": "副词 · 很少",
+    "pressure": "名词 · 压力",
+    "vague": "形容词 · 模糊的、不明确的",
+    "instruction": "名词 · 指令、说明",
+    "holding": "动词 · holding people back 指妨碍人们参与或开口",
+    "choices": "名词 · 可供选择的选项"
+  },
+  "questions": [
+    {
+      "prompt": "How did the teacher first interpret the quiet in class?",
+      "options": [
+        "The students needed a longer break.",
+        "The students were busy looking for the right words.",
+        "The questions were too hard for the students.",
+        "The students wanted to choose their own text."
+      ],
+      "answer": 2,
+      "explanation": "作者起初直接把沉默理解为问题太难。这一判断随后被梅的回答和观察到的思考过程改变。",
+      "evidence": [
+        0,
+        3
+      ]
+    },
+    {
+      "prompt": "What did Mei's explanation demonstrate to the teacher?",
+      "options": [
+        "A student could develop an insight the teacher had missed.",
+        "A question could be answered only after a hint.",
+        "Mei had lived in the same town as the character.",
+        "Students preferred questions with just one possible answer."
+      ],
+      "answer": 0,
+      "explanation": "作者倒水时，梅给出了作者从未想到的解释。这说明学生有可能形成独到的解读。",
+      "evidence": [
+        1,
+        2
+      ]
+    },
+    {
+      "prompt": "Which example does the teacher give of thinking during a pause?",
+      "options": [
+        "The students ask to leave early.",
+        "A student tries to recall the teacher's answer from last week.",
+        "The students look for words in a dictionary.",
+        "A student decides whether to agree with a classmate."
+      ],
+      "answer": 3,
+      "explanation": "作者观察到，停顿时有些学生正在衡量自己是否同意刚才发言的同学。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "Why does the teacher sometimes look for an unfamiliar word or an unclear instruction?",
+      "options": [
+        "To find a reason to end the discussion early.",
+        "To see whether the silence has a cause that waiting alone will not resolve.",
+        "To prepare an easier text for the next term.",
+        "To make students wait longer before they can speak."
+      ],
+      "answer": 1,
+      "explanation": "如果学生因生词或指令不清而无法继续思考，只延长等待时间也解决不了问题，教师需要先弄清障碍在哪里。",
+      "evidence": [
+        3,
+        2
+      ]
+    },
+    {
+      "prompt": "Why does the author still keep a glass close at hand?",
+      "options": [
+        "To signal the end of a lesson.",
+        "To serve as a reminder to leave time for others to think.",
+        "To invite a particular student to speak.",
+        "To avoid questions about a difficult text."
+      ],
+      "answer": 1,
+      "explanation": "一想替学生作答就端起水杯，这个动作提醒老师留出等待时间。",
+      "evidence": [
+        4,
+        0
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "on purpose",
+      "zh": "有意地；作者第二次等待是刻意安排的。"
+    },
+    {
+      "en": "depends on",
+      "zh": "取决于；此处后接 what 引导的从句。"
+    }
+  ],
+  "headwords": {
+    "familiar": "familiar",
+    "purpose": "purpose",
+    "vague": "vague"
+  }
+}

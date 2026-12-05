@@ -1,0 +1,208 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "On a Monday in October, the sign outside a school kitchen promised carrot soup.",
+        "zh": "十月的一个周一，学校食堂外的菜单牌上写着供应胡萝卜汤。"
+      },
+      {
+        "en": "By lunchtime, the kitchen had crossed out the word carrot and written potato in its place.",
+        "zh": "到了午饭时，食堂已经划掉「胡萝卜」，改写成了「土豆」。"
+      },
+      {
+        "en": "The change began two days earlier, when rain soaked the fields of the farm that supplied the school.",
+        "zh": "这个变化始于两天前。当时一场雨把给学校供货的那家农场的田地浇透了。"
+      },
+      {
+        "en": "The carrots were ready, but the ground was too soft for the farmer to bring in heavy equipment without leaving deep tracks.",
+        "zh": "胡萝卜已经可以收获，但泥地太软，农场主如果把重型设备开进田里，就会留下深深的车辙。",
+        "grammar": "too soft for the farmer to bring in … 表示地面太软，导致农场主无法在不留下车辙的情况下把设备开进去。without leaving deep tracks 限定动作的条件，译成「不留下深深的车辙」。"
+      }
+    ],
+    [
+      {
+        "en": "The school still had potatoes from the same farm.",
+        "zh": "学校还存着同一家农场供应的土豆。"
+      },
+      {
+        "en": "They had been dug up before the rain and could be kept for weeks in a cool, dark room.",
+        "zh": "那些土豆在下雨前就挖出来了，放在阴凉避光的房间里可以存上几个星期。"
+      },
+      {
+        "en": "The cook changed the recipe, but the potatoes did more than save lunch that day.",
+        "zh": "厨师改了配方，而土豆的作用还不止于救急。"
+      },
+      {
+        "en": "They showed her that the menu could depend less on a particular crop arriving on a particular morning.",
+        "zh": "这件事让她看到，菜单可以少依赖某一种作物在某个早晨准时送到。"
+      }
+    ],
+    [
+      {
+        "en": "The following term, she put dishes such as vegetable soup and mixed salads on the menu, with room to choose the vegetables closer to the day.",
+        "zh": "下一学期，她把蔬菜汤和什锦沙拉这类菜写进菜单，临近供餐日再决定具体用什么菜。"
+      },
+      {
+        "en": "She and the farmer also agreed to talk every Thursday about what was likely to be ready the following week.",
+        "zh": "她和农场主还约好，每周四通个话，聊聊下周大概有什么能采收。"
+      },
+      {
+        "en": "It was a short conversation, but it changed when decisions were made.",
+        "zh": "通话时间很短，却改变了决定菜单的时间。"
+      },
+      {
+        "en": "The cook could now plan around a likely supply instead of trying to find a replacement on the morning a delivery failed to come.",
+        "zh": "现在厨师可以根据预计能到手的食材做安排，碰到货没送来，也不用当天早上才慌忙找替代品。"
+      }
+    ],
+    [
+      {
+        "en": "Flexibility did not solve every problem.",
+        "zh": "灵活安排也解决不了所有问题。"
+      },
+      {
+        "en": "Dishes had to cost about the same, and staff needed time to learn which changes worked.",
+        "zh": "饭菜的成本得大致相当，食堂员工也需要时间摸清哪些替换做得来。"
+      },
+      {
+        "en": "The kitchen chose to keep a few low-cost ingredients in storage as a backup for weeks when several crops were unavailable at once.",
+        "zh": "食堂决定常备几种价格低的食材，以防哪一周有好几种农作物同时断供。"
+      },
+      {
+        "en": "A large supplier could offer more choices, especially if it bought from farms in different regions, but price and delivery arrangements would still matter.",
+        "zh": "大型供应商或许能提供更多选择，尤其是在它向不同地区的农场采购时，不过价格和配送安排依然要考虑。",
+        "grammar": "主句用 could offer 表示一种可能。especially if … 补充说明在哪种条件下这种可能更明显。but 连接两个分句，后半句指出即使选择更多，价格与配送仍然重要。"
+      }
+    ],
+    [
+      {
+        "en": "One wet weekend tells us little about how rainfall behaves over decades.",
+        "zh": "一个多雨的周末几乎无法说明几十年里降雨有怎样的变化。"
+      },
+      {
+        "en": "The kitchen still had to make decisions with the information it had that week.",
+        "zh": "食堂却仍得凭当周掌握的信息做决定。"
+      },
+      {
+        "en": "Its response was practical and modest.",
+        "zh": "它采取的办法务实而简单。"
+      },
+      {
+        "en": "Some ingredients could wait on a shelf, some recipes could change at short notice, and the cook could count on one phone call before she wrote the week's menu.",
+        "zh": "有些食材可以放在储物架上备用，有些菜可以临时换配方，而厨师在写下每周菜单前，能按约定先打个电话。"
+      }
+    ]
+  ],
+  "glossary": {
+    "promised": "动词 · 许诺，告知将供应（主语为菜单牌）",
+    "soaked": "动词 · 浸透，浇透",
+    "supplied": "动词 · 向……供货",
+    "tracks": "名词 · 车辙",
+    "recipe": "名词 · 食谱，菜品的配方",
+    "crop": "名词 · 作物，收获的农产品",
+    "term": "名词 · 学期",
+    "mixed": "形容词 · 混合的，多种菜拌在一起的",
+    "likely": "形容词 · 可能的，预计会有的",
+    "supply": "名词 · 供应，预计可用的货源",
+    "replacement": "名词 · 替代品",
+    "flexibility": "名词 · 灵活性",
+    "ingredients": "名词 · 食材",
+    "storage": "名词 · 储存，存放",
+    "backup": "名词 · 备用方案",
+    "supplier": "名词 · 供应商",
+    "decades": "名词 · 数十年（每个 decade 为十年）",
+    "modest": "形容词 · 适度的，规模不大的"
+  },
+  "questions": [
+    {
+      "prompt": "Why could the farmer not provide the carrots as planned?",
+      "options": [
+        "The crop was still too small to harvest.",
+        "The farm had promised the carrots to another school.",
+        "The potatoes took longer to dig up than expected.",
+        "The wet soil made it difficult to use heavy equipment."
+      ],
+      "answer": 3,
+      "explanation": "胡萝卜已经成熟，但雨后地面太软，重型设备进去会留下深车辙，因此无法按计划采收。",
+      "evidence": [
+        0,
+        3
+      ]
+    },
+    {
+      "prompt": "What is the main benefit of the Thursday phone call?",
+      "options": [
+        "It gives the cook time to plan around ingredients the farm expects to have.",
+        "It lets the farmer change the price before making a delivery.",
+        "It gives students time to vote for the following week's dishes.",
+        "It allows the kitchen to receive all vegetables one week earlier."
+      ],
+      "answer": 0,
+      "explanation": "厨师可以提前知道下周可能有哪些食材，据此安排菜品，减少当天才找替代品的情况。",
+      "evidence": [
+        2,
+        3
+      ]
+    },
+    {
+      "prompt": "Why does the kitchen keep extra ingredients in storage?",
+      "options": [
+        "To compare prices between farms in different regions.",
+        "To use staff time for learning more complex recipes.",
+        "To have something to use if several crops are unavailable at once.",
+        "To save enough potatoes to make the same soup every week."
+      ],
+      "answer": 2,
+      "explanation": "原文明确说，便宜的常备食材是为多种作物同时无法供应的情况准备的。",
+      "evidence": [
+        3,
+        2
+      ]
+    },
+    {
+      "prompt": "What point does the author make by mentioning decades of rainfall?",
+      "options": [
+        "The school should use long-range forecasts to choose each week's dishes.",
+        "The effects of one rainy weekend on lunch tell us little about long-term rainfall patterns.",
+        "Local farms can rely on rainfall to stay stable over several decades.",
+        "Kitchens need many years of weather data before making menu adjustments."
+      ],
+      "answer": 1,
+      "explanation": "一场雨能影响本周午餐，但无法说明几十年的降雨规律。食堂仍然可以根据当周掌握的信息安排食材。",
+      "evidence": [
+        4,
+        0
+      ]
+    },
+    {
+      "prompt": "What does “a backup” mean in the kitchen’s plan?",
+      "options": [
+        "An extra cook for busy days.",
+        "Food to use if a delivery fails.",
+        "A place to keep the menu.",
+        "A second farm under contract."
+      ],
+      "answer": 1,
+      "explanation": "后半句限定了使用情境：多种作物同时无法供应时，可以动用这些食材。",
+      "evidence": [
+        3,
+        2
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "at short notice",
+      "zh": "在接到通知后很短时间内，此处指临时调整食谱。"
+    },
+    {
+      "en": "count on",
+      "zh": "依靠、指望；文中指能指望事先接到电话。"
+    }
+  ],
+  "headwords": {
+    "crop": "crop",
+    "supply": "supply",
+    "modest": "modest"
+  }
+}

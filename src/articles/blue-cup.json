@@ -1,0 +1,141 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "Mei has two cups on her kitchen table.",
+        "zh": "梅的厨房桌上放着两只杯子。"
+      },
+      {
+        "en": "One is white and new.",
+        "zh": "一只是白色的，是新的。"
+      },
+      {
+        "en": "The other is blue, with a small fish on its side.",
+        "zh": "另一只是蓝色的，杯身上有一条小鱼。",
+        "grammar": "one 指两个中的一个，the other 指剩下的那一个。这里省去了重复的名词 cup。"
+      }
+    ],
+    [
+      {
+        "en": "The blue cup comes from her old home.",
+        "zh": "蓝杯子是从她以前的家带来的。"
+      },
+      {
+        "en": "Back home, her father drank tea from it every morning at breakfast.",
+        "zh": "以前在家里，爸爸每天早饭时都用它喝茶。"
+      },
+      {
+        "en": "Today Mei is in her own flat for the first time.",
+        "zh": "今天梅第一次住进自己的公寓。"
+      }
+    ],
+    [
+      {
+        "en": "She makes tea and puts the blue cup across the table.",
+        "zh": "她泡好茶，把蓝杯子放在桌子对面。"
+      },
+      {
+        "en": "For a moment she sits and looks at the empty chair.",
+        "zh": "她坐了一会儿，看着那把空椅子。"
+      },
+      {
+        "en": "Then her phone rings.",
+        "zh": "这时她的电话响了。"
+      }
+    ],
+    [
+      {
+        "en": "Her father wants to know about the new flat.",
+        "zh": "爸爸想知道新公寓怎么样。",
+        "grammar": "want to know 表示“想知道”，about the new flat 说明他想了解的事情。"
+      },
+      {
+        "en": "Mei tells him about the window, the table and the little fish.",
+        "zh": "梅跟他讲起窗户、桌子，还有那条小鱼。"
+      },
+      {
+        "en": "She takes a drink from the blue cup while he talks.",
+        "zh": "爸爸说话时，她端起蓝杯子喝了一口。"
+      }
+    ]
+  ],
+  "glossary": {
+    "kitchen": "名词 · 厨房",
+    "side": "名词 · 侧面",
+    "breakfast": "名词 · 早餐",
+    "own": "形容词 · 自己的",
+    "flat": "名词 · 公寓",
+    "across": "介词 · 在……的另一边",
+    "moment": "名词 · 片刻",
+    "empty": "形容词 · 空的",
+    "rings": "动词 · 响起来",
+    "while": "连词 · 在……期间"
+  },
+  "questions": [
+    {
+      "prompt": "How are the two cups different for Mei?",
+      "options": [
+        "Both are gifts from her father.",
+        "Only the white one is for tea.",
+        "The blue one reminds her of home.",
+        "The white one belonged to her father."
+      ],
+      "answer": 2,
+      "explanation": "蓝杯来自老家，爸爸以前每天早饭用它喝茶。这解释了它对梅的意义。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "Who drank tea from the blue cup in the old home?",
+      "options": [
+        "Mei's father.",
+        "Mei's friend.",
+        "Mei's aunt.",
+        "Mei's brother."
+      ],
+      "answer": 0,
+      "explanation": "以前在家里，爸爸每天早饭时都用这只杯子喝茶。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "Who does Mei seem to be thinking of as she looks at the empty chair?",
+      "options": [
+        "Her father.",
+        "A visitor from work.",
+        "A friend next door.",
+        "The owner of the flat."
+      ],
+      "answer": 0,
+      "explanation": "梅把爸爸过去用的杯子放到桌对面，停下来望着空椅子。联系前段的早餐习惯，可以推断她想起了爸爸。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "What does Mei do during the call?",
+      "options": [
+        "She buys a new cup.",
+        "She opens a box.",
+        "She drinks from the blue cup.",
+        "She moves the table."
+      ],
+      "answer": 2,
+      "explanation": "结尾写她在爸爸说话时用蓝杯子喝茶。",
+      "evidence": [
+        3,
+        2
+      ]
+    }
+  ],
+  "headwords": {
+    "across": "across",
+    "moment": "moment",
+    "own": "own"
+  }
+}

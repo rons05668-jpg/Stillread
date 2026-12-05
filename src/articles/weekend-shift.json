@@ -1,0 +1,125 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "I worked on Saturday mornings at the college bookshop.",
+        "zh": "我每周六上午在学校书店打工。"
+      },
+      {
+        "en": "One week my sister asked me to watch her first football match at the same time.",
+        "zh": "有一周，妹妹邀请我在同一时段去看她的第一场足球赛。"
+      }
+    ],
+    [
+      {
+        "en": "I sent a message asking if anyone could take my shift.",
+        "zh": "我发了条消息，问有没有人能替我上班。",
+        "grammar": "asking if… 说明消息的内容，take my shift 在此指替我值这一班。"
+      },
+      {
+        "en": "For a whole afternoon nobody answered, though several people read the message.",
+        "zh": "整整一下午，虽然几个人看了消息，却没人回复。"
+      }
+    ],
+    [
+      {
+        "en": "Then I looked at the work list and saw that Dan was working alone on Sunday afternoon.",
+        "zh": "后来我看了排班表，发现丹周日下午一个人当班。"
+      },
+      {
+        "en": "I offered to work those hours if he could do my Saturday morning.",
+        "zh": "我提出如果他能替我上周六上午的班，我就替他上那几个小时。"
+      }
+    ],
+    [
+      {
+        "en": "He agreed because the change would give him time to meet his father on Sunday.",
+        "zh": "他同意了，因为这样他周日就有时间见爸爸了。",
+        "grammar": "because 后说明丹同意的原因；give him time to meet 表示“让他有时间去见”。"
+      },
+      {
+        "en": "When I told the manager, I gave her both names and both times so she could change the list.",
+        "zh": "我告诉店长这件事时，把两个人的姓名和各自的时段都报给了她，方便她改排班表。"
+      }
+    ]
+  ],
+  "glossary": {
+    "college": "名词 · 大学",
+    "match": "名词 · 比赛",
+    "message": "名词 · 消息",
+    "shift": "名词 · 班次",
+    "whole": "形容词 · 整个的",
+    "though": "连词 · 尽管",
+    "several": "限定词 · 几个",
+    "alone": "副词 · 独自",
+    "offered": "动词 · 主动提出",
+    "manager": "名词 · 经理"
+  },
+  "questions": [
+    {
+      "prompt": "Why did the writer want Saturday morning free?",
+      "options": [
+        "To visit a book fair.",
+        "To see a football match.",
+        "To meet Dan's father.",
+        "To change shops."
+      ],
+      "answer": 1,
+      "explanation": "妹妹的比赛和班次撞了时间。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "What happened after the first message?",
+      "options": [
+        "Everyone said yes.",
+        "Dan called the manager.",
+        "Some people read it but no one replied.",
+        "The shift was cancelled."
+      ],
+      "answer": 2,
+      "explanation": "消息有人读，但一直没有回复。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "How was the second request different?",
+      "options": [
+        "It offered a shift in return.",
+        "It asked for more pay.",
+        "It went to the manager only.",
+        "It moved the match."
+      ],
+      "answer": 0,
+      "explanation": "作者主动提出承担丹周日的工作。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "Why did Dan agree?",
+      "options": [
+        "He wanted longer hours.",
+        "He disliked Saturdays.",
+        "The shop would close early.",
+        "Sunday would be free to see his father."
+      ],
+      "answer": 3,
+      "explanation": "新安排腾出了丹见爸爸的时间。",
+      "evidence": [
+        3,
+        0
+      ]
+    }
+  ],
+  "headwords": {
+    "shift": "shift",
+    "offered": "offer",
+    "though": "though"
+  }
+}

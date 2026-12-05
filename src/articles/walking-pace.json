@@ -1,0 +1,189 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "On the first morning the station stairs were closed, I walked to work along a street I had passed for eleven years without quite seeing.",
+        "zh": "车站楼梯封闭后的第一个早晨，我沿着一条街步行去上班。十一年来，我无数次经过那里，却没有真正看过它。"
+      },
+      {
+        "en": "From the bus, it had always been a brief stretch of brick between two traffic lights.",
+        "zh": "从公交车上望出去，那条街始终只是两盏红绿灯之间一晃而过的几段砖墙。"
+      },
+      {
+        "en": "On foot, it began with the smell of warm bread and the sound of a shopkeeper dragging a wooden sign across the pavement.",
+        "zh": "走在路上，这条街从温热的面包香和店主把木招牌拖过人行道的声音开始。"
+      },
+      {
+        "en": "Halfway down the block, I stopped for a cyclist and noticed a bowl of water outside the bakery for passing dogs.",
+        "zh": "走到街区中段，我停下给骑车人让路，注意到面包店外给过路的狗放了一碗水。"
+      }
+    ],
+    [
+      {
+        "en": "A bench stood where the afternoon sun would reach it, far enough from the corner that people could sit without being brushed by passing coats.",
+        "zh": "有张长椅摆在午后能晒到太阳的地方，离拐角也留出了一段距离，坐在上面的人不至于被路人的衣摆蹭到。",
+        "grammar": "where the afternoon sun would reach it 是地点状语从句，说明长椅摆在哪里。far enough from the corner that … 表示「离拐角足够远，因此……」。without being brushed 是被动形式，表示坐在长椅上的人不会被路人的衣摆蹭到。"
+      },
+      {
+        "en": "None of these details was important enough to mark on a map, yet together they made the street feel like somewhere people expected to stay for a while.",
+        "zh": "这些细节哪一样都不值得在地图上特意标出，放在一起却让人觉得，这是一条有人愿意多待一会儿的街。"
+      }
+    ],
+    [
+      {
+        "en": "At the repair shop, a woman was waiting outside with a lamp wrapped in a towel.",
+        "zh": "维修店外，一位女士拿着一盏用毛巾包好的灯，正在等候。"
+      },
+      {
+        "en": "She told me the owner opened ten minutes early on Thursdays so that customers could leave things with him on their way to work.",
+        "zh": "她告诉我，店主每周四提前十分钟开门，方便顾客在上班路上把要修的东西寄放在店里。"
+      },
+      {
+        "en": "The hours painted on the glass made no mention of this.",
+        "zh": "玻璃上写着的营业时间没有提到这件事。"
+      },
+      {
+        "en": "If I had looked up the shop online, I would have learned when it officially opened and missed the small adjustment that made it useful to her.",
+        "zh": "假如当时我上网查了这家店，只会知道它正式开门的时间，却会错过这点对她很实用的调整。",
+        "grammar": "If I had looked up … 用过去完成时提出未发生的过去假设，主句用 would have learned 表示假设中的过去结果。missed 与 learned 并列，共用 would have。that made it useful to her 是修饰 adjustment 的关系从句。"
+      }
+    ],
+    [
+      {
+        "en": "By the time the station reopened, I was walking the route most mornings.",
+        "zh": "车站恢复通行时，我已经习惯了大多数早晨都走这条路。"
+      },
+      {
+        "en": "It took twelve minutes longer than the bus, a cost that mattered on days when I had an early meeting.",
+        "zh": "步行比坐公交车多花十二分钟。在需要赶早会的日子里，这点时间可不能小看。"
+      },
+      {
+        "en": "On ordinary days, though, I began to look forward to finding out whether the bookshop had changed its window display or whether the bridge was still wet from the night before.",
+        "zh": "不过，在平常的日子里，我开始期待看看书店是否换了橱窗陈列，或者桥面是否还留着昨夜的水迹。"
+      }
+    ],
+    [
+      {
+        "en": "I still take the bus when I need it, and I am glad it can carry me past the little things I have no time to notice.",
+        "zh": "需要时我依然坐公交车，也庆幸它能载着我匆匆经过那些无暇留意的小事。"
+      },
+      {
+        "en": "But when I have those twelve minutes to spare, I think of the bowl outside the bakery.",
+        "zh": "可当我腾得出这十二分钟时，就会想起面包店门外的那碗水。"
+      },
+      {
+        "en": "Someone fills it each morning for dogs whose names they may never know.",
+        "zh": "每天早晨都有人把它添满，留给那些也许永远叫不上名字的狗。"
+      }
+    ]
+  ],
+  "glossary": {
+    "stairs": "名词 · 楼梯",
+    "stretch": "名词 · 一段连续的路段或地段",
+    "shopkeeper": "名词 · 店主",
+    "dragging": "动词 · 拖动",
+    "pavement": "名词 · 人行道（英式用法）",
+    "block": "名词 · 两个路口之间的一段街",
+    "brushed": "动词 · 被轻轻蹭到（句中为被动）",
+    "wrapped": "动词 · 包裹着（句中为过去分词）",
+    "mention": "名词 · 提及",
+    "officially": "副词 · 正式地，按公布的安排",
+    "adjustment": "名词 · 调整，变通",
+    "route": "名词 · 路线",
+    "ordinary": "形容词 · 平常的",
+    "display": "名词 · 陈列",
+    "spare": "动词 · 腾出（时间）"
+  },
+  "questions": [
+    {
+      "prompt": "What first leads the narrator to walk along the street?",
+      "options": [
+        "A shopkeeper suggests a quieter route.",
+        "The bus stops serving the area.",
+        "Part of the station becomes unavailable.",
+        "The narrator wants to visit the bakery."
+      ],
+      "answer": 2,
+      "explanation": "开头直接交代了改用步行的契机：车站的楼梯封闭。面包店是在步行途中才留意到的。",
+      "evidence": [
+        0,
+        0
+      ]
+    },
+    {
+      "prompt": "What does the repair shop story illustrate?",
+      "options": [
+        "A business may adapt to customers in ways its posted hours do not show.",
+        "Owners should post a different schedule for each day.",
+        "Regular customers enjoy visiting mainly to chat.",
+        "The shop opens early because its repairs take longer than expected."
+      ],
+      "answer": 0,
+      "explanation": "周四提前营业方便上班族寄放物品，这项实际便利没有写进店面公示的时间。",
+      "evidence": [
+        2,
+        3
+      ]
+    },
+    {
+      "prompt": "How does the narrator eventually treat the extra twelve minutes?",
+      "options": [
+        "As time to plan the workday.",
+        "As a price worth paying on ordinary mornings.",
+        "As evidence that the bus route needs to change.",
+        "As a fixed part of each workday, even on busy mornings."
+      ],
+      "answer": 1,
+      "explanation": "文中区分了赶早会和普通早晨。在平常的日子里，叙述者会期待看到沿途发生的小变化，因此愿意用这段时间来步行。",
+      "evidence": [
+        3,
+        2
+      ]
+    },
+    {
+      "prompt": "Why does the narrator return to the image of the water bowl at the end?",
+      "options": [
+        "To explain why the bakery attracts so many customers.",
+        "To suggest that dogs affect how shops arrange their signs.",
+        "To show that the narrator now plans to care for the neighborhood dogs.",
+        "To give a concrete example of everyday care that might go unnoticed."
+      ],
+      "answer": 3,
+      "explanation": "有人每天给未必叫得出名字的狗添水。这处小细节体现了街坊日常的体贴，也呼应了叙述者步行后才看到的街景。",
+      "evidence": [
+        4,
+        2
+      ]
+    },
+    {
+      "prompt": "What does “made no mention of this” tell us about the hours on the glass?",
+      "options": [
+        "They applied only on Thursdays.",
+        "The owner often forgot to open.",
+        "They did not show the early opening.",
+        "Customers had asked for longer hours."
+      ],
+      "answer": 2,
+      "explanation": "this 指上文的提前开门安排；写在玻璃上的营业时间没有体现它。",
+      "evidence": [
+        2,
+        2
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "on their way to work",
+      "zh": "在上班途中，on the way to 后接目的地。"
+    },
+    {
+      "en": "look forward to",
+      "zh": "期待；这里 to 是介词，后接 finding out。"
+    }
+  ],
+  "headwords": {
+    "stretch": "stretch",
+    "mention": "mention",
+    "spare": "spare"
+  }
+}

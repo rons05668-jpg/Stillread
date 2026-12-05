@@ -1,0 +1,141 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "Put two cups on a table, with a small space between them.",
+        "zh": "把两个杯子放在桌上，中间留一小段距离。"
+      },
+      {
+        "en": "Lay a sheet of paper across the cups to make a bridge.",
+        "zh": "把一张纸横搭在两个杯子上，做成一座桥。"
+      },
+      {
+        "en": "My sister and I did this after lunch, using coins as little cars.",
+        "zh": "午饭后，我和妹妹做了这个实验，把硬币当作小汽车。"
+      }
+    ],
+    [
+      {
+        "en": "My sister put a coin in the middle of the paper.",
+        "zh": "妹妹把一枚硬币放在纸中央。"
+      },
+      {
+        "en": "The paper went down a little, but the coin stayed on it.",
+        "zh": "纸稍稍下沉了一点，不过硬币还在纸上。"
+      },
+      {
+        "en": "When she added a second coin, both coins fell between the cups.",
+        "zh": "当她又放上一枚硬币时，两枚硬币都掉到了杯子之间。",
+        "grammar": "a second coin 表示“又一枚硬币”。both coins 指前后放上去的那两枚。"
+      }
+    ],
+    [
+      {
+        "en": "For our next bridge, we used the same sheet and left the cups where they were.",
+        "zh": "做第二座桥时，我们用的还是那张纸，杯子也留在原处。",
+        "grammar": "left the cups where they were 表示“让杯子留在原来的位置”，这里的 left 是 leave 的过去式。"
+      },
+      {
+        "en": "We folded the paper back and forth like a fan before laying it across the cups again.",
+        "zh": "我们把纸像扇子那样来回折，再次搭在两个杯子上。"
+      },
+      {
+        "en": "This time the middle stayed up under six coins.",
+        "zh": "这一次，纸的中间托住了六枚硬币。"
+      }
+    ],
+    [
+      {
+        "en": "My sister drew both bridges in her book.",
+        "zh": "妹妹把两座桥都画在本子上。"
+      },
+      {
+        "en": "From above, the pictures looked almost the same.",
+        "zh": "从上方看，两张图几乎一样。"
+      },
+      {
+        "en": "She drew them again from the side, and then the folds were easy to see.",
+        "zh": "她又从侧面画了一遍，这下就能清楚地看到折痕了。"
+      }
+    ]
+  ],
+  "glossary": {
+    "space": "名词 · 间隔",
+    "lay": "动词 · 平放",
+    "sheet": "名词 · 一张（纸）",
+    "bridge": "名词 · 桥",
+    "coins": "名词 · 硬币",
+    "middle": "名词 · 中间",
+    "added": "动词 · 又放上；添加",
+    "fell": "动词 · 掉下（fall 的过去式）",
+    "fan": "名词 · 扇子",
+    "folds": "名词 · 折出的褶"
+  },
+  "questions": [
+    {
+      "prompt": "What did the coins stand for in the game?",
+      "options": [
+        "Cups.",
+        "Cars.",
+        "Books.",
+        "Boats."
+      ],
+      "answer": 1,
+      "explanation": "兄妹俩把硬币当作小汽车。",
+      "evidence": [
+        0,
+        2
+      ]
+    },
+    {
+      "prompt": "What happened when the second coin went on the first bridge?",
+      "options": [
+        "The cups fell over.",
+        "The paper tore in half.",
+        "One coin stayed up.",
+        "Both coins fell."
+      ],
+      "answer": 3,
+      "explanation": "第一座桥加上第二枚硬币后，两枚都掉下去了。",
+      "evidence": [
+        1,
+        2
+      ]
+    },
+    {
+      "prompt": "What did the children change for the second bridge?",
+      "options": [
+        "The shape of the paper.",
+        "The size of the coins.",
+        "The space between the cups.",
+        "The number of cups."
+      ],
+      "answer": 0,
+      "explanation": "他们来回折叠同一张纸，改变了纸的形状。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "Why did the sister draw the bridges from the side?",
+      "options": [
+        "To count the cups.",
+        "To make the coins look bigger.",
+        "To show the folds clearly.",
+        "To hide the first bridge."
+      ],
+      "answer": 2,
+      "explanation": "从侧面画才能看清两次纸桥形状的区别。",
+      "evidence": [
+        3,
+        2
+      ]
+    }
+  ],
+  "headwords": {
+    "lay": "lay",
+    "sheet": "sheet",
+    "middle": "middle"
+  }
+}

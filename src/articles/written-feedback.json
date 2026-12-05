@@ -1,0 +1,166 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "At the end of a writing lesson, our teacher returned two copies of the same short essay to each pair of students in the room.",
+        "zh": "写作课结束时，老师给每组两名学生发下同一篇短文的两份副本。"
+      },
+      {
+        "en": "The first copy carried a high mark and a friendly note saying that the writer had done a good job and should keep working hard.",
+        "zh": "第一份得分很高，还附着一条友好的评语，说作者做得不错，应继续努力。"
+      },
+      {
+        "en": "Nothing on the page told us which part had earned the mark, though we could easily imagine how pleased the writer would feel on seeing it.",
+        "zh": "虽然我们不难想象作者看到分数会多高兴，但纸上并没说明哪部分写得好。"
+      }
+    ],
+    [
+      {
+        "en": "On the second copy there was no mark at all, only a short question beside a paragraph about the cost of keeping a car in the city.",
+        "zh": "第二份完全没有分数，只在讨论城市养车成本的一段旁写着一个简短的问题。"
+      },
+      {
+        "en": "The writer had described a family that sold its car and then spent less on travel, but had given no information about how the parents reached work afterwards.",
+        "zh": "作者写了一个家庭卖车后交通开支减少的例子，却没交代父母后来如何上班。"
+      },
+      {
+        "en": "By asking about the missing journey, the teacher made us look again at a conclusion that had seemed perfectly reasonable on a first reading.",
+        "zh": "老师追问缺失的通勤信息，让我们重新审视初读时看似完全合理的结论。",
+        "grammar": "By asking… 说明手段；that 引出的定语从句修饰 conclusion，had seemed 指先前初读时的判断。"
+      }
+    ],
+    [
+      {
+        "en": "We spent ten minutes working on each copy and then compared the changes we had made without looking at one another's papers.",
+        "zh": "我们分别花十分钟修改每份副本，之后对照大家在没有互看稿子的情况下所作的改动。"
+      },
+      {
+        "en": "Most of the first copies had gained a few longer words and lost a spelling mistake, while the argument about travel remained exactly as it had been.",
+        "zh": "大多数第一份副本只添了几个长词，纠正了一处拼写错误，关于交通的论证丝毫未动。"
+      },
+      {
+        "en": "On the second copies, some pairs added the price of bus tickets; others asked whether the example would apply to a family living far from a bus stop.",
+        "zh": "在第二份副本上，有些小组补上公交票价，另一些则追问这个例子是否适用于住处远离车站的家庭。"
+      }
+    ],
+    [
+      {
+        "en": "Our teacher did not suggest that praise had no place in a classroom, since a kind word might encourage a nervous student to write the next essay.",
+        "zh": "老师并不认为课堂不该表扬，因为一句善意的话可能鼓励紧张的学生写下篇作文。"
+      },
+      {
+        "en": "What she wanted us to notice was the difference between a comment that made us feel better and one that helped us decide what to do next.",
+        "zh": "她想让我们注意，令人感觉良好的评语和帮助人决定下一步怎么做的评语有所不同。",
+        "grammar": "between…and… 连接两个 comment；one 代替 a comment，避免重复。"
+      },
+      {
+        "en": "At home I kept the unmarked page beside my desk because its small question would still be useful when I began a completely different piece of writing.",
+        "zh": "回家后我把没有打分的那页留在桌旁，因为以后写完全不同的文章时，那个小问题依然有用。"
+      }
+    ]
+  ],
+  "glossary": {
+    "copies": "名词 · 副本",
+    "mark": "名词 · 分数",
+    "earned": "动词 · 赢得",
+    "cost": "名词 · 成本",
+    "afterwards": "副词 · 之后",
+    "conclusion": "名词 · 结论",
+    "reasonable": "形容词 · 合理的",
+    "argument": "名词 · 论证",
+    "apply": "动词 · 适用",
+    "encourage": "动词 · 鼓励"
+  },
+  "questions": [
+    {
+      "prompt": "What was missing from the first teacher's note?",
+      "options": [
+        "A friendly tone.",
+        "A good mark.",
+        "A request to work hard.",
+        "A clear reason for the mark."
+      ],
+      "answer": 3,
+      "explanation": "评语没有指出具体得分之处。",
+      "evidence": [
+        0,
+        2
+      ]
+    },
+    {
+      "prompt": "Why ask how the parents reached work?",
+      "options": [
+        "To find their address.",
+        "To test the claim about travel costs.",
+        "To show cars are always cheaper.",
+        "To change the topic to jobs."
+      ],
+      "answer": 1,
+      "explanation": "卖车后如何通勤会影响总支出，缺少这一点就难以判断结论。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "How did some pairs use the question?",
+      "options": [
+        "They checked whether the example fitted other families.",
+        "They removed all the examples.",
+        "They replaced the family with a teacher.",
+        "They added praise to the essay."
+      ],
+      "answer": 0,
+      "explanation": "有些小组考虑了住在车站远处的家庭，检查例子的适用范围。",
+      "evidence": [
+        2,
+        2
+      ]
+    },
+    {
+      "prompt": "What is the teacher's view of praise?",
+      "options": [
+        "It should replace questions.",
+        "It always improves an argument.",
+        "It can encourage further writing.",
+        "It makes students nervous."
+      ],
+      "answer": 2,
+      "explanation": "老师保留了对表扬的肯定，因为它可能鼓励学生继续写。",
+      "evidence": [
+        3,
+        0
+      ]
+    },
+    {
+      "prompt": "What does the writer value in the page kept at home?",
+      "options": [
+        "Its mark can be compared with future marks.",
+        "Its example applies to all journeys.",
+        "It lists the words every essay should use.",
+        "Its question offers a way to examine a new argument."
+      ],
+      "answer": 3,
+      "explanation": "即使换了写作内容，这一问题仍能提醒作者检查结论是否有足够依据。",
+      "evidence": [
+        3,
+        2
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "apply to",
+      "zh": "适用于；此处考察例子对另一类家庭是否成立。"
+    },
+    {
+      "en": "had done a good job",
+      "zh": "做得不错；had done 表示写作这件事先于老师评阅。"
+    }
+  ],
+  "headwords": {
+    "mark": "mark",
+    "encourage": "encourage",
+    "apply": "apply"
+  }
+}

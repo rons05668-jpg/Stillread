@@ -1,0 +1,139 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "When my brother came home from college, I offered to make him our mother’s potato soup.",
+        "zh": "哥哥从大学回家时，我主动提出给他做妈妈常做的土豆汤。"
+      },
+      {
+        "en": "Her recipe was for four people, and there were only two of us at the table.",
+        "zh": "她的食谱是四人份的，而吃饭的只有我们两个人。"
+      },
+      {
+        "en": "I put two potatoes on the board and left the other two in the bag.",
+        "zh": "我把两个土豆放在菜板上，另外两个留在袋子里。"
+      }
+    ],
+    [
+      {
+        "en": "I used half the water, too, but I cut the potatoes into pieces the same size as usual.",
+        "zh": "水我也只用了一半，但土豆块切得和平时一样大。",
+        "grammar": "but 连接两个并列分句。the same size as usual 修饰 pieces，说明块的大小和往常一样。"
+      },
+      {
+        "en": "The card said to cook them for about twenty minutes after the water began to boil.",
+        "zh": "食谱卡上写着，水开后再煮大约二十分钟。"
+      }
+    ],
+    [
+      {
+        "en": "After ten minutes I reached for the bowls.",
+        "zh": "十分钟后，我伸手去拿碗。"
+      },
+      {
+        "en": "My brother pushed a fork into a piece of potato, and it stopped in the middle.",
+        "zh": "哥哥把叉子扎进一块土豆，叉子扎到一半就扎不动了。"
+      },
+      {
+        "en": "I left the soup on the stove.",
+        "zh": "我让汤在炉子上接着煮。"
+      }
+    ],
+    [
+      {
+        "en": "When the fork finally went right through a piece, we sat down to eat.",
+        "zh": "等叉子终于能完全扎透一块土豆时，我们才坐下来吃饭。",
+        "grammar": "When 引出时间状语从句。主句是 we sat down to eat，to eat 说明坐下的目的。"
+      },
+      {
+        "en": "Beside the cooking time I wrote a note for the next cook.",
+        "zh": "我在烹煮时间旁给下一个做汤的人写了一条提示。"
+      },
+      {
+        "en": "It said, “Two bowls or four, try a piece before you serve the soup.”",
+        "zh": "上面写着：“不管做两碗还是四碗，盛汤前先试试一块土豆。”"
+      }
+    ]
+  ],
+  "glossary": {
+    "offered": "动词 · 主动提出（做某事）",
+    "recipe": "名词 · 食谱",
+    "board": "名词 · 菜板",
+    "half": "限定词 · 一半的",
+    "pieces": "名词 · 块（复数）",
+    "usual": "形容词 · 通常的，惯常的",
+    "boil": "动词 · 沸腾，烧开",
+    "reached": "动词 · 伸手去拿（与 for 连用）",
+    "fork": "名词 · 叉子",
+    "stove": "名词 · 炉灶",
+    "through": "介词 · 穿过，穿透",
+    "serve": "动词 · 端上，供应（饭菜）"
+  },
+  "questions": [
+    {
+      "prompt": "Why did the writer leave two potatoes in the bag?",
+      "options": [
+        "The board was too small.",
+        "Only two people were going to eat.",
+        "The potatoes in the bag were bigger.",
+        "The brother had already had his soup."
+      ],
+      "answer": 1,
+      "explanation": "食谱原本是四人份，这次只有两个人吃，所以作者只用了四个土豆中的两个。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "What stayed the same when the writer made less soup?",
+      "options": [
+        "The amount of water.",
+        "The number of bowls.",
+        "The number of potatoes.",
+        "The size of the potato pieces."
+      ],
+      "answer": 3,
+      "explanation": "水量减半，土豆仍切成和平时一样大的块。",
+      "evidence": [
+        1,
+        0
+      ]
+    },
+    {
+      "prompt": "What does “it” refer to in “it stopped in the middle”?",
+      "options": [
+        "The fork.",
+        "The stove.",
+        "The board.",
+        "The bowl."
+      ],
+      "answer": 0,
+      "explanation": "哥哥把叉子扎进土豆，扎到一半停下的是叉子。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "What did the writer want the next cook to check?",
+      "options": [
+        "How many people could sit at the table.",
+        "Whether the water was still cold.",
+        "Whether a potato piece was soft enough.",
+        "How many bowls were on the shelf."
+      ],
+      "answer": 2,
+      "explanation": "最后的提示让做汤的人在盛汤前先试一块土豆，判断它是否已经煮软。",
+      "evidence": [
+        3,
+        2
+      ]
+    }
+  ],
+  "headwords": {
+    "offered": "offer",
+    "usual": "usual",
+    "serve": "serve"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "At our school sale, I found a pair of running shoes in a box marked with my size.",
+        "zh": "在学校义卖会上，我发现一双跑鞋，鞋盒标的是我的尺码。"
+      },
+      {
+        "en": "They looked almost new, and the money from the sale would pay for books for the school.",
+        "zh": "鞋看起来几乎是新的，义卖所得将用来给学校买书。"
+      }
+    ],
+    [
+      {
+        "en": "I was about to pay when my friend asked me to try both shoes on.",
+        "zh": "我正要付款，朋友让我把两只鞋都试一试。",
+        "grammar": "be about to do 表示“正要做”，try…on 表示“试穿”。"
+      },
+      {
+        "en": "The left one felt fine, but the right one was tight at the front.",
+        "zh": "左脚那只合适，右脚那只前面却有点紧。"
+      }
+    ],
+    [
+      {
+        "en": "We looked inside the shoes and found two different numbers.",
+        "zh": "我们看了看鞋子里面，发现两个不同的尺码。"
+      },
+      {
+        "en": "Someone had put a smaller right shoe into the box by mistake.",
+        "zh": "有人误把一只较小的右脚鞋放进了盒子。"
+      }
+    ],
+    [
+      {
+        "en": "The student at the table checked another box and found the missing shoe.",
+        "zh": "摊位上的学生查看了另一个盒子，找到了配套的那只鞋。"
+      },
+      {
+        "en": "I bought the pair after trying it again, and she checked the other boxes before selling more shoes.",
+        "zh": "我重新试过才买下这双鞋，她也在继续卖鞋之前检查了其他鞋盒。",
+        "grammar": "after 和 before 分别标出两个动作的先后，说明买方和卖方都改变了做法。"
+      }
+    ]
+  ],
+  "glossary": {
+    "sale": "名词 · 义卖",
+    "pair": "名词 · 一双",
+    "size": "名词 · 尺码",
+    "almost": "副词 · 几乎",
+    "tight": "形容词 · 紧的",
+    "front": "名词 · 前部",
+    "inside": "介词 · 在……里面",
+    "mistake": "名词 · 错误",
+    "checked": "动词 · 核对",
+    "missing": "形容词 · 缺少的"
+  },
+  "questions": [
+    {
+      "prompt": "Why was the school selling things?",
+      "options": [
+        "To buy shoes for a team.",
+        "To open a shop.",
+        "To pay for books.",
+        "To repair a classroom."
+      ],
+      "answer": 2,
+      "explanation": "义卖所得用于购书。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "What did trying both shoes show?",
+      "options": [
+        "The right shoe was too tight.",
+        "Both shoes were too large.",
+        "The box was too small.",
+        "The shoes were too old."
+      ],
+      "answer": 0,
+      "explanation": "作者试穿后发现右脚不合适。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "What caused the problem?",
+      "options": [
+        "The price was wrong.",
+        "Two boxes had the same color.",
+        "The writer forgot the size.",
+        "A smaller shoe was in the box."
+      ],
+      "answer": 3,
+      "explanation": "有人把较小的右脚鞋放错了盒子。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "Why did the student check the other boxes?",
+      "options": [
+        "To raise their prices.",
+        "To catch similar mistakes.",
+        "To find books inside.",
+        "To close the sale."
+      ],
+      "answer": 1,
+      "explanation": "检查能防止再卖出配错的鞋。",
+      "evidence": [
+        3,
+        1
+      ]
+    }
+  ],
+  "headwords": {
+    "sale": "sale",
+    "tight": "tight",
+    "mistake": "mistake"
+  }
+}

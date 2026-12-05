@@ -1,0 +1,143 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "Sam had already paid to swim when he asked for a locker for his coat and phone.",
+        "zh": "萨姆已经付过游泳的钱了，这时他想要一个储物柜来放外套和手机。"
+      },
+      {
+        "en": "The woman at the desk asked him for five pounds and handed him a key.",
+        "zh": "服务台的女士向他收了五英镑，递给他一把钥匙。"
+      },
+      {
+        "en": "Five pounds seemed like a lot for an hour, so he read the slip she gave him.",
+        "zh": "一个小时要五英镑似乎挺贵，于是他读了读她给的单据。"
+      }
+    ],
+    [
+      {
+        "en": "One pound was the charge for using the locker.",
+        "zh": "其中一英镑是储物柜的使用费。"
+      },
+      {
+        "en": "The other four pounds were a deposit that he would get back when he returned the key.",
+        "zh": "另外四英镑是押金，还钥匙时就能拿回来。",
+        "grammar": "that 引导定语从句，修饰 a deposit。get back 的宾语是这笔押金，when he returned the key 说明取回押金的时间。"
+      },
+      {
+        "en": "Sam folded the slip and put it in his coat pocket.",
+        "zh": "萨姆折好单据，把它放进外套口袋。"
+      }
+    ],
+    [
+      {
+        "en": "After his swim, he took his things out of the locker and went straight to the bus stop.",
+        "zh": "游完泳，他从储物柜里取出东西，径直去了公交站。"
+      },
+      {
+        "en": "As he reached into his pocket for his bus fare, the locker key swung against his wrist.",
+        "zh": "他伸手从口袋里掏车费时，储物柜钥匙晃了一下，碰到了他的手腕。",
+        "grammar": "As 在这里表示“当……时”。reach into his pocket 表示把手伸进口袋，for his bus fare 说明他要拿什么。"
+      },
+      {
+        "en": "The next bus was due in twelve minutes, so he walked back to the pool.",
+        "zh": "下一班车还有十二分钟才到，他便走回了游泳池。"
+      }
+    ],
+    [
+      {
+        "en": "At the desk, Sam handed over the key and got four pounds back.",
+        "zh": "在服务台，萨姆交还钥匙，拿回了四英镑。"
+      },
+      {
+        "en": "He was back at the stop before his bus came.",
+        "zh": "公交车到站前，他已经回到了车站。"
+      },
+      {
+        "en": "Later, when a friend asked how much a locker cost for an hour, Sam held up one finger.",
+        "zh": "后来朋友问他用一小时储物柜要花多少钱，萨姆竖起了一根手指。"
+      }
+    ]
+  ],
+  "glossary": {
+    "locker": "名词 · 储物柜",
+    "pounds": "名词 · 英镑（复数）",
+    "handed": "动词 · 递，交给",
+    "slip": "名词 · 单据，小纸条",
+    "charge": "名词 · 费用",
+    "deposit": "名词 · 押金",
+    "returned": "动词 · 归还",
+    "folded": "动词 · 折叠起来",
+    "pocket": "名词 · 口袋",
+    "fare": "名词 · 车费",
+    "wrist": "名词 · 手腕",
+    "due": "形容词 · 预计到达的"
+  },
+  "questions": [
+    {
+      "prompt": "How much money did Sam have to hand over to get the key?",
+      "options": [
+        "One pound.",
+        "Four pounds.",
+        "Five pounds.",
+        "Twelve pounds."
+      ],
+      "answer": 2,
+      "explanation": "服务台最初一共收了五英镑，随后才给他钥匙。题目问的是当场交多少。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "What did Sam have to do to get the deposit back?",
+      "options": [
+        "Return the locker key.",
+        "Buy a new bus ticket.",
+        "Pay for another swim.",
+        "Stay for a full hour."
+      ],
+      "answer": 0,
+      "explanation": "单据上写明，还钥匙时可以取回四英镑押金。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "What reminded Sam that he still had the key?",
+      "options": [
+        "His friend called him at the bus stop.",
+        "He saw the slip on the ground.",
+        "The woman ran after him.",
+        "The key touched his wrist as he looked for his fare."
+      ],
+      "answer": 3,
+      "explanation": "他掏车费时，钥匙晃动并碰到他的手腕，这才提醒了他。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "Why did Sam hold up one finger at the end?",
+      "options": [
+        "He had one minute to catch the bus.",
+        "Only one pound was the actual locker fee.",
+        "Only one locker had been free.",
+        "He had paid one pound for the swim."
+      ],
+      "answer": 1,
+      "explanation": "一英镑是实际的使用费，另外四英镑是会退回的押金。竖一根手指是在回答储物柜的实际费用。",
+      "evidence": [
+        1,
+        0
+      ]
+    }
+  ],
+  "headwords": {
+    "charge": "charge",
+    "deposit": "deposit",
+    "fare": "fare"
+  }
+}

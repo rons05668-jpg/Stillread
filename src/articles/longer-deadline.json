@@ -1,0 +1,166 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "When a pipe broke in the college library, the history department moved the deadline for an essay back by a week, even for students who had already collected their books.",
+        "zh": "学院图书馆的一根水管破裂后，历史系把论文截止日推迟了一周，连已经借齐书的学生也可以延期。"
+      },
+      {
+        "en": "The notice explained that a single date would spare students the trouble of proving exactly how much work the closure had cost them.",
+        "zh": "通知解释说，统一日期可以免去学生证明闭馆究竟耽误了多少功课的麻烦。",
+        "grammar": "spare somebody the trouble of doing 表示“省去某人做某事的麻烦”；how much work 引出 proving 的宾语。"
+      },
+      {
+        "en": "Rosa, who had finished a draft the night before, put it away for two days and then read it again as if someone else had written it.",
+        "zh": "罗莎前一晚已经写完初稿，她把它搁置两天，再拿出来读，仿佛文章出自别人之手。"
+      }
+    ],
+    [
+      {
+        "en": "For Ben, the extra week existed on paper, but most of its evenings had already been promised to the shop where he worked to pay his rent.",
+        "zh": "对本而言，纸面上多出来一周，可那一周大部分晚上他早已答应在店里工作，好付房租。"
+      },
+      {
+        "en": "He could ask for a different shift, provided that another worker agreed to exchange places with him and that both of them told the manager before Friday.",
+        "zh": "他可以申请换班，条件是另一名员工同意跟他对调，而且两人都要在周五前通知经理。",
+        "grammar": "provided that 表示“只要、条件是”；第二个 that 引出并列的另一项条件，两项都须满足。"
+      },
+      {
+        "en": "By the time the notice went up on Monday, the Friday for changing those shifts had passed, so Ben sent in the version he already had.",
+        "zh": "通知在周一发出时，调班的周五期限已经过去，所以本交上了手头现有的版本。"
+      }
+    ],
+    [
+      {
+        "en": "At the next meeting a teacher suggested that an extension which helped Rosa more than Ben must have been a mistake, but Ben himself would not go that far.",
+        "zh": "在下次会上，有位老师认为延期让罗莎获益更多，肯定是个错误，但本本人并不这么看。"
+      },
+      {
+        "en": "Without the new date, he pointed out, a student who had lost a whole afternoon of work in the library might have had to hand in an unfinished essay.",
+        "zh": "他指出，如果没有新期限，一名因闭馆而损失整整一个下午的学生可能只好交一篇没写完的论文。"
+      },
+      {
+        "en": "What bothered him was the department's assumption that once it had offered everybody the same number of days, it had also given everybody the same chance to use them.",
+        "zh": "令他困扰的是，系里以为只要给每个人增加相同的天数，大家利用这些天数的机会就会相同。"
+      }
+    ],
+    [
+      {
+        "en": "For the next assignment the teachers kept one common deadline, but announced a possible second date before the shop and other employers drew up their work schedules.",
+        "zh": "布置下次作业时，教师们保留了统一期限，但在商店等用人单位排班前就提前公布了一个备用日期。"
+      },
+      {
+        "en": "Nobody could promise that Ben would get a free evening, and the department had no control over the hours for which students had to earn a living.",
+        "zh": "谁也不能保证本会有一个空闲的夜晚，系里也无法决定学生得花多少时间挣钱谋生。"
+      },
+      {
+        "en": "Yet telling him earlier gave him a choice he could actually make, which was a modest change that counting days alone would never have suggested.",
+        "zh": "不过，提早告知给了他一个确实能做的选择，这一小小的改进是单靠数天数想不到的。"
+      }
+    ]
+  ],
+  "glossary": {
+    "deadline": "名词 · 截止日期",
+    "department": "名词 · 系",
+    "closure": "名词 · 关闭",
+    "draft": "名词 · 初稿",
+    "shift": "名词 · 班次",
+    "exchange": "动词 · 交换",
+    "extension": "名词 · 延期",
+    "assumption": "名词 · 假设",
+    "schedules": "名词 · 时间表",
+    "modest": "形容词 · 不大的"
+  },
+  "questions": [
+    {
+      "prompt": "Why did the department choose a common date?",
+      "options": [
+        "To make all students rewrite their drafts.",
+        "To avoid assessing each student's loss separately.",
+        "To keep the library open longer.",
+        "To help students change jobs."
+      ],
+      "answer": 1,
+      "explanation": "统一日期省去了逐一证明损失的步骤。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "Why couldn't Ben take advantage of the exchange rule?",
+      "options": [
+        "No other worker wanted his job.",
+        "He had already paid his rent.",
+        "The manager had closed the shop.",
+        "The time to arrange an exchange had passed."
+      ],
+      "answer": 3,
+      "explanation": "准许换班的规则仍在，但通知发出得太晚。",
+      "evidence": [
+        1,
+        2
+      ]
+    },
+    {
+      "prompt": "Which claim would Ben most likely support?",
+      "options": [
+        "Extra time can help students without giving everyone equal opportunities.",
+        "The original deadline should have been kept for everyone.",
+        "Time matters only to people with jobs.",
+        "A library closure affects every student equally."
+      ],
+      "answer": 0,
+      "explanation": "本支持延期可能带来的实际好处，但质疑天数相同就等于机会相同。",
+      "evidence": [
+        2,
+        2
+      ]
+    },
+    {
+      "prompt": "What does the writer see as the main benefit of the new arrangement?",
+      "options": [
+        "It guarantees every worker an evening off.",
+        "It removes the need for a deadline.",
+        "It lets students plan while some choices are still open.",
+        "It makes employers follow the college calendar."
+      ],
+      "answer": 2,
+      "explanation": "提前告知使本还有安排时间的余地，作者没有声称结果有保证。",
+      "evidence": [
+        3,
+        2
+      ]
+    },
+    {
+      "prompt": "What does “existed on paper” suggest about Ben’s extra week?",
+      "options": [
+        "He had to submit a printed essay.",
+        "The extension was official but hard for him to use.",
+        "He alone received a different date.",
+        "The shop had lost his work schedule."
+      ],
+      "answer": 1,
+      "explanation": "后半句转到已经排满的晚班，说明形式上有时间并不保证可支配的时间增加。",
+      "evidence": [
+        1,
+        0
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "provided that",
+      "zh": "在……条件下；这里的两个条件同时限制换班。"
+    },
+    {
+      "en": "By the time",
+      "zh": "到……时；留意从句中的通知日期与主句中更早的截止日期。"
+    }
+  ],
+  "headwords": {
+    "shift": "shift",
+    "draft": "draft",
+    "exchange": "exchange"
+  }
+}

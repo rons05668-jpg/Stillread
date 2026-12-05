@@ -1,0 +1,125 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "Three people in our flat shared one old bike, and we kept its key on a hook in the kitchen.",
+        "zh": "我们公寓里三个人合用一辆旧自行车，车钥匙挂在厨房的钩子上。"
+      },
+      {
+        "en": "On Tuesday the seat moved while I was riding home.",
+        "zh": "周二我骑车回家时，车座晃动了。"
+      }
+    ],
+    [
+      {
+        "en": "I put the bike away and wrote a note saying that the seat needed fixing.",
+        "zh": "我把车停好，写了张便条说明车座需要修理。",
+        "grammar": "needed fixing 表示“需要被修理”，相当于 needed to be fixed。"
+      },
+      {
+        "en": "I left the note on my desk because that was where I had found a pen.",
+        "zh": "我把便条放在自己书桌上，因为我就是在那里找到笔的。"
+      }
+    ],
+    [
+      {
+        "en": "In the morning I heard my roommate take the key from the hook.",
+        "zh": "早晨我听见室友从钩子上取钥匙。"
+      },
+      {
+        "en": "I called out before he left and showed him the note he had never seen.",
+        "zh": "他离开前我喊住了他，给他看那张他根本没见过的便条。"
+      }
+    ],
+    [
+      {
+        "en": "Together we fixed the seat and tried it in the yard.",
+        "zh": "我们一起修好了车座，在院子里试了试。"
+      },
+      {
+        "en": "Now, if there is a problem with the bike, we tie the note to the key itself.",
+        "zh": "现在，如果车子有问题，我们就把便条直接系在钥匙上。",
+        "grammar": "if 引出条件；itself 强调便条系在钥匙本身，不会与取车动作错开。"
+      }
+    ]
+  ],
+  "glossary": {
+    "shared": "动词 · 共用",
+    "key": "名词 · 钥匙",
+    "hook": "名词 · 挂钩",
+    "seat": "名词 · 车座",
+    "note": "名词 · 便条",
+    "fixing": "动名词 · 修理",
+    "desk": "名词 · 书桌",
+    "roommate": "名词 · 室友",
+    "yard": "名词 · 院子",
+    "tie": "动词 · 系"
+  },
+  "questions": [
+    {
+      "prompt": "What was wrong with the bike?",
+      "options": [
+        "Its seat moved.",
+        "A wheel was missing.",
+        "Its key broke.",
+        "It had no light."
+      ],
+      "answer": 0,
+      "explanation": "骑车时车座晃动了。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "Why was the first note on the desk?",
+      "options": [
+        "Everyone met there.",
+        "The hook was full.",
+        "The writer had found a pen there.",
+        "The roommate asked for it."
+      ],
+      "answer": 2,
+      "explanation": "放置地点取决于作者在哪里找到笔。",
+      "evidence": [
+        1,
+        1
+      ]
+    },
+    {
+      "prompt": "What happened before the roommate left?",
+      "options": [
+        "He went to a shop.",
+        "The writer stopped him.",
+        "He lost the key.",
+        "He read a note on the hook."
+      ],
+      "answer": 1,
+      "explanation": "作者喊住了正要出门的室友。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "Why tie the next note to the key?",
+      "options": [
+        "To keep the key clean.",
+        "To save paper.",
+        "To mark the bike's price.",
+        "The next rider must pick up the key."
+      ],
+      "answer": 3,
+      "explanation": "把提醒放在取钥匙的必经之处，骑车人更容易看到。",
+      "evidence": [
+        3,
+        1
+      ]
+    }
+  ],
+  "headwords": {
+    "shared": "share",
+    "fixing": "fix",
+    "note": "note"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "When the town changed its bus route, the transport office put up a notice saying that the average trip to the station was now shorter.",
+        "zh": "镇上调整公交线路后，交通部门贴出通知，说现在到车站的平均车程缩短了。"
+      },
+      {
+        "en": "The figure was based on the time between the first stop and the last one, measured over four weeks after the change.",
+        "zh": "这个数字依据的是改线后四周内从首站到末站的用时。",
+        "grammar": "based on 表示“以……为依据”，measured… 补充说明采集数据的时间范围。"
+      },
+      {
+        "en": "For people travelling the entire route at a quiet time of day, the saving was easy to see: the bus no longer made a slow turn through the market.",
+        "zh": "在不繁忙时段乘完全程的人很容易感受到节省的时间，因为车不再缓慢地绕过市场。"
+      }
+    ],
+    [
+      {
+        "en": "A nurse who changed buses at the station read the notice twice because it seemed so different from her experience on the way to work.",
+        "zh": "一位每天在车站换车的护士读了两遍通知，因为这和她上班途中的经历太不一样了。"
+      },
+      {
+        "en": "On a good day she could reach her second bus without running; on a bad day she watched it leave and waited twenty minutes for the next one.",
+        "zh": "顺利时她不用跑就能换上下一班车，不顺时则只能看着它开走，再等二十分钟。"
+      },
+      {
+        "en": "What mattered to her was whether she could count on arriving before that connection, even if the ride itself took a little longer.",
+        "zh": "她在乎的是能否有把握赶在接驳车开走前到达，即使车程本身稍长也没关系。",
+        "grammar": "What mattered to her 是主语，whether 引出表语；count on 表示“指望、有把握依靠”。"
+      }
+    ],
+    [
+      {
+        "en": "At a meeting, the bus manager placed a row of arrival times beside the average and invited passengers to think about what the single figure left out.",
+        "zh": "在一次会上，公交经理把一排到站时刻列在平均值旁边，请乘客想想这一个数字遗漏了什么。"
+      },
+      {
+        "en": "Some morning buses reached the station much earlier than before, while others got caught at a busy crossing and arrived several minutes later than planned.",
+        "zh": "有些早班车比以前早到很多，另一些则堵在繁忙路口，比计划时间迟到几分钟。"
+      },
+      {
+        "en": "The early arrivals helped bring the average down, but an early bus on Tuesday could hardly make up for a missed connection on Wednesday.",
+        "zh": "提前到站的车拉低了平均用时，可周二的早到很难弥补周三错过换乘的损失。"
+      }
+    ],
+    [
+      {
+        "en": "The office kept its original measure because passengers who stayed on the bus still had an interest in the length of the whole journey.",
+        "zh": "交通部门保留了原来的指标，因为不换车的乘客仍然关心全程需要多久。"
+      },
+      {
+        "en": "Alongside it, the staff began reporting how often morning passengers reached the station in time for the connection that served the hospital.",
+        "zh": "与此同时，工作人员开始公布早班乘客能及时赶上去医院的接驳车的频率。"
+      },
+      {
+        "en": "The nurse could use that second piece of information to decide whether she needed to leave home earlier on a working day.",
+        "zh": "护士可以利用第二项信息判断，工作日是否需要早点出门。"
+      },
+      {
+        "en": "It answered a different question from the one on the original notice.",
+        "zh": "这项信息回答的问题与最初那张告示上的不同。"
+      }
+    ]
+  ],
+  "glossary": {
+    "route": "名词 · 路线",
+    "average": "形容词 · 平均的",
+    "figure": "名词 · 数字",
+    "entire": "形容词 · 整个的",
+    "connection": "名词 · 换乘班次",
+    "experience": "名词 · 经历",
+    "crossing": "名词 · 路口",
+    "original": "形容词 · 原来的",
+    "measure": "名词 · 衡量指标",
+    "alongside": "介词 · 与……并列"
+  },
+  "questions": [
+    {
+      "prompt": "What did the original figure measure?",
+      "options": [
+        "Time between the two ends of the route.",
+        "Time spent waiting at home.",
+        "Hospital staff numbers.",
+        "The price of a connection."
+      ],
+      "answer": 0,
+      "explanation": "原指标只测首站到末站的车程。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "What does “count on” mean here?",
+      "options": [
+        "Add up.",
+        "Describe.",
+        "Rely on.",
+        "Pay for."
+      ],
+      "answer": 2,
+      "explanation": "护士在乎能否可靠地赶上接驳车。",
+      "evidence": [
+        1,
+        2
+      ]
+    },
+    {
+      "prompt": "Why mention Tuesday and Wednesday?",
+      "options": [
+        "To explain different fares.",
+        "To show why one early arrival cannot remove a later loss.",
+        "To identify the fastest driver.",
+        "To recommend travelling only on Tuesday."
+      ],
+      "answer": 1,
+      "explanation": "平均值会抵消早晚差异，但一次误车造成的等待不会被另一天的早到消除。",
+      "evidence": [
+        2,
+        2
+      ]
+    },
+    {
+      "prompt": "How did the office respond?",
+      "options": [
+        "It stopped measuring journey time.",
+        "It removed the hospital stop.",
+        "It moved the station.",
+        "It reported a second measure for people changing buses."
+      ],
+      "answer": 3,
+      "explanation": "新数据说明能及时换乘的频率，补充了原指标。",
+      "evidence": [
+        3,
+        1
+      ]
+    },
+    {
+      "prompt": "Which statement best reflects the writer’s view of the original measure?",
+      "options": [
+        "It was useful for some trips but incomplete for passengers making a connection.",
+        "It became accurate only after the new figure was published.",
+        "It described the nurse’s missed buses well.",
+        "It was the result of a counting mistake."
+      ],
+      "answer": 0,
+      "explanation": "作者保留了全程用时这一指标的价值，同时指出换乘者还需要准点衔接的信息。",
+      "evidence": [
+        3,
+        0
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "was based on",
+      "zh": "以……为依据；说明平均值采用的计算口径。"
+    },
+    {
+      "en": "make up for",
+      "zh": "弥补；不同日子的早到不能抵消乘客的一次误车。"
+    }
+  ],
+  "headwords": {
+    "average": "average",
+    "figure": "figure",
+    "measure": "measure"
+  }
+}

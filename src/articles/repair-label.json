@@ -1,0 +1,166 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "At a college supply fair, an officer named Grace found two reading lamps that gave the same amount of light and carried the same price, although one had a second label tied to its base.",
+        "zh": "在学院用品展上，采购员格蕾丝看到两盏亮度相同、价格也一样的阅读灯，但其中一盏的底座上还系着第二张标签。"
+      },
+      {
+        "en": "The label listed the price of a replacement switch and the time a worker would need to fit it.",
+        "zh": "标签列明了一个替换开关的价格和维修人员安装它需要的时间。"
+      },
+      {
+        "en": "What interested Grace was that the maker had put the cost of a possible future decision beside the cost of the decision she had to make that afternoon.",
+        "zh": "格蕾丝感兴趣的是，制造商把未来可能要做的决定的成本，放在了她当天下午必须做的决定的成本旁边。",
+        "grammar": "What interested Grace 是主语从句；was 后的 that 从句说明具体是哪件事引起了她的兴趣。"
+      }
+    ],
+    [
+      {
+        "en": "A colleague objected that the price of a switch would matter only if a switch actually failed, and nobody yet knew which lamp was likely to last longer.",
+        "zh": "一位同事反对说，只有开关真的坏了，开关价格才有意义，而眼下谁也不知道哪盏灯可能更耐用。"
+      },
+      {
+        "en": "He was right about the missing information, but he took its absence as a reason to put both lamps in the same position and decide by the colour of their cases.",
+        "zh": "他指出缺少信息是对的，但他把这一点当成两灯条件完全相同的理由，打算根据外壳颜色作决定。"
+      },
+      {
+        "en": "Grace asked the two makers to open their lamps while a college worker watched, because an advertised part might be cheap yet difficult to reach without damaging something else.",
+        "zh": "格蕾丝请两家制造商当着学院维修工的面把灯打开，因为广告上的零件虽便宜，却可能很难在不损坏其他部件的情况下取出。"
+      }
+    ],
+    [
+      {
+        "en": "One maker removed two screws and lifted the switch out, whereas the other explained that his company would exchange a whole lamp during the first year if its switch failed.",
+        "zh": "一家制造商卸下两颗螺丝就取出了开关，另一家则解释说，第一年内开关如果出了故障，公司会更换整盏灯。",
+        "grammar": "whereas 连接两种对照的做法；during the first year 和 if its switch failed 一起限定换灯承诺的范围。"
+      },
+      {
+        "en": "This promise sounded generous until the worker mentioned the lamps in the library, most of which were still in daily use several years after the college had bought them.",
+        "zh": "这个承诺听起来很大方，直到维修工提到图书馆里的灯，其中大多数在购入数年后仍然天天使用。"
+      },
+      {
+        "en": "For those later years the first maker could describe a repair that the college could carry out itself, while the second could offer no price for such a service.",
+        "zh": "对于之后那些年份，第一家能说明学院自己如何维修，第二家却无法为此报出服务价格。"
+      }
+    ],
+    [
+      {
+        "en": "Grace ordered a few of each model and asked the library to record faults as well as the money and working time spent putting each lamp back into service.",
+        "zh": "格蕾丝把两种型号各订了几盏，请图书馆记录故障，还要记下每次让灯恢复使用所花的钱和工时。"
+      },
+      {
+        "en": "Once those records covered enough use, they could help her judge whether easy repair led to lower costs under the conditions in which her college actually used the lamps.",
+        "zh": "积累足够的使用记录后，她就可以根据学院的实际使用情况判断，便于维修是否真的降低了成本。"
+      },
+      {
+        "en": "Until then, she regarded the second label as a good question to take to a supplier and a poor answer to the question of which lamp to buy.",
+        "zh": "在此之前，她觉得第二张标签很适合拿来向供应商提问，却不足以回答究竟该买哪种灯。"
+      }
+    ]
+  ],
+  "glossary": {
+    "supply": "名词 · 供应",
+    "replacement": "名词 · 替换物（此处作定语）",
+    "fit": "动词 · 安装",
+    "objected": "动词 · 表示反对",
+    "absence": "名词 · 缺乏",
+    "whereas": "连词 · 而；与此相对",
+    "exchange": "动词 · 更换",
+    "generous": "形容词 · 慷慨的",
+    "faults": "名词 · 故障",
+    "supplier": "名词 · 供应商"
+  },
+  "questions": [
+    {
+      "prompt": "What was unusual about the second label?",
+      "options": [
+        "It told buyers when the switch would fail.",
+        "It gave the age of the lamp.",
+        "It described part of the cost of a later repair.",
+        "It promised a free exchange."
+      ],
+      "answer": 2,
+      "explanation": "零件价格和安装时间都涉及未来维修的成本。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "Which part of the colleague's argument did Grace accept?",
+      "options": [
+        "Colour should determine the order.",
+        "The makers had different prices.",
+        "Neither lamp could be opened.",
+        "How long each lamp would last was uncertain."
+      ],
+      "answer": 3,
+      "explanation": "同事正确地指出尚无耐用程度的数据。",
+      "evidence": [
+        1,
+        0
+      ]
+    },
+    {
+      "prompt": "Why did the worker mention the library lamps?",
+      "options": [
+        "To question the value of a promise limited to one year.",
+        "To show the new lamps gave less light.",
+        "To ask for free lamps for the library.",
+        "To suggest all switches fail in a year."
+      ],
+      "answer": 0,
+      "explanation": "图书馆的使用年限远长于一年，超出承诺期限的费用值得考虑。",
+      "evidence": [
+        2,
+        1
+      ]
+    },
+    {
+      "prompt": "What would make a stronger basis for a larger order?",
+      "options": [
+        "The popularity of the two colours.",
+        "Records of failures and actual repair costs over time.",
+        "The printed price of one spare part alone.",
+        "A promise that the college will never need repairs."
+      ],
+      "answer": 1,
+      "explanation": "小批量试用同时记录故障以及恢复使用的真实开支，再判断哪种更合算。",
+      "evidence": [
+        3,
+        0
+      ]
+    },
+    {
+      "prompt": "Why does Grace call the label a good question?",
+      "options": [
+        "It tells the college when the lamps will fail.",
+        "It gives buyers a reason to ignore other offers.",
+        "It points to a cost buyers can investigate further.",
+        "It settles the choice without any trial."
+      ],
+      "answer": 2,
+      "explanation": "末段把标签的价值限定为引导调查；得出采购结论还需要实际使用记录。",
+      "evidence": [
+        3,
+        2
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "as well as",
+      "zh": "以及；要记录故障，也要记录维修成本。"
+    },
+    {
+      "en": "took its absence as",
+      "zh": "把信息的缺失当成……；take A as B 表示把 A 看作 B。"
+    }
+  ],
+  "headwords": {
+    "fit": "fit",
+    "whereas": "whereas",
+    "exchange": "exchange"
+  }
+}

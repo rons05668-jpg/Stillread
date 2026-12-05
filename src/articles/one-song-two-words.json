@@ -1,0 +1,143 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "For a school project, Rosa asked her aunt and her grandmother to sing a song they both knew by heart.",
+        "zh": "为了完成一项学校作业，罗莎请姨妈和外婆唱一首她们都会背的歌。"
+      },
+      {
+        "en": "She recorded them separately so they would not hear each other’s words.",
+        "zh": "她分别给两人录音，这样她们就听不到对方唱的词。",
+        "grammar": "so 在这里表示目的，相当于 so that。each other’s words 指对方所唱的歌词。"
+      }
+    ],
+    [
+      {
+        "en": "The tune was the same in both recordings.",
+        "zh": "两段录音的曲调一样。"
+      },
+      {
+        "en": "In one line, however, her aunt sang about a field and her grandmother sang about the sea.",
+        "zh": "但有一句歌词，姨妈唱的是田野，外婆唱的是大海。"
+      },
+      {
+        "en": "Rosa thought one of them had forgotten the words.",
+        "zh": "罗莎以为她俩中有一个人忘了词。"
+      }
+    ],
+    [
+      {
+        "en": "Her grandmother laughed when Rosa played the two lines.",
+        "zh": "罗莎放出这两句时，外婆笑了。"
+      },
+      {
+        "en": "She had grown up on a farm, where everyone sang about the field.",
+        "zh": "她是在农场长大的，那里人人唱的都是田野。"
+      },
+      {
+        "en": "After she moved to the coast, she changed that word for her own children, who saw the sea every morning.",
+        "zh": "后来搬到海边，她便为自己的孩子改了那个词，因为孩子们每天早上看到的都是大海。",
+        "grammar": "After 引导时间状语从句。主句是 she changed that word for her own children，逗号后的 who 从句补充说明孩子们的生活环境。"
+      },
+      {
+        "en": "Rosa’s aunt had learned the older version from relatives on the farm.",
+        "zh": "罗莎的姨妈是跟农场的亲戚学的，学到的是较早的唱法。"
+      }
+    ],
+    [
+      {
+        "en": "Rosa had planned to send just one recording to her teacher.",
+        "zh": "罗莎原本打算只交一段录音给老师。"
+      },
+      {
+        "en": "Instead, she sent both and added a note explaining where each line came from.",
+        "zh": "后来她把两段都交了，还写了一段话说明两种歌词各自的来历。"
+      },
+      {
+        "en": "This time she listened for the difference she had almost cut out.",
+        "zh": "这一次，她特意去听那处险些被她剪掉的差别。"
+      }
+    ]
+  ],
+  "glossary": {
+    "project": "名词 · 学校安排的专题作业",
+    "recorded": "动词 · 给……录音",
+    "separately": "副词 · 分别地，分开地",
+    "tune": "名词 · 曲调",
+    "line": "名词 · 一行歌词",
+    "field": "名词 · 田地，田野",
+    "coast": "名词 · 海岸，沿海地区",
+    "version": "名词 · 版本，此处指一种唱法",
+    "relatives": "名词 · 亲戚（复数）",
+    "instead": "副词 · 转而，取而代之",
+    "note": "名词 · 简短的说明",
+    "difference": "名词 · 差异"
+  },
+  "questions": [
+    {
+      "prompt": "Why did Rosa record the singers separately?",
+      "options": [
+        "One singer did not know the tune.",
+        "Her teacher wanted two different songs.",
+        "She wanted each singer to give her own words.",
+        "Her aunt could sing only at school."
+      ],
+      "answer": 2,
+      "explanation": "分开录音是为了让两人各唱自己记得的歌词，不受对方唱法影响。",
+      "evidence": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "What was the same in the two recordings?",
+      "options": [
+        "The place named in every line.",
+        "The tune of the song.",
+        "The singer’s voice.",
+        "The age of each version."
+      ],
+      "answer": 1,
+      "explanation": "文中直接写道两段录音的曲调相同，其中一句唱到的地方却不同。",
+      "evidence": [
+        1,
+        0
+      ]
+    },
+    {
+      "prompt": "Why did Rosa’s grandmother start singing about the sea?",
+      "options": [
+        "She wanted to teach the song at school.",
+        "Her relatives had forgotten the song.",
+        "The tune was easier to sing by the sea.",
+        "The new word described a place her children knew."
+      ],
+      "answer": 3,
+      "explanation": "搬到海边以后，孩子每天早上都能看到海。外婆于是替换了歌词，让它唱出孩子熟悉的地方。",
+      "evidence": [
+        2,
+        2
+      ]
+    },
+    {
+      "prompt": "What did Rosa finally send her teacher?",
+      "options": [
+        "Both recordings and an explanation of the two lines.",
+        "One recording with the different word cut out.",
+        "A new song about the farm and the sea.",
+        "A list of mistakes in the older version."
+      ],
+      "answer": 0,
+      "explanation": "罗莎最后既保留了两段录音，也附上了歌词来历的说明。",
+      "evidence": [
+        3,
+        1
+      ]
+    }
+  ],
+  "headwords": {
+    "tune": "tune",
+    "coast": "coast",
+    "version": "version"
+  }
+}

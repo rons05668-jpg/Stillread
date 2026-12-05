@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN" data-page="<!--PAGE_ID-->">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Stillread 是一个专注于阅读的英语文库。阅读原创英文文章，按需查看译文、词义与长句解析。">
+  <link rel="icon" href="./src/book.svg" type="image/svg+xml">
+  <title><!--PAGE_TITLE--> · Stillread</title>
+  <script>
+    const root = document.documentElement
+    let prefs = {}
+    try {
+      root.toggleAttribute('data-sidebar-collapsed', localStorage.getItem('stillread.sidebarCollapsed') === 'true')
+      prefs = JSON.parse(localStorage.getItem('stillread.preferences')) ?? {}
+    } catch {}
+    const dark = prefs.theme === 'dark' || (prefs.theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+    root.dataset.theme = dark ? 'dark' : 'light'
+    if (Number.isInteger(prefs.size) && prefs.size >= 16 && prefs.size <= 32) root.style.setProperty('--reading-size', prefs.size / 16 + 'rem')
+    if ([1.5, 1.75, 2].includes(prefs.leading)) root.style.setProperty('--reading-leading', prefs.leading)
+    if (prefs.font === 'sans') root.dataset.font = 'sans'
+    // An old bookmark or the home URL can request a different article from the file.
+    const slug = /^#read\/([a-z-]+)$/.exec(location.hash)?.[1]
+    let wanted = slug ?? root.dataset.page
+    if (!slug && (!/\/[a-z-]+\.html$/.test(location.pathname) || location.pathname.endsWith('/index.html') || location.hash === '#read')) {
+      try { wanted = JSON.parse(localStorage.getItem('stillread.last')) ?? wanted } catch {}
+    }
+    if (location.hash === '#library' || wanted !== root.dataset.page) root.dataset.pendingRoute = ''
+  </script>
+  <style>
+    /* PAGE_STYLES */
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到正文</a>
+  <header class="topbar" id="topbar">
+    <div class="brand-group">
+      <a class="brand" href="#read" aria-label="Stillread 阅读"><span class="brand-mark" id="brand-mark"><!--ICON_BOOK--></span><span lang="en">Stillread</span></a>
+      <button class="text-action sidebar-toggle" id="sidebar-toggle" type="button" aria-label="收起目录" aria-controls="sidebar" aria-expanded="true" disabled><!--ICON_SIDEBAR--><span class="collapse-label">收起目录</span><span class="expand-label">展开目录</span></button>
+    </div>
+    <nav class="site-nav" aria-label="主要导航">
+      <a href="#read" id="read-nav" aria-current="page">阅读</a>
+      <a href="#library" id="library-nav">文库</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-button mobile-directory" id="mobile-directory" type="button" aria-label="打开文章目录" title="文章目录" disabled><!--ICON_LIST--></button>
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="切换外观" disabled><!--ICON_MOON--></button>
+      <button class="icon-button" id="focus-toggle" type="button" aria-label="开启专注模式" title="专注模式" aria-pressed="false" disabled><!--ICON_FOCUS--></button>
+      <button class="icon-button" id="exit-focus" type="button" aria-label="退出专注模式" title="退出专注模式" hidden></button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="reader-layout" id="reader">
+      <aside class="sidebar" aria-label="文章目录" id="sidebar"></aside>
+      <div class="reading-pane">
+        <article class="reading-article" id="article" data-rendered="<!--PAGE_ID-->">
+          <!--ARTICLE-->
+        </article>
+      </div>
+    </div>
+    <section id="library" class="library" hidden></section>
+  </main>
+  <dialog id="directory-dialog" class="directory-dialog" aria-labelledby="directory-dialog-title"></dialog>
+  <div class="sr-only" role="status" id="announcement"></div>
+  <script type="application/json" id="initial-tools"><!--TOOLS--></script>
+  <noscript>启用 JavaScript 可使用查词、翻译和答题。</noscript>
+  <link rel="modulepreload" href="./src/catalog.js">
+  <link rel="modulepreload" href="./src/icons.js">
+  <link rel="modulepreload" href="./src/reader-tools.js">
+  <link rel="modulepreload" href="./src/quiz.js">
+  <link rel="modulepreload" href="./src/reading-state.js">
+  <link rel="modulepreload" href="./src/article-view.js">
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

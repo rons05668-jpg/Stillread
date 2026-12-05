@@ -1,0 +1,201 @@
+{
+  "paragraphs": [
+    [
+      {
+        "en": "On a Tuesday evening, a parcel at my building took six seconds to collect.",
+        "zh": "一个周二的傍晚，我在住处取一件包裹只用了六秒钟。"
+      },
+      {
+        "en": "I held my phone to the reader, and the door sprang open.",
+        "zh": "我把手机凑近读卡器，柜门就弹开了。"
+      },
+      {
+        "en": "The following week, when a courier assigned my parcel to the wrong compartment, I stood in front of the same lockers for twenty minutes, trying to persuade a menu of buttons that a door could open onto an empty shelf.",
+        "zh": "第二周，一名快递员把我的包裹分配到了错误的柜格，我在同一排柜子前站了二十分钟，试着在一个个菜单选项里说明一件事：柜门打开了，里面却是空的。"
+      }
+    ],
+    [
+      {
+        "en": "Systems like this make their case with averages.",
+        "zh": "这类系统通常用平均数据来证明自己的价值。"
+      },
+      {
+        "en": "If nearly everyone saves a minute, twenty minutes spent by one unlucky customer may look like a tolerable exception.",
+        "zh": "如果几乎人人都能省下一分钟，那么某个倒霉顾客耗去的二十分钟似乎只是个可以接受的例外。"
+      },
+      {
+        "en": "What the average conceals is whether the exception falls on a different person each time or on the same people again and again.",
+        "zh": "平均数掩盖了一个问题：每次遇到例外的是不同的人，还是总有同一群人反复遇到麻烦？",
+        "grammar": "What the average conceals 是主语从句，意为“平均数掩盖的东西”。系动词 is 后的 whether … or … 是表语从句，提出两种可能。falls on 在这里表示“落到……身上”。"
+      },
+      {
+        "en": "Someone whose phone cannot run the app, for instance, faces the worst version of the system at every delivery.",
+        "zh": "例如，有人的手机无法运行这个应用，那么每次收快递，他们都得面对这套系统里最麻烦的一套流程。"
+      }
+    ],
+    [
+      {
+        "en": "Convenience also changes who does the work.",
+        "zh": "便利还会改变由谁来干活。"
+      },
+      {
+        "en": "When collection depended on a caretaker, the building paid that person to notice names, remember faces, and sort out mistakes.",
+        "zh": "过去由楼管代收包裹，楼里付钱请他核对姓名、记住住户的长相，以及处理差错。"
+      },
+      {
+        "en": "The locker made most of those tasks unnecessary, yet the remaining problems became the customer's to diagnose.",
+        "zh": "快递柜省去了其中大部分工作，但剩下的问题要由顾客自己查明。"
+      },
+      {
+        "en": "Even a resident who eventually receives a refund has supplied time that will never appear on the operator's balance sheet.",
+        "zh": "即便住户最终拿到了退款，他们花出去的时间也永远不会出现在运营方的资产负债表上。"
+      }
+    ],
+    [
+      {
+        "en": "None of this makes the old arrangement worth restoring wholesale.",
+        "zh": "这并不意味着旧办法值得全盘恢复。"
+      },
+      {
+        "en": "The caretaker went home at six, which meant that anyone working late had to wait until the following day.",
+        "zh": "楼管六点就下班，因此，加班的人只能等到第二天再取件。"
+      },
+      {
+        "en": "A locker in the lobby can remove that constraint, giving residents a degree of independence that a staffed counter could rarely offer.",
+        "zh": "大厅里的快递柜可以消除这一限制，让住户能更自由地安排取件时间，这一点人工柜台很难做到。"
+      }
+    ],
+    [
+      {
+        "en": "If the building were choosing a new service today, it might ask bidders to demonstrate how a resident without a smartphone could collect a parcel and how a misplaced delivery would be traced.",
+        "zh": "如果这栋楼今天要挑选新的服务商，或许可以请投标方演示：没有智能手机的住户怎么取件，投错的包裹又该怎么找回来。",
+        "grammar": "If the building were … 与主句 it might ask … 共同构成对现在情形的假设。ask bidders to demonstrate 表示“请投标方演示”，demonstrate 后接两个由 how 引导的宾语从句，分别说明取件和追查流程。"
+      },
+      {
+        "en": "Both demonstrations would take longer than showing a phone open a door, and they would tell us much more about life with the service.",
+        "zh": "这两项演示都会比用手机打开柜门更费时，但能让我们更清楚地知道，这项服务在日常生活中究竟好不好用。"
+      }
+    ],
+    [
+      {
+        "en": "Speed is easy to display when everything goes to plan.",
+        "zh": "一切顺利时，速度快不快很容易展示。"
+      },
+      {
+        "en": "On the evenings when it does not, a number to call or another way to prove who you are can turn a useless metal box back into a convenience.",
+        "zh": "碰上事情不顺利的晚上，一个可以拨打的电话，或另一种核验身份的方法，就能让一个派不上用场的铁箱重新带来便利。"
+      }
+    ]
+  ],
+  "glossary": {
+    "parcel": "名词 · 包裹",
+    "sprang": "动词 · 猛地弹开。spring 的过去式",
+    "courier": "名词 · 快递员",
+    "assigned": "动词 · 把（包裹）分配到某处",
+    "compartment": "名词 · 柜格",
+    "persuade": "动词 · 说服。文中带有拟人意味，指试图通过菜单让系统理解问题",
+    "tolerable": "形容词 · 可以接受的",
+    "conceals": "动词 · 掩盖",
+    "caretaker": "名词 · 楼管，负责照看建筑的人",
+    "diagnose": "动词 · 查明问题所在",
+    "refund": "名词 · 退款",
+    "operator's": "名词所有格 · 运营方的",
+    "wholesale": "副词 · 全盘地，完全地",
+    "constraint": "名词 · 限制",
+    "staffed": "形容词 · 有工作人员值守的",
+    "bidders": "名词 · 投标方",
+    "traced": "动词 · 被追查，被追踪"
+  },
+  "questions": [
+    {
+      "prompt": "What weakness does the author identify in judging the lockers by average time saved?",
+      "options": [
+        "The average cannot show how fast the metal door opens.",
+        "The average counts every late delivery as a mistake by the customer.",
+        "The average can hide the fact that some people face the same difficulty repeatedly.",
+        "The average is based entirely on the experience of residents with older phones."
+      ],
+      "answer": 2,
+      "explanation": "作者关心的是耗时如何分布。平均值集中呈现整体得失，却可能掩盖同一群人每次都遇到麻烦的事实。",
+      "evidence": [
+        1,
+        2
+      ]
+    },
+    {
+      "prompt": "How does the locker change the handling of mistakes?",
+      "options": [
+        "It leaves customers to work out what went wrong when something still needs fixing.",
+        "It shifts the work of identifying mistakes from customers to the building caretaker.",
+        "It gives the operator a more complete record of the time spent on each complaint.",
+        "It allows the courier to correct every mistake before a resident tries to collect a parcel."
+      ],
+      "answer": 0,
+      "explanation": "柜子确实省去许多人工步骤，但出错时，顾客承担了查明问题的工作。这与前一句由楼管处理差错的做法形成对照。",
+      "evidence": [
+        2,
+        2
+      ]
+    },
+    {
+      "prompt": "Why does the author mention the time the caretaker went home?",
+      "options": [
+        "To explain why the caretaker often put parcels in the wrong place",
+        "To show that most residents preferred to collect orders before six",
+        "To establish that a building could not afford to keep a counter open all day",
+        "To acknowledge a specific problem with the old arrangement that lockers can solve"
+      ],
+      "answer": 3,
+      "explanation": "晚归的人赶不上楼管值班时间，过去只能次日取件。作者用这个限制说明，自助柜带来的便利确实有价值。",
+      "evidence": [
+        3,
+        1
+      ]
+    },
+    {
+      "prompt": "What would the author's suggested demonstrations help the building evaluate?",
+      "options": [
+        "Whether the service could open more doors in less time",
+        "Whether residents could still use the service when standard collection failed or was unavailable",
+        "Whether bidders could increase the number of compartments without raising prices",
+        "Whether residents would accept making all deliveries during working hours"
+      ],
+      "answer": 1,
+      "explanation": "两项测试分别针对没有智能手机和包裹投错两种情形，检验常规取件方式无法使用或失效时，服务仍能否解决问题。",
+      "evidence": [
+        4,
+        0
+      ]
+    },
+    {
+      "prompt": "What does the author mean by time missing from the operator’s balance sheet?",
+      "options": [
+        "The company forgets to record each delivery.",
+        "Customers bear a cost the company does not count.",
+        "The caretaker needs extra time to calculate refunds.",
+        "Residents pay the company by the minute."
+      ],
+      "answer": 1,
+      "explanation": "处理差错要占用住户的时间，这种成本不会出现在运营方账上。",
+      "evidence": [
+        2,
+        3
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "en": "sort out",
+      "zh": "解决；sort out mistakes 指处理差错。"
+    },
+    {
+      "en": "worth restoring",
+      "zh": "值得恢复；worth 后接动词的 -ing 形式。"
+    }
+  ],
+  "headwords": {
+    "assigned": "assign",
+    "persuade": "persuade",
+    "parcel": "parcel"
+  }
+}
